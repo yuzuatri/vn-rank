@@ -125,16 +125,16 @@
         "xb3",
         "xxs"
       ],
-      "overallScore": 89.82005994043186,
+      "overallScore": 89.82017081612146,
       "sources": {
         "vndb": {
           "score": 90.2,
-          "votes": 17350,
+          "votes": 17360,
           "href": "https://vndb.org/v2002"
         },
         "bangumi": {
           "score": 89,
-          "votes": 8751,
+          "votes": 8752,
           "href": "https://bgm.tv/subject/3154"
         },
         "egs": {
@@ -174,11 +174,11 @@
         "swi",
         "xb3"
       ],
-      "overallScore": 89.4648820539249,
+      "overallScore": 89.4649321902888,
       "sources": {
         "vndb": {
           "score": 90,
-          "votes": 11587,
+          "votes": 11589,
           "href": "https://vndb.org/v92"
         },
         "bangumi": {
@@ -226,16 +226,16 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 88.97095243518203,
+      "overallScore": 88.97110445043063,
       "sources": {
         "vndb": {
           "score": 89.8,
-          "votes": 11311,
+          "votes": 11317,
           "href": "https://vndb.org/v2153"
         },
         "bangumi": {
           "score": 86,
-          "votes": 1553,
+          "votes": 1554,
           "href": "https://bgm.tv/subject/109118"
         },
         "egs": {
@@ -271,11 +271,11 @@
         "and",
         "swi"
       ],
-      "overallScore": 88.58148131630085,
+      "overallScore": 88.58209979938223,
       "sources": {
         "vndb": {
           "score": 90.2,
-          "votes": 6513,
+          "votes": 6519,
           "href": "https://vndb.org/v2016"
         },
         "bangumi": {
@@ -314,16 +314,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.97480648671053,
+      "overallScore": 87.97467702667703,
       "sources": {
         "vndb": {
           "score": 86.7,
-          "votes": 2776,
+          "votes": 2777,
           "href": "https://vndb.org/v1913"
         },
         "bangumi": {
           "score": 88,
-          "votes": 3294,
+          "votes": 3295,
           "href": "https://bgm.tv/subject/12098"
         },
         "egs": {
@@ -357,7 +357,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.8130941385435,
+      "overallScore": 87.81335934728628,
       "sources": {
         "vndb": {
           "score": 88.2,
@@ -366,7 +366,7 @@
         },
         "bangumi": {
           "score": 88,
-          "votes": 1124,
+          "votes": 1126,
           "href": "https://bgm.tv/subject/280440"
         },
         "egs": {
@@ -411,11 +411,11 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 87.6895512094699,
+      "overallScore": 87.68991666666668,
       "sources": {
         "vndb": {
           "score": 88.4,
-          "votes": 8224,
+          "votes": 8229,
           "href": "https://vndb.org/v68"
         },
         "bangumi": {
@@ -468,11 +468,11 @@
         "xxs",
         "web"
       ],
-      "overallScore": 87.6035066200493,
+      "overallScore": 87.60394637332418,
       "sources": {
         "vndb": {
           "score": 88.7,
-          "votes": 14294,
+          "votes": 14301,
           "href": "https://vndb.org/v24"
         },
         "bangumi": {
@@ -512,16 +512,16 @@
         "win",
         "and"
       ],
-      "overallScore": 87.54693098384729,
+      "overallScore": 87.54684770642201,
       "sources": {
         "vndb": {
           "score": 87.4,
-          "votes": 2711,
+          "votes": 2715,
           "href": "https://vndb.org/v562"
         },
         "bangumi": {
           "score": 87,
-          "votes": 6829,
+          "votes": 6830,
           "href": "https://bgm.tv/subject/22423"
         },
         "egs": {
@@ -565,7 +565,7 @@
         "web",
         "mob"
       ],
-      "overallScore": 87.50141836786382,
+      "overallScore": 87.50154492959174,
       "sources": {
         "vndb": {
           "score": 84.5,
@@ -574,7 +574,7 @@
         },
         "bangumi": {
           "score": 90,
-          "votes": 10138,
+          "votes": 10139,
           "href": "https://bgm.tv/subject/1126"
         },
         "egs": {
@@ -619,16 +619,16 @@
         "xb3",
         "mob"
       ],
-      "overallScore": 87.4875568340983,
+      "overallScore": 87.48755250630074,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 11678,
+          "votes": 11684,
           "href": "https://vndb.org/v4"
         },
         "bangumi": {
           "score": 88,
-          "votes": 6571,
+          "votes": 6573,
           "href": "https://bgm.tv/subject/13"
         },
         "egs": {
@@ -667,11 +667,11 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 87.14420454545454,
+      "overallScore": 87.14424879295655,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 1732,
+          "votes": 1733,
           "href": "https://vndb.org/v19987"
         },
         "bangumi": {
@@ -750,7 +750,7 @@
       "year": 2010,
       "released": "2010-03-26",
       "image": "https://t.vndb.org/cv/17/90017.jpg",
-      "lengthMinutes": 3110,
+      "lengthMinutes": 3111,
       "genres": [
         "电波",
         "哲学",
@@ -764,16 +764,16 @@
         "web",
         "oth"
       ],
-      "overallScore": 86.82457108029864,
+      "overallScore": 86.82457308248914,
       "sources": {
         "vndb": {
           "score": 86.8,
-          "votes": 12594,
+          "votes": 12599,
           "href": "https://vndb.org/v3144"
         },
         "bangumi": {
           "score": 87,
-          "votes": 8690,
+          "votes": 8691,
           "href": "https://bgm.tv/subject/4639"
         },
         "egs": {
@@ -813,16 +813,16 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 86.76745306950785,
+      "overallScore": 86.76746387222175,
       "sources": {
         "vndb": {
           "score": 87.9,
-          "votes": 7936,
+          "votes": 7941,
           "href": "https://vndb.org/v12402"
         },
         "bangumi": {
           "score": 84,
-          "votes": 3179,
+          "votes": 3181,
           "href": "https://bgm.tv/subject/73806"
         },
         "egs": {
@@ -857,11 +857,11 @@
         "win",
         "and"
       ],
-      "overallScore": 86.73147663306716,
+      "overallScore": 86.73146839418924,
       "sources": {
         "vndb": {
           "score": 86.7,
-          "votes": 2065,
+          "votes": 2067,
           "href": "https://vndb.org/v31055"
         },
         "bangumi": {
@@ -910,7 +910,7 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 86.53343363782913,
+      "overallScore": 86.53356496820989,
       "sources": {
         "vndb": {
           "score": 85.6,
@@ -919,7 +919,7 @@
         },
         "bangumi": {
           "score": 88,
-          "votes": 4388,
+          "votes": 4389,
           "href": "https://bgm.tv/subject/943"
         },
         "egs": {
@@ -957,7 +957,7 @@
         "psp",
         "ps2"
       ],
-      "overallScore": 86.09652651891703,
+      "overallScore": 86.09686604689236,
       "sources": {
         "vndb": {
           "score": 82.6,
@@ -966,7 +966,7 @@
         },
         "bangumi": {
           "score": 89,
-          "votes": 4828,
+          "votes": 4829,
           "href": "https://bgm.tv/subject/1127"
         },
         "egs": {
@@ -1058,11 +1058,11 @@
         "vnd",
         "web"
       ],
-      "overallScore": 85.86014822998665,
+      "overallScore": 85.86020221857405,
       "sources": {
         "vndb": {
           "score": 86.3,
-          "votes": 19626,
+          "votes": 19630,
           "href": "https://vndb.org/v11"
         },
         "bangumi": {
@@ -1108,16 +1108,16 @@
         "swi",
         "web"
       ],
-      "overallScore": 85.82059267052429,
+      "overallScore": 85.82032252410167,
       "sources": {
         "vndb": {
           "score": 88.1,
-          "votes": 3158,
+          "votes": 3159,
           "href": "https://vndb.org/v17909"
         },
         "bangumi": {
           "score": 82,
-          "votes": 2044,
+          "votes": 2045,
           "href": "https://bgm.tv/subject/46874"
         },
         "egs": {
@@ -1155,16 +1155,16 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 85.64770661643513,
+      "overallScore": 85.647976802824,
       "sources": {
         "vndb": {
           "score": 86.2,
-          "votes": 5880,
+          "votes": 5886,
           "href": "https://vndb.org/v777"
         },
         "bangumi": {
           "score": 86,
-          "votes": 7336,
+          "votes": 7338,
           "href": "https://bgm.tv/subject/5418"
         },
         "egs": {
@@ -1211,11 +1211,11 @@
         "vnd",
         "mob"
       ],
-      "overallScore": 85.56798201389834,
+      "overallScore": 85.56816318191105,
       "sources": {
         "vndb": {
           "score": 86.1,
-          "votes": 11622,
+          "votes": 11627,
           "href": "https://vndb.org/v67"
         },
         "bangumi": {
@@ -1260,11 +1260,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.52893968677108,
+      "overallScore": 85.52905577397215,
       "sources": {
         "vndb": {
           "score": 86.4,
-          "votes": 9441,
+          "votes": 9443,
           "href": "https://vndb.org/v5"
         },
         "bangumi": {
@@ -1442,16 +1442,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.2050972762646,
+      "overallScore": 85.20524825058314,
       "sources": {
         "vndb": {
           "score": 85.5,
-          "votes": 2793,
+          "votes": 2796,
           "href": "https://vndb.org/v18397"
         },
         "bangumi": {
           "score": 85,
-          "votes": 1484,
+          "votes": 1485,
           "href": "https://bgm.tv/subject/144881"
         },
         "egs": {
@@ -1485,7 +1485,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 85.16793879387939,
+      "overallScore": 85.16598920863309,
       "sources": {
         "vndb": {
           "score": 86.2,
@@ -1494,7 +1494,7 @@
         },
         "bangumi": {
           "score": 83,
-          "votes": 499,
+          "votes": 500,
           "href": "https://bgm.tv/subject/212376"
         },
         "egs": {
@@ -1532,11 +1532,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 85.03551930824408,
+      "overallScore": 85.03636970828012,
       "sources": {
         "vndb": {
           "score": 87.2,
-          "votes": 1985,
+          "votes": 1987,
           "href": "https://vndb.org/v21438"
         },
         "bangumi": {
@@ -1621,11 +1621,11 @@
         "win",
         "web"
       ],
-      "overallScore": 84.8971160778659,
+      "overallScore": 84.89702977434936,
       "sources": {
         "vndb": {
           "score": 83.7,
-          "votes": 6164,
+          "votes": 6165,
           "href": "https://vndb.org/v487"
         },
         "bangumi": {
@@ -1666,11 +1666,11 @@
         "mac",
         "psv"
       ],
-      "overallScore": 84.87286821705426,
+      "overallScore": 84.87220356497029,
       "sources": {
         "vndb": {
           "score": 82.3,
-          "votes": 705,
+          "votes": 706,
           "href": "https://vndb.org/v12260"
         },
         "bangumi": {
@@ -1714,16 +1714,16 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 84.68150444847798,
+      "overallScore": 84.68149959832186,
       "sources": {
         "vndb": {
           "score": 85.3,
-          "votes": 8557,
+          "votes": 8559,
           "href": "https://vndb.org/v751"
         },
         "bangumi": {
           "score": 86,
-          "votes": 5440,
+          "votes": 5439,
           "href": "https://bgm.tv/subject/4022"
         },
         "egs": {
@@ -1735,6 +1735,49 @@
     },
     {
       "rank": 37,
+      "id": "v1306",
+      "titles": {
+        "en": "BALDR SKY Dive1 \"Lost Memory\"",
+        "zh": "BALDR SKY Dive1 \"Lost Memory\"",
+        "ja": "BALDR SKY Dive1 \"Lost Memory\""
+      },
+      "descriptions": {
+        "en": "While Kou is asleep in his bed, the scream of a girl wakes him up. He rises to see in front of him a battle full of gunshots and flashing bombs exploding. He realizes that he is wearing an iron armor. \"What's this?\" He doesn't know what's going on. He leaves the virtual world with Rain, who says she is his junior partner. They arrive in a ruined city, and Kou learns that he is a special Simulacrum user who graduated from school several years ago. He has forgotten his memories that may have had a significant impact on his life. The name of the case that slowly materializes from his lost memory, \"Gray Christmas.\" \"What is Gray Christmas? Why was I investigating the case?\" He comes to remember the whole story of the case and its meaning. A peaceful life that was meant to last forever, which however, suddenly comes to an end... [Edited from ErogeShop]",
+        "zh": "《現代編》ストーリー それは何気ない日常の崩壊から始まった。 いつものように「あいつ」にやさしく揺さぶり起こされるのを待ちながら、寮のベットでまどろんでいた甲は、女性の叫び声に起こされる。 目覚めた甲の目の前にあったのは、銃声と爆発の閃光が交錯する戦場。目の前に迫る機械の爪を受け止めた自分の腕は鋼鉄の甲冑に覆われていた。 「ここは仮想？しかしのこ光景は一体!?」 甲のことを中尉と叫び、自分はその部下だというレインと名乗る女性に促されるまま、シュミクラムを駆り、仮想の戦場からリアルへ脱出する甲。 脱出した先は清城市。 そこは自分の知る学園時代とは似てもにつかない、荒廃した都市であった。 自分が学園生であると思っていた甲は、それはすでに数年前のこと、 現在の自分は傭兵として幾多の戦場を潜り抜けてきた敏腕で、優秀なシュミクラムユーザーであることを知らされる。 自らの人生に大きな意味を持っていたはずの、失われた記憶…。 深い霧に包まれた記憶から浮かび上がってくる事件の名は ”灰色のクリスマス” 灰色のクリスマスとは？なぜ自分はその事件を追っていたのか？その事件に自分はどう関わっていたのか？ 過去と現在の二つの記憶を辿りながら、甲はやがてこの世界に起こった重大な事件の顛末と、その真の意味を知ることになる…。 永久に続いていくと思われた平和な日々… だがそれは突然終わりを告げる 《学園編》ストーリー 平和な日々。大切な仲間たち、そしてシュミクラムに出会う… 星修学園に通う主人公の甲は、二年生になる前の春休み、それまで住んでいる寮が廃寮になってしまい、悪友の雅と二人路頭に迷っていた。 幸い再従姉妹である亜季が住んでいる寮に誘われる。たどり着いたその寮、如月寮で、甲は亜季とそして幼なじみの菜ノ葉と数年ぶりに再会する。 幼い頃の約束で、亜季からシュミクラムのプログラムを手に入れた甲は雅とともにシュミクラムバトルの大会参加を決意する。 星修学園の講師をしている学者の直樹という先生からシュミクラムの指導を受けながら、 チームのメンバーとしてスカウトしたスポーツ少女の千夏も巻き込み、甲はどんどんシュミクラムバトルの魅力にはまっていく。 そんなある日、甲は電脳症の少女、真と知り合う。 そして病気が原因で絡まれていた真を助けた甲の前に一人の少女が… 誤解から甲を張り倒したその少女は真の姉、空だった。 しかし甲が驚いたことには、空の容姿は甲が仮想空間で出会った謎の少女、クゥに瓜二つだったのだ。"
+      },
+      "year": 2009,
+      "released": "2009-03-27",
+      "image": "https://t.vndb.org/cv/55/76855.jpg",
+      "lengthMinutes": 3000,
+      "genres": [
+        "戯画",
+        "ACT",
+        "GIGA"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 84.57111395646606,
+      "sources": {
+        "vndb": {
+          "score": 81.4,
+          "votes": 3252,
+          "href": "https://vndb.org/v1306"
+        },
+        "bangumi": {
+          "score": 84,
+          "votes": 3225,
+          "href": "https://bgm.tv/subject/1457"
+        },
+        "egs": {
+          "score": 87.56,
+          "votes": 2711,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=9979"
+        }
+      }
+    },
+    {
+      "rank": 38,
       "id": "v20431",
       "titles": {
         "en": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
@@ -1759,11 +1802,11 @@
         "and",
         "psv"
       ],
-      "overallScore": 84.58078327657417,
+      "overallScore": 84.56495907872818,
       "sources": {
         "vndb": {
-          "score": 87.1,
-          "votes": 1165,
+          "score": 87,
+          "votes": 1168,
           "href": "https://vndb.org/v20431"
         },
         "bangumi": {
@@ -1775,49 +1818,6 @@
           "score": 89.27,
           "votes": 1419,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25169"
-        }
-      }
-    },
-    {
-      "rank": 38,
-      "id": "v1306",
-      "titles": {
-        "en": "BALDR SKY Dive1 \"Lost Memory\"",
-        "zh": "BALDR SKY Dive1 \"Lost Memory\"",
-        "ja": "BALDR SKY Dive1 \"Lost Memory\""
-      },
-      "descriptions": {
-        "en": "While Kou is asleep in his bed, the scream of a girl wakes him up. He rises to see in front of him a battle full of gunshots and flashing bombs exploding. He realizes that he is wearing an iron armor. \"What's this?\" He doesn't know what's going on. He leaves the virtual world with Rain, who says she is his junior partner. They arrive in a ruined city, and Kou learns that he is a special Simulacrum user who graduated from school several years ago. He has forgotten his memories that may have had a significant impact on his life. The name of the case that slowly materializes from his lost memory, \"Gray Christmas.\" \"What is Gray Christmas? Why was I investigating the case?\" He comes to remember the whole story of the case and its meaning. A peaceful life that was meant to last forever, which however, suddenly comes to an end... [Edited from ErogeShop]",
-        "zh": "《現代編》ストーリー それは何気ない日常の崩壊から始まった。 いつものように「あいつ」にやさしく揺さぶり起こされるのを待ちながら、寮のベットでまどろんでいた甲は、女性の叫び声に起こされる。 目覚めた甲の目の前にあったのは、銃声と爆発の閃光が交錯する戦場。目の前に迫る機械の爪を受け止めた自分の腕は鋼鉄の甲冑に覆われていた。 「ここは仮想？しかしのこ光景は一体!?」 甲のことを中尉と叫び、自分はその部下だというレインと名乗る女性に促されるまま、シュミクラムを駆り、仮想の戦場からリアルへ脱出する甲。 脱出した先は清城市。 そこは自分の知る学園時代とは似てもにつかない、荒廃した都市であった。 自分が学園生であると思っていた甲は、それはすでに数年前のこと、 現在の自分は傭兵として幾多の戦場を潜り抜けてきた敏腕で、優秀なシュミクラムユーザーであることを知らされる。 自らの人生に大きな意味を持っていたはずの、失われた記憶…。 深い霧に包まれた記憶から浮かび上がってくる事件の名は ”灰色のクリスマス” 灰色のクリスマスとは？なぜ自分はその事件を追っていたのか？その事件に自分はどう関わっていたのか？ 過去と現在の二つの記憶を辿りながら、甲はやがてこの世界に起こった重大な事件の顛末と、その真の意味を知ることになる…。 永久に続いていくと思われた平和な日々… だがそれは突然終わりを告げる 《学園編》ストーリー 平和な日々。大切な仲間たち、そしてシュミクラムに出会う… 星修学園に通う主人公の甲は、二年生になる前の春休み、それまで住んでいる寮が廃寮になってしまい、悪友の雅と二人路頭に迷っていた。 幸い再従姉妹である亜季が住んでいる寮に誘われる。たどり着いたその寮、如月寮で、甲は亜季とそして幼なじみの菜ノ葉と数年ぶりに再会する。 幼い頃の約束で、亜季からシュミクラムのプログラムを手に入れた甲は雅とともにシュミクラムバトルの大会参加を決意する。 星修学園の講師をしている学者の直樹という先生からシュミクラムの指導を受けながら、 チームのメンバーとしてスカウトしたスポーツ少女の千夏も巻き込み、甲はどんどんシュミクラムバトルの魅力にはまっていく。 そんなある日、甲は電脳症の少女、真と知り合う。 そして病気が原因で絡まれていた真を助けた甲の前に一人の少女が… 誤解から甲を張り倒したその少女は真の姉、空だった。 しかし甲が驚いたことには、空の容姿は甲が仮想空間で出会った謎の少女、クゥに瓜二つだったのだ。"
-      },
-      "year": 2009,
-      "released": "2009-03-27",
-      "image": "https://t.vndb.org/cv/55/76855.jpg",
-      "lengthMinutes": 3000,
-      "genres": [
-        "戯画",
-        "ACT",
-        "GIGA"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 84.57171560024665,
-      "sources": {
-        "vndb": {
-          "score": 81.4,
-          "votes": 3250,
-          "href": "https://vndb.org/v1306"
-        },
-        "bangumi": {
-          "score": 84,
-          "votes": 3225,
-          "href": "https://bgm.tv/subject/1457"
-        },
-        "egs": {
-          "score": 87.56,
-          "votes": 2711,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=9979"
         }
       }
     },
@@ -1894,11 +1894,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 84.53778995960762,
+      "overallScore": 84.53979838709678,
       "sources": {
         "vndb": {
           "score": 85.7,
-          "votes": 1577,
+          "votes": 1580,
           "href": "https://vndb.org/v19035"
         },
         "bangumi": {
@@ -1990,16 +1990,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 84.40875150518372,
+      "overallScore": 84.40867999882536,
       "sources": {
         "vndb": {
           "score": 84.6,
-          "votes": 3213,
+          "votes": 3214,
           "href": "https://vndb.org/v3770"
         },
         "bangumi": {
           "score": 83,
-          "votes": 8302,
+          "votes": 8303,
           "href": "https://bgm.tv/subject/12280"
         },
         "egs": {
@@ -2036,11 +2036,11 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 84.24071078628222,
+      "overallScore": 84.24100939532643,
       "sources": {
         "vndb": {
           "score": 86.1,
-          "votes": 704,
+          "votes": 705,
           "href": "https://vndb.org/v1141"
         },
         "bangumi": {
@@ -2079,16 +2079,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 84.02569090136053,
+      "overallScore": 84.02528674596431,
       "sources": {
         "vndb": {
           "score": 84.4,
-          "votes": 1738,
+          "votes": 1741,
           "href": "https://vndb.org/v17012"
         },
         "bangumi": {
           "score": 81,
-          "votes": 1919,
+          "votes": 1920,
           "href": "https://bgm.tv/subject/163041"
         },
         "egs": {
@@ -2128,7 +2128,7 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 83.98840392477516,
+      "overallScore": 83.9877538008828,
       "sources": {
         "vndb": {
           "score": 85,
@@ -2137,7 +2137,7 @@
         },
         "bangumi": {
           "score": 82,
-          "votes": 1032,
+          "votes": 1033,
           "href": "https://bgm.tv/subject/11129"
         },
         "egs": {
@@ -2161,7 +2161,7 @@
       },
       "year": 2004,
       "released": "2004-03-26",
-      "image": "https://t.vndb.org/cv/73/89273.jpg",
+      "image": "https://t.vndb.org/cv/35/87335.jpg",
       "lengthMinutes": 1950,
       "genres": [
         "冈崎律子",
@@ -2217,16 +2217,16 @@
         "win",
         "and"
       ],
-      "overallScore": 83.8564880071069,
+      "overallScore": 83.85604854225248,
       "sources": {
         "vndb": {
           "score": 83.8,
-          "votes": 1724,
+          "votes": 1726,
           "href": "https://vndb.org/v23741"
         },
         "bangumi": {
           "score": 81,
-          "votes": 2858,
+          "votes": 2859,
           "href": "https://bgm.tv/subject/273493"
         },
         "egs": {
@@ -2268,16 +2268,16 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 83.84758246099152,
+      "overallScore": 83.84758293838863,
       "sources": {
         "vndb": {
           "score": 83.7,
-          "votes": 5314,
+          "votes": 5315,
           "href": "https://vndb.org/v14018"
         },
         "bangumi": {
           "score": 84,
-          "votes": 4770,
+          "votes": 4771,
           "href": "https://bgm.tv/subject/88765"
         },
         "egs": {
@@ -2346,7 +2346,7 @@
       },
       "year": 2018,
       "released": "2018-06-29",
-      "image": "https://t.vndb.org/cv/08/75908.jpg",
+      "image": "https://t.vndb.org/cv/30/85430.jpg",
       "lengthMinutes": 3285,
       "genres": [
         "key",
@@ -2360,11 +2360,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 83.5703628322048,
+      "overallScore": 83.57052400892265,
       "sources": {
         "vndb": {
           "score": 84.6,
-          "votes": 4891,
+          "votes": 4893,
           "href": "https://vndb.org/v20424"
         },
         "bangumi": {
@@ -2531,7 +2531,7 @@
       "year": 2015,
       "released": "2015-08-28",
       "image": "https://t.vndb.org/cv/15/95815.jpg",
-      "lengthMinutes": 2466,
+      "lengthMinutes": 2463,
       "genres": [
         "兰斯",
         "alicesoft",
@@ -2541,11 +2541,11 @@
         "win",
         "web"
       ],
-      "overallScore": 83.37937117130417,
+      "overallScore": 83.37996753486313,
       "sources": {
         "vndb": {
           "score": 85.4,
-          "votes": 2052,
+          "votes": 2054,
           "href": "https://vndb.org/v17642"
         },
         "bangumi": {
@@ -2597,16 +2597,16 @@
         "xb3",
         "web"
       ],
-      "overallScore": 83.36110530521916,
+      "overallScore": 83.3604842674533,
       "sources": {
         "vndb": {
           "score": 78.9,
-          "votes": 4939,
+          "votes": 4942,
           "href": "https://vndb.org/v66"
         },
         "bangumi": {
           "score": 85,
-          "votes": 4392,
+          "votes": 4394,
           "href": "https://bgm.tv/subject/2720"
         },
         "egs": {
@@ -2642,11 +2642,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 83.32494141278876,
+      "overallScore": 83.32566075610572,
       "sources": {
         "vndb": {
           "score": 84.4,
-          "votes": 1187,
+          "votes": 1188,
           "href": "https://vndb.org/v17018"
         },
         "bangumi": {
@@ -2688,7 +2688,7 @@
         "swi",
         "web"
       ],
-      "overallScore": 83.17317474199754,
+      "overallScore": 83.17346389228885,
       "sources": {
         "vndb": {
           "score": 80.6,
@@ -2697,7 +2697,7 @@
         },
         "bangumi": {
           "score": 84,
-          "votes": 965,
+          "votes": 966,
           "href": "https://bgm.tv/subject/241897"
         },
         "egs": {
@@ -2821,16 +2821,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 82.84613499757015,
+      "overallScore": 82.84589264250825,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 13062,
+          "votes": 13064,
           "href": "https://vndb.org/v5154"
         },
         "bangumi": {
           "score": 77,
-          "votes": 1553,
+          "votes": 1554,
           "href": "https://bgm.tv/subject/10869"
         },
         "egs": {
@@ -2865,16 +2865,16 @@
         "win",
         "ps3"
       ],
-      "overallScore": 82.70350271608335,
+      "overallScore": 82.70339176462502,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 9568,
+          "votes": 9571,
           "href": "https://vndb.org/v1143"
         },
         "bangumi": {
           "score": 79,
-          "votes": 667,
+          "votes": 668,
           "href": "https://bgm.tv/subject/11298"
         },
         "egs": {
@@ -2953,16 +2953,16 @@
         "win",
         "swi"
       ],
-      "overallScore": 82.6130840223034,
+      "overallScore": 82.61303554274735,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 1026,
+          "votes": 1027,
           "href": "https://vndb.org/v19273"
         },
         "bangumi": {
           "score": 84,
-          "votes": 1432,
+          "votes": 1433,
           "href": "https://bgm.tv/subject/226956"
         },
         "egs": {
@@ -3002,7 +3002,7 @@
         "xb3",
         "web"
       ],
-      "overallScore": 82.48875556655122,
+      "overallScore": 82.48838733613653,
       "sources": {
         "vndb": {
           "score": 79.1,
@@ -3011,7 +3011,7 @@
         },
         "bangumi": {
           "score": 81,
-          "votes": 1219,
+          "votes": 1220,
           "href": "https://bgm.tv/subject/78442"
         },
         "egs": {
@@ -3069,6 +3069,59 @@
     },
     {
       "rank": 66,
+      "id": "v7",
+      "titles": {
+        "en": "Tsukihime",
+        "zh": "月姬",
+        "ja": "月姫"
+      },
+      "descriptions": {
+        "en": "This story is about a young boy named Toono Shiki who, after experiencing a traumatic accident, wakes up in the hospital with the ability to see lines and cracks in every surface and being. These lines, when traced with any sharp or blunt edge, will be permanently cut. As he is forced to see these lines everywhere, Shiki is distraught until he meets a mage girl who gives him glasses that allow him to live a normal life. Years later, after living in a relative's home, the death of his father has him summoned back to the mansion he left years ago. There he must learn to live with his younger sister and two maid girls. One day Shiki's life takes a turn for the worse when, on the way to school, he meets a blonde woman and he's overcome with the urge to kill her.",
+        "zh": "幼い頃の事故の後遺症から、モノの壊れやすい線―――「死の線」を見る能力を持った主人公、遠野志貴。 事故から八年の間預けられていた親類の家を離れ、志貴は実家へと戻る事となる。そこで彼を待っていたのは、すでに他人のような妹と二人の使用人だった。古びた洋館での慣れない暮らしに戸惑いながら、志貴と少女達の新しい生活が始まる。 時を同じくして多発する猟奇殺人事件。その被害者は一様に全身の血液を抜かれていた。ある出来事がきっかけとなり、志貴は「吸血鬼」達の壮絶な戦いに巻き込まれていく事となる――― 純白の吸血鬼は微笑む。 「私を殺した責任、とってもらうからね」"
+      },
+      "year": 2000,
+      "released": "2000-08-11",
+      "image": "https://t.vndb.org/cv/48/90048.jpg",
+      "lengthMinutes": 2585,
+      "genres": [
+        "Type-Moon",
+        "奈须きのこ",
+        "月姬"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "mac",
+        "ios",
+        "and",
+        "gba",
+        "psp",
+        "psv",
+        "swi",
+        "vnd",
+        "web"
+      ],
+      "overallScore": 82.21612652608214,
+      "sources": {
+        "vndb": {
+          "score": 81.8,
+          "votes": 11817,
+          "href": "https://vndb.org/v7"
+        },
+        "bangumi": {
+          "score": 82,
+          "votes": 2627,
+          "href": "https://bgm.tv/subject/1908"
+        },
+        "egs": {
+          "score": 83.75,
+          "votes": 2384,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=1610"
+        }
+      }
+    },
+    {
+      "rank": 67,
       "id": "v7721",
       "titles": {
         "en": "Utawarerumono: Mask of Deception",
@@ -3117,7 +3170,7 @@
       }
     },
     {
-      "rank": 67,
+      "rank": 68,
       "id": "v3112",
       "titles": {
         "en": "999: Nine Hours, Nine Persons, Nine Doors",
@@ -3147,11 +3200,11 @@
         "xxs",
         "web"
       ],
-      "overallScore": 82.17783497350491,
+      "overallScore": 82.1778873002523,
       "sources": {
         "vndb": {
           "score": 82.8,
-          "votes": 9222,
+          "votes": 9223,
           "href": "https://vndb.org/v3112"
         },
         "bangumi": {
@@ -3167,7 +3220,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 69,
       "id": "v432",
       "titles": {
         "en": "Lamento -BEYOND THE VOID-",
@@ -3190,11 +3243,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.15534759358289,
+      "overallScore": 82.15597862391449,
       "sources": {
         "vndb": {
           "score": 83.1,
-          "votes": 904,
+          "votes": 905,
           "href": "https://vndb.org/v432"
         },
         "bangumi": {
@@ -3206,59 +3259,6 @@
           "score": 71.84,
           "votes": 50,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7083"
-        }
-      }
-    },
-    {
-      "rank": 69,
-      "id": "v7",
-      "titles": {
-        "en": "Tsukihime",
-        "zh": "月姬",
-        "ja": "月姫"
-      },
-      "descriptions": {
-        "en": "This story is about a young boy named Toono Shiki who, after experiencing a traumatic accident, wakes up in the hospital with the ability to see lines and cracks in every surface and being. These lines, when traced with any sharp or blunt edge, will be permanently cut. As he is forced to see these lines everywhere, Shiki is distraught until he meets a mage girl who gives him glasses that allow him to live a normal life. Years later, after living in a relative's home, the death of his father has him summoned back to the mansion he left years ago. There he must learn to live with his younger sister and two maid girls. One day Shiki's life takes a turn for the worse when, on the way to school, he meets a blonde woman and he's overcome with the urge to kill her.",
-        "zh": "幼い頃の事故の後遺症から、モノの壊れやすい線―――「死の線」を見る能力を持った主人公、遠野志貴。 事故から八年の間預けられていた親類の家を離れ、志貴は実家へと戻る事となる。そこで彼を待っていたのは、すでに他人のような妹と二人の使用人だった。古びた洋館での慣れない暮らしに戸惑いながら、志貴と少女達の新しい生活が始まる。 時を同じくして多発する猟奇殺人事件。その被害者は一様に全身の血液を抜かれていた。ある出来事がきっかけとなり、志貴は「吸血鬼」達の壮絶な戦いに巻き込まれていく事となる――― 純白の吸血鬼は微笑む。 「私を殺した責任、とってもらうからね」"
-      },
-      "year": 2000,
-      "released": "2000-08-11",
-      "image": "https://t.vndb.org/cv/48/90048.jpg",
-      "lengthMinutes": 2580,
-      "genres": [
-        "Type-Moon",
-        "奈须きのこ",
-        "月姬"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "mac",
-        "ios",
-        "and",
-        "gba",
-        "psp",
-        "psv",
-        "swi",
-        "vnd",
-        "web"
-      ],
-      "overallScore": 82.15058275058276,
-      "sources": {
-        "vndb": {
-          "score": 81.7,
-          "votes": 11816,
-          "href": "https://vndb.org/v7"
-        },
-        "bangumi": {
-          "score": 82,
-          "votes": 2626,
-          "href": "https://bgm.tv/subject/1908"
-        },
-        "egs": {
-          "score": 83.75,
-          "votes": 2384,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=1610"
         }
       }
     },
@@ -3281,17 +3281,17 @@
       "genres": [
         "田中ロミオ",
         "哲学",
-        "科幻"
+        "求汉化"
       ],
       "platforms": [
         "win",
         "psp"
       ],
-      "overallScore": 82.14680984443928,
+      "overallScore": 82.14497328687573,
       "sources": {
         "vndb": {
           "score": 86.1,
-          "votes": 356,
+          "votes": 355,
           "href": "https://vndb.org/v1278"
         },
         "bangumi": {
@@ -3467,7 +3467,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 82.01417176776108,
+      "overallScore": 82.01370676064175,
       "sources": {
         "vndb": {
           "score": 85.3,
@@ -3476,7 +3476,7 @@
         },
         "bangumi": {
           "score": 77,
-          "votes": 4402,
+          "votes": 4403,
           "href": "https://bgm.tv/subject/290856"
         },
         "egs": {
@@ -3613,16 +3613,16 @@
         "xxs",
         "web"
       ],
-      "overallScore": 81.99519790499518,
+      "overallScore": 81.99498085488787,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 13569,
+          "votes": 13575,
           "href": "https://vndb.org/v7679"
         },
         "bangumi": {
           "score": 85,
-          "votes": 5183,
+          "votes": 5184,
           "href": "https://bgm.tv/subject/39066"
         },
         "egs": {
@@ -3750,11 +3750,11 @@
         "psv",
         "web"
       ],
-      "overallScore": 81.87337423312883,
+      "overallScore": 81.92727828746177,
       "sources": {
         "vndb": {
-          "score": 84.4,
-          "votes": 450,
+          "score": 84.5,
+          "votes": 453,
           "href": "https://vndb.org/v12392"
         },
         "bangumi": {
@@ -3923,7 +3923,7 @@
       "year": 2013,
       "released": "2013-02-08",
       "image": "https://t.vndb.org/cv/62/88062.jpg",
-      "lengthMinutes": 2476,
+      "lengthMinutes": 2475,
       "genres": [
         "InnocentGrey",
         "杉菜水姫",
@@ -3935,11 +3935,11 @@
         "mac",
         "psv"
       ],
-      "overallScore": 81.65883116883117,
+      "overallScore": 81.65973492020557,
       "sources": {
         "vndb": {
           "score": 85,
-          "votes": 3918,
+          "votes": 3920,
           "href": "https://vndb.org/v5922"
         },
         "bangumi": {
@@ -4017,7 +4017,7 @@
       "year": 2013,
       "released": "2013-07-26",
       "image": "https://t.vndb.org/cv/46/92146.jpg",
-      "lengthMinutes": 1823,
+      "lengthMinutes": 1846,
       "genres": [
         "Navel",
         "伪娘",
@@ -4027,7 +4027,7 @@
         "win",
         "psv"
       ],
-      "overallScore": 81.60616949152543,
+      "overallScore": 81.60536660505238,
       "sources": {
         "vndb": {
           "score": 81.5,
@@ -4036,7 +4036,7 @@
         },
         "bangumi": {
           "score": 79,
-          "votes": 3192,
+          "votes": 3194,
           "href": "https://bgm.tv/subject/66760"
         },
         "egs": {
@@ -4081,16 +4081,16 @@
         "swi",
         "mob"
       ],
-      "overallScore": 81.58457062412013,
+      "overallScore": 81.58404954025146,
       "sources": {
         "vndb": {
           "score": 78.1,
-          "votes": 3058,
+          "votes": 3060,
           "href": "https://vndb.org/v36"
         },
         "bangumi": {
           "score": 83,
-          "votes": 2737,
+          "votes": 2738,
           "href": "https://bgm.tv/subject/232"
         },
         "egs": {
@@ -4176,16 +4176,16 @@
         "lin",
         "mac"
       ],
-      "overallScore": 81.5383497350492,
+      "overallScore": 81.52281967213115,
       "sources": {
         "vndb": {
-          "score": 82.4,
-          "votes": 588,
+          "score": 82.3,
+          "votes": 589,
           "href": "https://vndb.org/v60663"
         },
         "bangumi": {
           "score": 78,
-          "votes": 2103,
+          "votes": 2104,
           "href": "https://bgm.tv/subject/611546"
         },
         "egs": {
@@ -4230,7 +4230,7 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 81.50248940162625,
+      "overallScore": 81.5025934676859,
       "sources": {
         "vndb": {
           "score": 80.8,
@@ -4239,7 +4239,7 @@
         },
         "bangumi": {
           "score": 83,
-          "votes": 4606,
+          "votes": 4607,
           "href": "https://bgm.tv/subject/1111"
         },
         "egs": {
@@ -4407,11 +4407,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.30402340791738,
+      "overallScore": 81.30421501823938,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 5097,
+          "votes": 5099,
           "href": "https://vndb.org/v6245"
         },
         "bangumi": {
@@ -4451,11 +4451,11 @@
         "win",
         "web"
       ],
-      "overallScore": 81.26789386898517,
+      "overallScore": 81.26604525700584,
       "sources": {
         "vndb": {
           "score": 75.1,
-          "votes": 768,
+          "votes": 769,
           "href": "https://vndb.org/v599"
         },
         "bangumi": {
@@ -4500,16 +4500,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 81.23652406799029,
+      "overallScore": 81.2363539658742,
       "sources": {
         "vndb": {
           "score": 82.6,
-          "votes": 6755,
+          "votes": 6758,
           "href": "https://vndb.org/v12849"
         },
         "bangumi": {
           "score": 78,
-          "votes": 4544,
+          "votes": 4546,
           "href": "https://bgm.tv/subject/76912"
         },
         "egs": {
@@ -4543,11 +4543,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.23405551664862,
+      "overallScore": 81.23402138628985,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 5191,
+          "votes": 5193,
           "href": "https://vndb.org/v5652"
         },
         "bangumi": {
@@ -4577,7 +4577,7 @@
       "year": 2007,
       "released": "2007-11-22",
       "image": "https://t.vndb.org/cv/97/89097.jpg",
-      "lengthMinutes": 1791,
+      "lengthMinutes": 1800,
       "genres": [
         "瀬戸口廉也",
         "OVERDRIVE",
@@ -4593,16 +4593,16 @@
         "vnd",
         "web"
       ],
-      "overallScore": 81.21164651011443,
+      "overallScore": 81.2113620343762,
       "sources": {
         "vndb": {
           "score": 75.8,
-          "votes": 3156,
+          "votes": 3157,
           "href": "https://vndb.org/v414"
         },
         "bangumi": {
           "score": 84,
-          "votes": 2624,
+          "votes": 2625,
           "href": "https://bgm.tv/subject/2723"
         },
         "egs": {
@@ -4779,7 +4779,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 80.99365254472977,
+      "overallScore": 80.99272685142274,
       "sources": {
         "vndb": {
           "score": 80.8,
@@ -4788,7 +4788,7 @@
         },
         "bangumi": {
           "score": 76,
-          "votes": 2392,
+          "votes": 2393,
           "href": "https://bgm.tv/subject/292024"
         },
         "egs": {
@@ -4823,11 +4823,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.97260919872721,
+      "overallScore": 80.98348886532344,
       "sources": {
         "vndb": {
-          "score": 79.1,
-          "votes": 582,
+          "score": 79.2,
+          "votes": 583,
           "href": "https://vndb.org/v37"
         },
         "bangumi": {
@@ -4866,7 +4866,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.96242633058301,
+      "overallScore": 80.96171485543371,
       "sources": {
         "vndb": {
           "score": 80.4,
@@ -4875,7 +4875,7 @@
         },
         "bangumi": {
           "score": 79,
-          "votes": 2818,
+          "votes": 2820,
           "href": "https://bgm.tv/subject/210068"
         },
         "egs": {
@@ -4909,11 +4909,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.96117579581303,
+      "overallScore": 80.96056749785039,
       "sources": {
         "vndb": {
           "score": 79.9,
-          "votes": 348,
+          "votes": 349,
           "href": "https://vndb.org/v18495"
         },
         "bangumi": {
@@ -4953,11 +4953,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.91757925072046,
+      "overallScore": 80.91809374181724,
       "sources": {
         "vndb": {
           "score": 81.9,
-          "votes": 1558,
+          "votes": 1559,
           "href": "https://vndb.org/v25931"
         },
         "bangumi": {
@@ -5041,16 +5041,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.85008352396659,
+      "overallScore": 80.8495197063986,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 4856,
+          "votes": 4857,
           "href": "https://vndb.org/v7723"
         },
         "bangumi": {
           "score": 76,
-          "votes": 1073,
+          "votes": 1074,
           "href": "https://bgm.tv/subject/24275"
         },
         "egs": {
@@ -5084,11 +5084,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.69191365227537,
+      "overallScore": 80.59717112922002,
       "sources": {
         "vndb": {
-          "score": 81,
-          "votes": 409,
+          "score": 80.9,
+          "votes": 410,
           "href": "https://vndb.org/v8095"
         },
         "bangumi": {
@@ -5128,16 +5128,16 @@
         "win",
         "psv"
       ],
-      "overallScore": 80.56598354525056,
+      "overallScore": 80.5651619332337,
       "sources": {
         "vndb": {
           "score": 84.4,
-          "votes": 675,
+          "votes": 676,
           "href": "https://vndb.org/v10028"
         },
         "bangumi": {
           "score": 77,
-          "votes": 1800,
+          "votes": 1802,
           "href": "https://bgm.tv/subject/37755"
         },
         "egs": {
@@ -5216,16 +5216,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.52878001549188,
+      "overallScore": 80.53963235294118,
       "sources": {
         "vndb": {
-          "score": 77.9,
-          "votes": 291,
+          "score": 78,
+          "votes": 292,
           "href": "https://vndb.org/v428"
         },
         "bangumi": {
           "score": 82,
-          "votes": 1112,
+          "votes": 1113,
           "href": "https://bgm.tv/subject/20714"
         },
         "egs": {
@@ -5259,11 +5259,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.47239835728952,
+      "overallScore": 80.47348789495281,
       "sources": {
         "vndb": {
           "score": 81.8,
-          "votes": 822,
+          "votes": 823,
           "href": "https://vndb.org/v20602"
         },
         "bangumi": {
@@ -5326,6 +5326,50 @@
     },
     {
       "rank": 115,
+      "id": "v5844",
+      "titles": {
+        "en": "Kajiri Kamui Kagura",
+        "zh": "神咒神威神乐",
+        "ja": "神咒神威神楽"
+      },
+      "descriptions": {
+        "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
+        "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
+      },
+      "year": 2011,
+      "released": "2011-09-30",
+      "image": "https://t.vndb.org/cv/92/79692.jpg",
+      "lengthMinutes": 3645,
+      "genres": [
+        "LIGHT",
+        "正田崇",
+        "中二"
+      ],
+      "platforms": [
+        "win",
+        "psv"
+      ],
+      "overallScore": 80.38202123764188,
+      "sources": {
+        "vndb": {
+          "score": 84.1,
+          "votes": 427,
+          "href": "https://vndb.org/v5844"
+        },
+        "bangumi": {
+          "score": 76,
+          "votes": 124,
+          "href": "https://bgm.tv/subject/14895"
+        },
+        "egs": {
+          "score": 79.1,
+          "votes": 543,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14822"
+        }
+      }
+    },
+    {
+      "rank": 116,
       "id": "v21289",
       "titles": {
         "en": "Raging Loop",
@@ -5356,7 +5400,7 @@
         "xbo",
         "xxs"
       ],
-      "overallScore": 80.38005412092159,
+      "overallScore": 80.38011802298614,
       "sources": {
         "vndb": {
           "score": 79.3,
@@ -5365,7 +5409,7 @@
         },
         "bangumi": {
           "score": 81,
-          "votes": 5829,
+          "votes": 5830,
           "href": "https://bgm.tv/subject/215470"
         },
         "egs": {
@@ -5376,7 +5420,7 @@
       }
     },
     {
-      "rank": 116,
+      "rank": 117,
       "id": "v914",
       "titles": {
         "en": "SWAN SONG",
@@ -5400,66 +5444,22 @@
         "win",
         "and"
       ],
-      "overallScore": 80.34986900958467,
+      "overallScore": 80.34905461513894,
       "sources": {
         "vndb": {
           "score": 76.2,
-          "votes": 3678,
+          "votes": 3680,
           "href": "https://vndb.org/v914"
         },
         "bangumi": {
           "score": 81,
-          "votes": 2325,
+          "votes": 2326,
           "href": "https://bgm.tv/subject/2722"
         },
         "egs": {
           "score": 84.41,
           "votes": 2258,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=5924"
-        }
-      }
-    },
-    {
-      "rank": 117,
-      "id": "v5844",
-      "titles": {
-        "en": "Kajiri Kamui Kagura",
-        "zh": "神咒神威神乐",
-        "ja": "神咒神威神楽"
-      },
-      "descriptions": {
-        "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
-        "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
-      },
-      "year": 2011,
-      "released": "2011-09-30",
-      "image": "https://t.vndb.org/cv/92/79692.jpg",
-      "lengthMinutes": 3645,
-      "genres": [
-        "LIGHT",
-        "正田崇",
-        "中二"
-      ],
-      "platforms": [
-        "win",
-        "psv"
-      ],
-      "overallScore": 80.34807621839502,
-      "sources": {
-        "vndb": {
-          "score": 84,
-          "votes": 426,
-          "href": "https://vndb.org/v5844"
-        },
-        "bangumi": {
-          "score": 76,
-          "votes": 124,
-          "href": "https://bgm.tv/subject/14895"
-        },
-        "egs": {
-          "score": 79.1,
-          "votes": 543,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14822"
         }
       }
     },
@@ -5583,11 +5583,11 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 80.24911594963274,
+      "overallScore": 80.24930856643357,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 7859,
+          "votes": 7863,
           "href": "https://vndb.org/v17102"
         },
         "bangumi": {
@@ -5630,11 +5630,11 @@
         "psp",
         "swi"
       ],
-      "overallScore": 80.24048182404817,
+      "overallScore": 80.24116509028374,
       "sources": {
         "vndb": {
           "score": 81.3,
-          "votes": 4027,
+          "votes": 4030,
           "href": "https://vndb.org/v548"
         },
         "bangumi": {
@@ -5707,7 +5707,7 @@
       "year": 2020,
       "released": "2020-05-29",
       "image": "https://t.vndb.org/cv/93/81093.jpg",
-      "lengthMinutes": 882,
+      "lengthMinutes": 900,
       "genres": [
         "Visual novel"
       ],
@@ -5757,11 +5757,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.09860154905336,
+      "overallScore": 80.09825806451613,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 442,
+          "votes": 443,
           "href": "https://vndb.org/v38429"
         },
         "bangumi": {
@@ -5843,11 +5843,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.05673703256936,
+      "overallScore": 80.05694394213383,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 2515,
+          "votes": 2517,
           "href": "https://vndb.org/v20598"
         },
         "bangumi": {
@@ -5887,11 +5887,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.04122534037232,
+      "overallScore": 80.04112237810807,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 2327,
+          "votes": 2328,
           "href": "https://vndb.org/v2047"
         },
         "bangumi": {
@@ -5935,16 +5935,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.01465789473684,
+      "overallScore": 80.01441142077567,
       "sources": {
         "vndb": {
           "score": 81.5,
-          "votes": 3924,
+          "votes": 3925,
           "href": "https://vndb.org/v21852"
         },
         "bangumi": {
           "score": 76,
-          "votes": 3405,
+          "votes": 3406,
           "href": "https://bgm.tv/subject/225784"
         },
         "egs": {
@@ -5980,11 +5980,11 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 79.85337726523889,
+      "overallScore": 79.85350588235295,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 2773,
+          "votes": 2774,
           "href": "https://vndb.org/v14265"
         },
         "bangumi": {
@@ -6023,11 +6023,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.74469464218808,
+      "overallScore": 79.74461135044015,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 801,
+          "votes": 802,
           "href": "https://vndb.org/v470"
         },
         "bangumi": {
@@ -6066,11 +6066,11 @@
       "platforms": [
         "nds"
       ],
-      "overallScore": 79.66804835924007,
+      "overallScore": 79.66758620689656,
       "sources": {
         "vndb": {
           "score": 79.4,
-          "votes": 482,
+          "votes": 483,
           "href": "https://vndb.org/v4617"
         },
         "bangumi": {
@@ -6220,16 +6220,16 @@
         "web",
         "mob"
       ],
-      "overallScore": 79.59183315588402,
+      "overallScore": 79.59192387153321,
       "sources": {
         "vndb": {
           "score": 75.5,
-          "votes": 2906,
+          "votes": 2907,
           "href": "https://vndb.org/v70"
         },
         "bangumi": {
           "score": 82,
-          "votes": 3675,
+          "votes": 3677,
           "href": "https://bgm.tv/subject/1168"
         },
         "egs": {
@@ -6253,8 +6253,8 @@
       },
       "year": 2014,
       "released": "2014-08-18",
-      "image": "https://t.vndb.org/cv/65/79365.jpg",
-      "lengthMinutes": 906,
+      "image": "https://t.vndb.org/cv/53/87453.jpg",
+      "lengthMinutes": 908,
       "genres": [
         "Visual novel"
       ],
@@ -6267,11 +6267,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.56182547259881,
+      "overallScore": 79.56183276059565,
       "sources": {
         "vndb": {
           "score": 79.6,
-          "votes": 5186,
+          "votes": 5187,
           "href": "https://vndb.org/v18872"
         },
         "bangumi": {
@@ -6416,16 +6416,16 @@
         "web",
         "mob"
       ],
-      "overallScore": 79.44764153874837,
+      "overallScore": 79.44794980119283,
       "sources": {
         "vndb": {
           "score": 75.1,
-          "votes": 7223,
+          "votes": 7225,
           "href": "https://vndb.org/v10"
         },
         "bangumi": {
           "score": 84,
-          "votes": 6738,
+          "votes": 6741,
           "href": "https://bgm.tv/subject/1167"
         },
         "egs": {
@@ -6459,16 +6459,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.42946859903381,
+      "overallScore": 79.42798552472858,
       "sources": {
         "vndb": {
           "score": 82.6,
-          "votes": 826,
+          "votes": 827,
           "href": "https://vndb.org/v37651"
         },
         "bangumi": {
           "score": 76,
-          "votes": 1118,
+          "votes": 1120,
           "href": "https://bgm.tv/subject/417463"
         },
         "egs": {
@@ -6584,7 +6584,7 @@
       "year": 2012,
       "released": "2012-10-26",
       "image": "https://t.vndb.org/cv/94/79894.jpg",
-      "lengthMinutes": 2411,
+      "lengthMinutes": 2422,
       "genres": [
         "Navel",
         "伪娘",
@@ -6597,7 +6597,7 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 79.39332244427362,
+      "overallScore": 79.39267050912582,
       "sources": {
         "vndb": {
           "score": 79.5,
@@ -6606,7 +6606,7 @@
         },
         "bangumi": {
           "score": 76,
-          "votes": 5397,
+          "votes": 5399,
           "href": "https://bgm.tv/subject/44123"
         },
         "egs": {
@@ -6642,7 +6642,7 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.214041129657,
+      "overallScore": 79.21387014998943,
       "sources": {
         "vndb": {
           "score": 82,
@@ -6651,7 +6651,7 @@
         },
         "bangumi": {
           "score": 78,
-          "votes": 4586,
+          "votes": 4587,
           "href": "https://bgm.tv/subject/111552"
         },
         "egs": {
@@ -6663,52 +6663,6 @@
     },
     {
       "rank": 144,
-      "id": "v776",
-      "titles": {
-        "en": "Rui wa Tomo o Yobu",
-        "zh": "智以泪聚",
-        "ja": "るいは智を呼ぶ"
-      },
-      "descriptions": {
-        "en": "Wakutsu Tomo was brought up by his mother as a girl due to a small mark he has on his body. After his mother's death, he discovers via her will that she emphasizes Tomo continue to live as a female, and following this, Tomo starts to go through more troubles in his life. Tomo soon discovers that he is linked with five girls who are around his age as a second year high school student. These girls happen to have the same mark he has, and also have been going through hardships in their lives. Tomo and these five girls decide to form a pact to stay together and support each other to solve each of their problems and to bring peace to their lives. The title Rui wa Tomo o Yobu is also a Japanese proverb equivalent to the English proverb \"birds of a feather flock together\" when written with the kanji and kana 類は友を呼ぶ. [From Wikipedia]",
-        "zh": "“早上好，和久津小姐。我可以吻您吗？” “不行。” 这是三天前。平稳的清晨，与同学之间无伤大雅的日常。 “要上咯！听好，给我打起精神来！” “比起理想主义，我更信奉现实主义！” 这是三天后。从燃烧大厦的屋顶纵身跃下，身后是都市传说中黑色骑手的穷追不舍。 命运的降临，从来不容分说。它总是如此任性，对我们的处境不屑一顾。 皆元泪，无家可归。 花城花鸡，为夺回失去之物而来。 鸣泷心和，在寻找消失的未婚夫。 茅场茜子，正承受着父亲烂摊子的无妄之灾。 白鞘伊代，孑然一身。 以及—— 伪装优等生的和久津智，已是濒临绝境。 智的身上有一枚印记。那是一枚如同宿命、又如同烙印般的小小印记。 想必，它从很久以前，就预示着这多舛的命运。 自从收到亡母的来信，麻烦便如影随形，仿佛让她步入了雷区。 也像是宿命的安排，泪眼婆娑的智，遇见了其他的少女们。而在她们身上，都有着与智相同形状的印记。 为了对抗这荒诞不经、被诅咒的青春，六名既非同心、亦非一体的少女，结成了同盟。 “简而言之，这是同盟。是无法撕毁的契约，无法背叛的誓言，也是束缚彼此的制约。我们将交换口头的约定，拉钩，签署姓名，在血书上按下指印，用血墨在黑色羊皮纸上写下盟约。” “独自无法战斗，便联手。一根箭矢易折，五六根捆在一起便坚不可摧。这是利害一致，是互相利用。对彼此的缺点视而不见，借用对方的长处。为他人的失败善后，也分享自己赢得的战果。” “不是为了谁，而是为了自己。纯粹，为了自己。” “我们将成为一个‘狼群’。而狼群，正是为了互相守护而存在。” 这群棱角分明的少女们，梦想着终将到来的安稳岁月，正以全部身心在绝境中疾驰。不知不何时，她们之间结下了牢固的羁绊。 但是。 和久津智的心中，隐藏着一个连同伴都无法言说的秘密。 她，其实是个“男孩”—— 「おはようございます、和久津さま。キスしてよろしいですか？」 「だめ」 これが三日前。 平穏無事な朝、同級生とのたわいもない日常。 「いくわよ、いいわね、気合いを入れて！」 「物事は精神論より現実主義で！」 その三日後。 燃えるビルの屋上からダイブして、都市伝説の黒いライダーに追いかけられた。 運命はいつだって問答無用にやってくる。自分たちをお構いなしに自分勝手に巡っていく。 皆元るいは、家なし子だった。 花城花鶏は、奪われたものを取り返すためにやってきた。 鳴滝こよりは、消えた婚約者を探していた。 茅場茜子は、父の不始末のとばっちりを受けていた。 白鞘伊代は、ひとりぼっちだった。 そして。 猫かぶりの優等生、和久津智は断末魔だった。 智には痣がある。宿命のような運命のような、烙印めいた小さな痣だ。 その痣は、きっと昔から、ろくでもない先行きを予告していたのだろう。 死んだ母から手紙が届いて以来、地雷原に迷い込んだように引きも切らずトラブルが押しかける。 宿命のように運命のように、涙目の智が出会った少女たちの身体には、智と同じ形の痣があった。 言語道断な呪われた青春と対峙するために、一心でもなく同体でもない、六人の少女が同盟を結ぶ。 「つまり、これは同盟だ。破られない契約、裏切られない誓約、あるいは互いを縛る制約でもある。 僕たちは口約束をかわす、指切りをする、サインを交換し、血判状に徴を押して、黒い羊皮紙に血のインクでしたためる」 「一人で戦えないから力を合わせる。一本の矢が折れるなら五本六本と束ねてしまえばいい。 利害の一致だ。利用の関係だ。気に入らないところに目をつぶり、相手の秀でている部分の力を借りる。 誰かの失敗をフォローして、自分の勝ち得たものを分け与える」 「誰かのためじゃなく自分のために、自身のために」 「僕たちはひとつの〝群れ〟になる。群れはお互いを守るためのものなんだ」 いつか来る平穏無事な日々を夢見て、全身全霊で疾走するでこぼこだらけの少女たちは、"
-      },
-      "year": 2008,
-      "released": "2008-06-26",
-      "image": "https://t.vndb.org/cv/96/88196.jpg",
-      "lengthMinutes": 2359,
-      "genres": [
-        "伪娘",
-        "暁WORKS",
-        "女装"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "ps3",
-        "psv"
-      ],
-      "overallScore": 79.18996257796258,
-      "sources": {
-        "vndb": {
-          "score": 81.7,
-          "votes": 387,
-          "href": "https://vndb.org/v776"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 534,
-          "href": "https://bgm.tv/subject/10767"
-        },
-        "egs": {
-          "score": 79.86,
-          "votes": 1791,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10329"
-        }
-      }
-    },
-    {
-      "rank": 145,
       "id": "v4936",
       "titles": {
         "en": "Sona-Nyl of the Violet Shadows ~What Beautiful Memories~",
@@ -6749,6 +6703,52 @@
           "score": 79.33,
           "votes": 378,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14286"
+        }
+      }
+    },
+    {
+      "rank": 145,
+      "id": "v776",
+      "titles": {
+        "en": "Rui wa Tomo o Yobu",
+        "zh": "智以泪聚",
+        "ja": "るいは智を呼ぶ"
+      },
+      "descriptions": {
+        "en": "Wakutsu Tomo was brought up by his mother as a girl due to a small mark he has on his body. After his mother's death, he discovers via her will that she emphasizes Tomo continue to live as a female, and following this, Tomo starts to go through more troubles in his life. Tomo soon discovers that he is linked with five girls who are around his age as a second year high school student. These girls happen to have the same mark he has, and also have been going through hardships in their lives. Tomo and these five girls decide to form a pact to stay together and support each other to solve each of their problems and to bring peace to their lives. The title Rui wa Tomo o Yobu is also a Japanese proverb equivalent to the English proverb \"birds of a feather flock together\" when written with the kanji and kana 類は友を呼ぶ. [From Wikipedia]",
+        "zh": "“早上好，和久津小姐。我可以吻您吗？” “不行。” 这是三天前。平稳的清晨，与同学之间无伤大雅的日常。 “要上咯！听好，给我打起精神来！” “比起理想主义，我更信奉现实主义！” 这是三天后。从燃烧大厦的屋顶纵身跃下，身后是都市传说中黑色骑手的穷追不舍。 命运的降临，从来不容分说。它总是如此任性，对我们的处境不屑一顾。 皆元泪，无家可归。 花城花鸡，为夺回失去之物而来。 鸣泷心和，在寻找消失的未婚夫。 茅场茜子，正承受着父亲烂摊子的无妄之灾。 白鞘伊代，孑然一身。 以及—— 伪装优等生的和久津智，已是濒临绝境。 智的身上有一枚印记。那是一枚如同宿命、又如同烙印般的小小印记。 想必，它从很久以前，就预示着这多舛的命运。 自从收到亡母的来信，麻烦便如影随形，仿佛让她步入了雷区。 也像是宿命的安排，泪眼婆娑的智，遇见了其他的少女们。而在她们身上，都有着与智相同形状的印记。 为了对抗这荒诞不经、被诅咒的青春，六名既非同心、亦非一体的少女，结成了同盟。 “简而言之，这是同盟。是无法撕毁的契约，无法背叛的誓言，也是束缚彼此的制约。我们将交换口头的约定，拉钩，签署姓名，在血书上按下指印，用血墨在黑色羊皮纸上写下盟约。” “独自无法战斗，便联手。一根箭矢易折，五六根捆在一起便坚不可摧。这是利害一致，是互相利用。对彼此的缺点视而不见，借用对方的长处。为他人的失败善后，也分享自己赢得的战果。” “不是为了谁，而是为了自己。纯粹，为了自己。” “我们将成为一个‘狼群’。而狼群，正是为了互相守护而存在。” 这群棱角分明的少女们，梦想着终将到来的安稳岁月，正以全部身心在绝境中疾驰。不知不何时，她们之间结下了牢固的羁绊。 但是。 和久津智的心中，隐藏着一个连同伴都无法言说的秘密。 她，其实是个“男孩”—— 「おはようございます、和久津さま。キスしてよろしいですか？」 「だめ」 これが三日前。 平穏無事な朝、同級生とのたわいもない日常。 「いくわよ、いいわね、気合いを入れて！」 「物事は精神論より現実主義で！」 その三日後。 燃えるビルの屋上からダイブして、都市伝説の黒いライダーに追いかけられた。 運命はいつだって問答無用にやってくる。自分たちをお構いなしに自分勝手に巡っていく。 皆元るいは、家なし子だった。 花城花鶏は、奪われたものを取り返すためにやってきた。 鳴滝こよりは、消えた婚約者を探していた。 茅場茜子は、父の不始末のとばっちりを受けていた。 白鞘伊代は、ひとりぼっちだった。 そして。 猫かぶりの優等生、和久津智は断末魔だった。 智には痣がある。宿命のような運命のような、烙印めいた小さな痣だ。 その痣は、きっと昔から、ろくでもない先行きを予告していたのだろう。 死んだ母から手紙が届いて以来、地雷原に迷い込んだように引きも切らずトラブルが押しかける。 宿命のように運命のように、涙目の智が出会った少女たちの身体には、智と同じ形の痣があった。 言語道断な呪われた青春と対峙するために、一心でもなく同体でもない、六人の少女が同盟を結ぶ。 「つまり、これは同盟だ。破られない契約、裏切られない誓約、あるいは互いを縛る制約でもある。 僕たちは口約束をかわす、指切りをする、サインを交換し、血判状に徴を押して、黒い羊皮紙に血のインクでしたためる」 「一人で戦えないから力を合わせる。一本の矢が折れるなら五本六本と束ねてしまえばいい。 利害の一致だ。利用の関係だ。気に入らないところに目をつぶり、相手の秀でている部分の力を借りる。 誰かの失敗をフォローして、自分の勝ち得たものを分け与える」 「誰かのためじゃなく自分のために、自身のために」 「僕たちはひとつの〝群れ〟になる。群れはお互いを守るためのものなんだ」 いつか来る平穏無事な日々を夢見て、全身全霊で疾走するでこぼこだらけの少女たちは、"
+      },
+      "year": 2008,
+      "released": "2008-06-26",
+      "image": "https://t.vndb.org/cv/96/88196.jpg",
+      "lengthMinutes": 2359,
+      "genres": [
+        "伪娘",
+        "暁WORKS",
+        "女装"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "ps3",
+        "psv"
+      ],
+      "overallScore": 79.17990577802411,
+      "sources": {
+        "vndb": {
+          "score": 81.6,
+          "votes": 388,
+          "href": "https://vndb.org/v776"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 534,
+          "href": "https://bgm.tv/subject/10767"
+        },
+        "egs": {
+          "score": 79.86,
+          "votes": 1791,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10329"
         }
       }
     },
@@ -6798,6 +6798,49 @@
     },
     {
       "rank": 147,
+      "id": "v20599",
+      "titles": {
+        "en": "Maji de Watashi ni Koishinasai! A-2",
+        "zh": "真剣で私に恋しなさい！A-2",
+        "ja": "真剣で私に恋しなさい！A-2"
+      },
+      "descriptions": {
+        "en": "A fandisc featuring routes for Seiso and Cookie 4 IS, as well as an after story for Monshiro.",
+        "zh": "大ヒット「武士娘恋愛ADV」のアペンド第2弾！ 「真剣で私に恋しなさい！」「真剣で私に恋しなさい！S」で、人気はあったもののストーリーが掘り下げられなかったキャラクター達が活き活きと活躍します！ 今回のヒロインは、めちゃかわ、だけど実は…… な二面性ガール「葉桜清楚」、みなとそふとデビュー作より登場している九鬼財閥の末妹「九鬼紋白」、九鬼財閥が生み出した最新型御奉仕ロボット「クッキー4IS」の3人。 今回各キャラも、個性と魅力が盛りだくさんのてんこ盛りっ！ シナリオライター タカヒロが生み出す、テンポの良い掛け合いや、ギャグの数々も必見！ もちろん、18禁なので、ドキドキ、ムフフな展開もタップリ楽しめます！ 「まじこい」シリーズをプレイしたことのない人も、既にプレイしている人も、ドキドキワクワクな学園恋愛生活をお楽しみ下さい！"
+      },
+      "year": 2013,
+      "released": "2013-07-12",
+      "image": "https://t.vndb.org/cv/45/88945.jpg",
+      "lengthMinutes": 900,
+      "genres": [
+        "みなとそふと",
+        "真剑恋",
+        "タカヒロ"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 79.07387929530788,
+      "sources": {
+        "vndb": {
+          "score": 79.5,
+          "votes": 2228,
+          "href": "https://vndb.org/v20599"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 73,
+          "href": "https://bgm.tv/subject/126957"
+        },
+        "egs": {
+          "score": 78.05,
+          "votes": 377,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17716"
+        }
+      }
+    },
+    {
+      "rank": 148,
       "id": "v29443",
       "titles": {
         "en": "Stella of The End",
@@ -6824,11 +6867,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.08082932603388,
+      "overallScore": 79.0535361975893,
       "sources": {
         "vndb": {
-          "score": 81.1,
-          "votes": 1903,
+          "score": 81,
+          "votes": 1906,
           "href": "https://vndb.org/v29443"
         },
         "bangumi": {
@@ -6840,49 +6883,6 @@
           "score": 85.17,
           "votes": 1047,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=31597"
-        }
-      }
-    },
-    {
-      "rank": 148,
-      "id": "v20599",
-      "titles": {
-        "en": "Maji de Watashi ni Koishinasai! A-2",
-        "zh": "真剣で私に恋しなさい！A-2",
-        "ja": "真剣で私に恋しなさい！A-2"
-      },
-      "descriptions": {
-        "en": "A fandisc featuring routes for Seiso and Cookie 4 IS, as well as an after story for Monshiro.",
-        "zh": "大ヒット「武士娘恋愛ADV」のアペンド第2弾！ 「真剣で私に恋しなさい！」「真剣で私に恋しなさい！S」で、人気はあったもののストーリーが掘り下げられなかったキャラクター達が活き活きと活躍します！ 今回のヒロインは、めちゃかわ、だけど実は…… な二面性ガール「葉桜清楚」、みなとそふとデビュー作より登場している九鬼財閥の末妹「九鬼紋白」、九鬼財閥が生み出した最新型御奉仕ロボット「クッキー4IS」の3人。 今回各キャラも、個性と魅力が盛りだくさんのてんこ盛りっ！ シナリオライター タカヒロが生み出す、テンポの良い掛け合いや、ギャグの数々も必見！ もちろん、18禁なので、ドキドキ、ムフフな展開もタップリ楽しめます！ 「まじこい」シリーズをプレイしたことのない人も、既にプレイしている人も、ドキドキワクワクな学園恋愛生活をお楽しみ下さい！"
-      },
-      "year": 2013,
-      "released": "2013-07-12",
-      "image": "https://t.vndb.org/cv/45/88945.jpg",
-      "lengthMinutes": 900,
-      "genres": [
-        "みなとそふと",
-        "真剑恋",
-        "タカヒロ"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 79.07358177692441,
-      "sources": {
-        "vndb": {
-          "score": 79.5,
-          "votes": 2226,
-          "href": "https://vndb.org/v20599"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 73,
-          "href": "https://bgm.tv/subject/126957"
-        },
-        "egs": {
-          "score": 78.05,
-          "votes": 377,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17716"
         }
       }
     },
@@ -6913,16 +6913,16 @@
         "dvd",
         "psv"
       ],
-      "overallScore": 79.02848857708221,
+      "overallScore": 79.02838171288802,
       "sources": {
         "vndb": {
           "score": 80.3,
-          "votes": 8111,
+          "votes": 8113,
           "href": "https://vndb.org/v810"
         },
         "bangumi": {
           "score": 75,
-          "votes": 3793,
+          "votes": 3794,
           "href": "https://bgm.tv/subject/1130"
         },
         "egs": {
@@ -6960,11 +6960,11 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 79.02229945355191,
+      "overallScore": 79.00553079947576,
       "sources": {
         "vndb": {
-          "score": 78.6,
-          "votes": 752,
+          "score": 78.5,
+          "votes": 755,
           "href": "https://vndb.org/v10557"
         },
         "bangumi": {
@@ -7061,16 +7061,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 78.81702424989724,
+      "overallScore": 78.81666118758989,
       "sources": {
         "vndb": {
           "score": 80.1,
-          "votes": 1748,
+          "votes": 1749,
           "href": "https://vndb.org/v7302"
         },
         "bangumi": {
           "score": 74,
-          "votes": 3256,
+          "votes": 3257,
           "href": "https://bgm.tv/subject/19002"
         },
         "egs": {
@@ -7161,16 +7161,16 @@
         "swi",
         "web"
       ],
-      "overallScore": 78.68142467603293,
+      "overallScore": 78.6811604662634,
       "sources": {
         "vndb": {
           "score": 78.8,
-          "votes": 18866,
+          "votes": 18871,
           "href": "https://vndb.org/v945"
         },
         "bangumi": {
           "score": 73,
-          "votes": 251,
+          "votes": 252,
           "href": "https://bgm.tv/subject/28710"
         },
         "egs": {
@@ -7339,7 +7339,7 @@
         "psp",
         "mob"
       ],
-      "overallScore": 78.53728481714074,
+      "overallScore": 78.53597858197932,
       "sources": {
         "vndb": {
           "score": 79.8,
@@ -7348,7 +7348,7 @@
         },
         "bangumi": {
           "score": 75,
-          "votes": 2184,
+          "votes": 2186,
           "href": "https://bgm.tv/subject/7700"
         },
         "egs": {
@@ -7382,11 +7382,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.48813397957417,
+      "overallScore": 78.47346426717425,
       "sources": {
         "vndb": {
-          "score": 79.3,
-          "votes": 431,
+          "score": 79.2,
+          "votes": 432,
           "href": "https://vndb.org/v16166"
         },
         "bangumi": {
@@ -7472,16 +7472,16 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 78.34812477718361,
+      "overallScore": 78.38370990734141,
       "sources": {
         "vndb": {
-          "score": 80.8,
-          "votes": 1091,
+          "score": 80.9,
+          "votes": 1090,
           "href": "https://vndb.org/v16493"
         },
         "bangumi": {
           "score": 75,
-          "votes": 1525,
+          "votes": 1527,
           "href": "https://bgm.tv/subject/122158"
         },
         "egs": {
@@ -7655,16 +7655,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.25956101490132,
+      "overallScore": 78.2601918433056,
       "sources": {
         "vndb": {
           "score": 80.5,
-          "votes": 2802,
+          "votes": 2806,
           "href": "https://vndb.org/v27519"
         },
         "bangumi": {
           "score": 74,
-          "votes": 3294,
+          "votes": 3295,
           "href": "https://bgm.tv/subject/297734"
         },
         "egs": {
@@ -7698,7 +7698,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.24804469273744,
+      "overallScore": 78.24316279069768,
       "sources": {
         "vndb": {
           "score": 83.2,
@@ -7707,7 +7707,7 @@
         },
         "bangumi": {
           "score": 73,
-          "votes": 474,
+          "votes": 475,
           "href": "https://bgm.tv/subject/403275"
         },
         "egs": {
@@ -7743,7 +7743,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 78.17672368189031,
+      "overallScore": 78.17525118984663,
       "sources": {
         "vndb": {
           "score": 80.6,
@@ -7752,7 +7752,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 2120,
+          "votes": 2122,
           "href": "https://bgm.tv/subject/267448"
         },
         "egs": {
@@ -7872,7 +7872,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 77.87580893682588,
+      "overallScore": 77.87205542725174,
       "sources": {
         "vndb": {
           "score": 79.5,
@@ -7881,7 +7881,7 @@
         },
         "bangumi": {
           "score": 73,
-          "votes": 362,
+          "votes": 363,
           "href": "https://bgm.tv/subject/313964"
         },
         "egs": {
@@ -7923,16 +7923,16 @@
         "swi",
         "web"
       ],
-      "overallScore": 77.84584882280049,
+      "overallScore": 77.84730612965907,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 1372,
+          "votes": 1376,
           "href": "https://vndb.org/v58641"
         },
         "bangumi": {
           "score": 76,
-          "votes": 1415,
+          "votes": 1417,
           "href": "https://bgm.tv/subject/604105"
         },
         "egs": {
@@ -7957,7 +7957,7 @@
       "year": 2013,
       "released": "2013-06-28",
       "image": "https://t.vndb.org/cv/07/77907.jpg",
-      "lengthMinutes": 903,
+      "lengthMinutes": 902,
       "genres": [
         "Nitro+",
         "METAGAME",
@@ -7970,16 +7970,16 @@
         "and",
         "swi"
       ],
-      "overallScore": 77.8228678636555,
+      "overallScore": 77.82291053148225,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 8650,
+          "votes": 8653,
           "href": "https://vndb.org/v7738"
         },
         "bangumi": {
           "score": 74,
-          "votes": 3913,
+          "votes": 3914,
           "href": "https://bgm.tv/subject/59842"
         },
         "egs": {
@@ -8103,16 +8103,16 @@
         "win",
         "psv"
       ],
-      "overallScore": 77.66564239014748,
+      "overallScore": 77.66556163550692,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 1479,
+          "votes": 1480,
           "href": "https://vndb.org/v5834"
         },
         "bangumi": {
           "score": 74,
-          "votes": 2557,
+          "votes": 2558,
           "href": "https://bgm.tv/subject/14435"
         },
         "egs": {
@@ -8147,16 +8147,16 @@
         "win",
         "bdp"
       ],
-      "overallScore": 77.62909592641262,
+      "overallScore": 77.63143644957984,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 593,
+          "votes": 595,
           "href": "https://vndb.org/v1483"
         },
         "bangumi": {
           "score": 75,
-          "votes": 1211,
+          "votes": 1212,
           "href": "https://bgm.tv/subject/3591"
         },
         "egs": {
@@ -8191,11 +8191,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 77.56397748592872,
+      "overallScore": 77.5686445971268,
       "sources": {
         "vndb": {
           "score": 81.3,
-          "votes": 623,
+          "votes": 624,
           "href": "https://vndb.org/v32555"
         },
         "bangumi": {
@@ -8282,11 +8282,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 77.34483379038193,
+      "overallScore": 77.34508192335986,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 2320,
+          "votes": 2321,
           "href": "https://vndb.org/v8158"
         },
         "bangumi": {
@@ -8325,16 +8325,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 77.24037049982525,
+      "overallScore": 77.24102653631284,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 662,
+          "votes": 664,
           "href": "https://vndb.org/v57252"
         },
         "bangumi": {
           "score": 75,
-          "votes": 1557,
+          "votes": 1558,
           "href": "https://bgm.tv/subject/566420"
         },
         "egs": {
@@ -8505,11 +8505,11 @@
         "bdp",
         "swi"
       ],
-      "overallScore": 76.59917286521869,
+      "overallScore": 76.60101694915255,
       "sources": {
         "vndb": {
           "score": 79.7,
-          "votes": 512,
+          "votes": 513,
           "href": "https://vndb.org/v15679"
         },
         "bangumi": {
@@ -8593,11 +8593,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 76.41724854841732,
+      "overallScore": 76.41817824377458,
       "sources": {
         "vndb": {
           "score": 78.9,
-          "votes": 1539,
+          "votes": 1540,
           "href": "https://vndb.org/v13774"
         },
         "bangumi": {
@@ -8637,11 +8637,11 @@
         "win",
         "web"
       ],
-      "overallScore": 76.37525175644029,
+      "overallScore": 76.37595902439026,
       "sources": {
         "vndb": {
           "score": 80,
-          "votes": 1755,
+          "votes": 1756,
           "href": "https://vndb.org/v6985"
         },
         "bangumi": {
@@ -8788,52 +8788,6 @@
     },
     {
       "rank": 191,
-      "id": "v29661",
-      "titles": {
-        "en": "Virche Evermore: -ErroR:salvation-",
-        "zh": "终远的威尔修 -ErroR:salvation-",
-        "ja": "終遠のヴィルシュ -ErroR:salvation-"
-      },
-      "descriptions": {
-        "en": "Arpéchéle is a small island country surrounded by the sea and black flowers of misfortune called Lycoris Noirges. The people of this country are born with a curse that leads to death at the age of 23. The people of the country lament and oppose their short-lived fates. After many years of research, a system was created—a “memory download” system. Once the body dies, the memories may live on in a clone known as a “Reliver”. These Relivers continue to resist their fate for another 23 years. The story follows a girl known as “Death,” as everyone she is involved with dies before the curse can consume them. Just as she is about to end her own life in regret, a mysterious man who calls himself the “Watchman of Death” appears before her. Under the watchman’s guidance, the girl will approach the truth of the various mysteries of death that haunts this country, whether she likes it or not… Without knowing that despair is the fate that awaits those who are loved by Death. [From Aksys Games]",
-        "zh": "西ヨーロッパの小国・アルペシェール。 四方を海と黒き災いの花――リコリス・ノワージュに囲まれたこの国の人間は 23歳までに死に至る《死の呪い》を抱いて生まれてくる。 万人に等しく死が降り注ぐアルペシェールは、いつしかこう呼ばれるようになった。 ――死神に魅入られた国、と。 国民は短命である自分たちの運命を嘆き、抗う。 そして長年にわたる研究の末、あるシステムを創り出した。 23歳までに死を迎える肉体を捨て、記憶だけを生き永らえさせる――“記憶のダウンロード”。 “記憶のダウンロード”によって永続的に生き続ける人々は“リライバー”と呼ばれ、 短命に抗い続けている。 時を同じくして、関わる者全てが不幸になることから《死神》と呼ばれる少女がいた。 人生を嘆いた少女が自ら生を終わらせようとした瞬間、 目の前に《死の番人》だと名乗る謎の男が現れる。 番人の導きにより、少女は否応なしにこの国に巣食う《様々な死の謎》に近づくこととなる。 死神に魅入られた者の運命が行きつく先は――絶望だと知らずに。"
-      },
-      "year": 2021,
-      "released": "2021-10-07",
-      "image": "https://t.vndb.org/cv/55/88055.jpg",
-      "lengthMinutes": 3300,
-      "genres": [
-        "乙女向",
-        "中山智美",
-        "乙女ゲーム"
-      ],
-      "platforms": [
-        "win",
-        "ios",
-        "and",
-        "swi"
-      ],
-      "overallScore": 76.17394984326017,
-      "sources": {
-        "vndb": {
-          "score": 82.1,
-          "votes": 700,
-          "href": "https://vndb.org/v29661"
-        },
-        "bangumi": {
-          "score": 53,
-          "votes": 200,
-          "href": "https://bgm.tv/subject/320129"
-        },
-        "egs": {
-          "score": 84.71,
-          "votes": 38,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=30590"
-        }
-      }
-    },
-    {
-      "rank": 192,
       "id": "v25912",
       "titles": {
         "en": "Cupid Parasite",
@@ -8873,6 +8827,52 @@
           "score": 77.38,
           "votes": 8,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29008"
+        }
+      }
+    },
+    {
+      "rank": 192,
+      "id": "v29661",
+      "titles": {
+        "en": "Virche Evermore: -ErroR:salvation-",
+        "zh": "终远的威尔修 -ErroR:salvation-",
+        "ja": "終遠のヴィルシュ -ErroR:salvation-"
+      },
+      "descriptions": {
+        "en": "Arpéchéle is a small island country surrounded by the sea and black flowers of misfortune called Lycoris Noirges. The people of this country are born with a curse that leads to death at the age of 23. The people of the country lament and oppose their short-lived fates. After many years of research, a system was created—a “memory download” system. Once the body dies, the memories may live on in a clone known as a “Reliver”. These Relivers continue to resist their fate for another 23 years. The story follows a girl known as “Death,” as everyone she is involved with dies before the curse can consume them. Just as she is about to end her own life in regret, a mysterious man who calls himself the “Watchman of Death” appears before her. Under the watchman’s guidance, the girl will approach the truth of the various mysteries of death that haunts this country, whether she likes it or not… Without knowing that despair is the fate that awaits those who are loved by Death. [From Aksys Games]",
+        "zh": "西ヨーロッパの小国・アルペシェール。 四方を海と黒き災いの花――リコリス・ノワージュに囲まれたこの国の人間は 23歳までに死に至る《死の呪い》を抱いて生まれてくる。 万人に等しく死が降り注ぐアルペシェールは、いつしかこう呼ばれるようになった。 ――死神に魅入られた国、と。 国民は短命である自分たちの運命を嘆き、抗う。 そして長年にわたる研究の末、あるシステムを創り出した。 23歳までに死を迎える肉体を捨て、記憶だけを生き永らえさせる――“記憶のダウンロード”。 “記憶のダウンロード”によって永続的に生き続ける人々は“リライバー”と呼ばれ、 短命に抗い続けている。 時を同じくして、関わる者全てが不幸になることから《死神》と呼ばれる少女がいた。 人生を嘆いた少女が自ら生を終わらせようとした瞬間、 目の前に《死の番人》だと名乗る謎の男が現れる。 番人の導きにより、少女は否応なしにこの国に巣食う《様々な死の謎》に近づくこととなる。 死神に魅入られた者の運命が行きつく先は――絶望だと知らずに。"
+      },
+      "year": 2021,
+      "released": "2021-10-07",
+      "image": "https://t.vndb.org/cv/55/88055.jpg",
+      "lengthMinutes": 3300,
+      "genres": [
+        "乙女向",
+        "中山智美",
+        "乙女ゲーム"
+      ],
+      "platforms": [
+        "win",
+        "ios",
+        "and",
+        "swi"
+      ],
+      "overallScore": 76.10080459770114,
+      "sources": {
+        "vndb": {
+          "score": 82,
+          "votes": 700,
+          "href": "https://vndb.org/v29661"
+        },
+        "bangumi": {
+          "score": 53,
+          "votes": 200,
+          "href": "https://bgm.tv/subject/320129"
+        },
+        "egs": {
+          "score": 84.71,
+          "votes": 38,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=30590"
         }
       }
     },
@@ -8950,11 +8950,11 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 75.92264019958782,
+      "overallScore": 75.92348118425333,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 742,
+          "votes": 743,
           "href": "https://vndb.org/v3271"
         },
         "bangumi": {
@@ -9038,7 +9038,7 @@
         "win",
         "web"
       ],
-      "overallScore": 75.80955521667302,
+      "overallScore": 75.80782492694702,
       "sources": {
         "vndb": {
           "score": 81.1,
@@ -9047,7 +9047,7 @@
         },
         "bangumi": {
           "score": 69,
-          "votes": 1933,
+          "votes": 1934,
           "href": "https://bgm.tv/subject/561526"
         },
         "egs": {
@@ -9082,11 +9082,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 75.58174608819346,
+      "overallScore": 75.58559701492537,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 532,
+          "votes": 534,
           "href": "https://vndb.org/v12984"
         },
         "bangumi": {
@@ -9116,7 +9116,7 @@
       "year": 2020,
       "released": "2020-12-30",
       "image": "https://t.vndb.org/cv/15/92115.jpg",
-      "lengthMinutes": 533,
+      "lengthMinutes": 536,
       "genres": [
         "全年龄",
         "白玉",
@@ -9126,7 +9126,7 @@
         "win",
         "swi"
       ],
-      "overallScore": 75.54792349726776,
+      "overallScore": 75.54692900738836,
       "sources": {
         "vndb": {
           "score": 80.3,
@@ -9135,7 +9135,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 3665,
+          "votes": 3668,
           "href": "https://bgm.tv/subject/304421"
         },
         "egs": {
@@ -9169,7 +9169,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 75.54333884297522,
+      "overallScore": 75.53254125412542,
       "sources": {
         "vndb": {
           "score": 79.4,
@@ -9178,7 +9178,7 @@
         },
         "bangumi": {
           "score": 69,
-          "votes": 204,
+          "votes": 205,
           "href": "https://bgm.tv/subject/289565"
         },
         "egs": {
@@ -9203,7 +9203,7 @@
       "year": 2020,
       "released": "2020-10-30",
       "image": "https://t.vndb.org/cv/27/88927.jpg",
-      "lengthMinutes": 5524,
+      "lengthMinutes": 5552,
       "genres": [
         "lose",
         "萝莉",
@@ -9214,7 +9214,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 75.4485,
+      "overallScore": 75.45281602002504,
       "sources": {
         "vndb": {
           "score": 84.6,
@@ -9223,7 +9223,7 @@
         },
         "bangumi": {
           "score": 72,
-          "votes": 1158,
+          "votes": 1156,
           "href": "https://bgm.tv/subject/305045"
         },
         "egs": {
@@ -9301,11 +9301,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 75.1596457450905,
+      "overallScore": 75.16100846805234,
       "sources": {
         "vndb": {
           "score": 78.7,
-          "votes": 903,
+          "votes": 904,
           "href": "https://vndb.org/v8424"
         },
         "bangumi": {
@@ -9346,16 +9346,16 @@
         "mac",
         "swi"
       ],
-      "overallScore": 74.91789317925591,
+      "overallScore": 74.91831198085316,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 1471,
+          "votes": 1474,
           "href": "https://vndb.org/v50283"
         },
         "bangumi": {
           "score": 72,
-          "votes": 4842,
+          "votes": 4846,
           "href": "https://bgm.tv/subject/488392"
         },
         "egs": {
@@ -9480,7 +9480,7 @@
         "win",
         "swi"
       ],
-      "overallScore": 73.78135629709364,
+      "overallScore": 73.7760946745562,
       "sources": {
         "vndb": {
           "score": 78.8,
@@ -9489,7 +9489,7 @@
         },
         "bangumi": {
           "score": 64,
-          "votes": 625,
+          "votes": 626,
           "href": "https://bgm.tv/subject/499874"
         },
         "egs": {
@@ -9523,7 +9523,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 73.53322951929587,
+      "overallScore": 73.53118429957141,
       "sources": {
         "vndb": {
           "score": 78.9,
@@ -9532,7 +9532,7 @@
         },
         "bangumi": {
           "score": 69,
-          "votes": 1112,
+          "votes": 1113,
           "href": "https://bgm.tv/subject/130211"
         },
         "egs": {
@@ -9543,7 +9543,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T01:32:06.002Z",
+  "updatedAt": "2026-12-12T01:29:45.866Z",
   "source": "github-actions-static",
   "catalogSize": 207,
   "calculation": {
