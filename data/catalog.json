@@ -32,7 +32,7 @@
       "vndbScore": 90.7,
       "vndbVotes": 1295,
       "bangumiScore": 93,
-      "bangumiVotes": 3723,
+      "bangumiVotes": 3724,
       "egsScore": 93.51,
       "egsVotes": 1171,
       "egsMedian": 99
@@ -69,9 +69,9 @@
         ]
       },
       "vndbScore": 90.1,
-      "vndbVotes": 4806,
+      "vndbVotes": 4811,
       "bangumiScore": 91,
-      "bangumiVotes": 7290,
+      "bangumiVotes": 7293,
       "egsScore": 89.57,
       "egsVotes": 2642,
       "egsMedian": 94
@@ -117,9 +117,9 @@
         ]
       },
       "vndbScore": 90.2,
-      "vndbVotes": 17364,
+      "vndbVotes": 17372,
       "bangumiScore": 89,
-      "bangumiVotes": 8753,
+      "bangumiVotes": 8755,
       "egsScore": 90.59,
       "egsVotes": 506,
       "egsMedian": 93
@@ -159,7 +159,7 @@
         ]
       },
       "vndbScore": 90,
-      "vndbVotes": 11592,
+      "vndbVotes": 11595,
       "bangumiScore": 88,
       "bangumiVotes": 4177,
       "egsScore": 89.45,
@@ -184,7 +184,7 @@
         "released": "2009-08-15",
         "year": 2009,
         "image": "https://t.vndb.org/cv/64/86264.jpg",
-        "lengthMinutes": 4277,
+        "lengthMinutes": 4276,
         "genres": [
           "竜騎士07",
           "悬疑",
@@ -204,7 +204,7 @@
         ]
       },
       "vndbScore": 89.8,
-      "vndbVotes": 11321,
+      "vndbVotes": 11328,
       "bangumiScore": 86,
       "bangumiVotes": 1555,
       "egsScore": 73.48,
@@ -242,9 +242,9 @@
         ]
       },
       "vndbScore": 90.2,
-      "vndbVotes": 6524,
+      "vndbVotes": 6528,
       "bangumiScore": 86,
-      "bangumiVotes": 4617,
+      "bangumiVotes": 4618,
       "egsScore": 88.88,
       "egsVotes": 3047,
       "egsMedian": 90
@@ -280,7 +280,7 @@
       "vndbScore": 86.7,
       "vndbVotes": 2778,
       "bangumiScore": 88,
-      "bangumiVotes": 3295,
+      "bangumiVotes": 3296,
       "egsScore": 88.94,
       "egsVotes": 2387,
       "egsMedian": 90
@@ -313,8 +313,8 @@
           "win"
         ]
       },
-      "vndbScore": 88.3,
-      "vndbVotes": 200,
+      "vndbScore": 88.4,
+      "vndbVotes": 201,
       "bangumiScore": 88,
       "bangumiVotes": 1128,
       "egsScore": 84.46,
@@ -361,7 +361,7 @@
         ]
       },
       "vndbScore": 88.4,
-      "vndbVotes": 8234,
+      "vndbVotes": 8236,
       "bangumiScore": 84,
       "bangumiVotes": 912,
       "egsScore": 83.41,
@@ -411,9 +411,9 @@
         ]
       },
       "vndbScore": 88.7,
-      "vndbVotes": 14306,
+      "vndbVotes": 14312,
       "bangumiScore": 84,
-      "bangumiVotes": 2611,
+      "bangumiVotes": 2612,
       "egsScore": 76.06,
       "egsVotes": 362,
       "egsMedian": 78
@@ -448,9 +448,9 @@
         ]
       },
       "vndbScore": 87.4,
-      "vndbVotes": 2716,
+      "vndbVotes": 2720,
       "bangumiScore": 87,
-      "bangumiVotes": 6833,
+      "bangumiVotes": 6835,
       "egsScore": 88.56,
       "egsVotes": 2720,
       "egsMedian": 90
@@ -494,9 +494,9 @@
         ]
       },
       "vndbScore": 84.5,
-      "vndbVotes": 8885,
+      "vndbVotes": 8888,
       "bangumiScore": 90,
-      "bangumiVotes": 10143,
+      "bangumiVotes": 10148,
       "egsScore": 89.35,
       "egsVotes": 480,
       "egsMedian": 91
@@ -541,9 +541,9 @@
         ]
       },
       "vndbScore": 87.3,
-      "vndbVotes": 11686,
+      "vndbVotes": 11688,
       "bangumiScore": 88,
-      "bangumiVotes": 6572,
+      "bangumiVotes": 6574,
       "egsScore": 87.25,
       "egsVotes": 3303,
       "egsMedian": 90
@@ -624,7 +624,7 @@
         ]
       },
       "vndbScore": 89.1,
-      "vndbVotes": 3007,
+      "vndbVotes": 3009,
       "bangumiScore": 82,
       "bangumiVotes": 1577,
       "egsScore": 89.59,
@@ -649,7 +649,7 @@
         "released": "2010-03-26",
         "year": 2010,
         "image": "https://t.vndb.org/cv/17/90017.jpg",
-        "lengthMinutes": 3110,
+        "lengthMinutes": 3108,
         "genres": [
           "电波",
           "哲学",
@@ -665,11 +665,48 @@
         ]
       },
       "vndbScore": 86.8,
-      "vndbVotes": 12605,
+      "vndbVotes": 12619,
       "bangumiScore": 87,
       "bangumiVotes": 8692,
       "egsScore": 86.58,
       "egsVotes": 3312,
+      "egsMedian": 90
+    },
+    {
+      "name": "ヘンタイ・プリズン",
+      "vndbId": "v31055",
+      "bangumiId": "347780",
+      "egsId": "31550",
+      "metadata": {
+        "titles": {
+          "en": "HENPRI: HENTAI PRISON",
+          "zh": "变态监狱",
+          "ja": "ヘンタイ・プリズン"
+        },
+        "descriptions": {
+          "en": "-\"Tulip Prison\" This is where the worst of the worst, the ones deemed \"beyond redemption,\" are locked up. The legendary Ninth Correctional Precinct was an inescapable fortress, constructed on a remote island far out in the open seas. Once upon a time, in the bustling metropolis of Tokyo, there lived an eccentric young man named Minato Shuuichirou. He was infamous among law enforcement as the \"Flasher.\" Shuuichirou absolutely loathed the idea of clothing, and being stark naked was just second nature to him. He was a daredevil who lived life on the edge, never hesitating to put his neck on the line time and time again. Then, one fateful sunny day, his luck ran out, and he was arrested for public indecency and obstruction of justice. In court, he passionately defended his actions, claiming his brazen exhibitions were a form of art. Nonetheless, his arguments landed with a thud, as the bewildered listeners couldn't wrap their heads around such an offbeat perspective. He was ultimately convicted of assaulting a police officer and multiple counts of indecent exposure, earning him a 10-year sentence filled with back-breaking labor. To make matters worse, he was considered \"beyond rehabilitation\" and banished to the notorious Tulip Prison. Can this daring exhibitionist make it in a prison packed with shady characters? This institution, ominously nicknamed \"HENTAI,\" is anything but a picnic for the unlucky folks stuck inside. [Translated and edited from official website]",
+          "zh": "――ここは、変態の流刑地 ――“チューリップ・プリズン”。 ここは、全国で「更生不能」と判断された性犯罪者のみが収監される監獄。 幻の9つ目の矯正管区は、絶海の孤島に造られた脱獄不能の牢獄だった。 東京に住む少年、湊柊一郎。 警察につけられた二つ名は、「全裸マン」。 彼は服という存在が許せず、全裸にならずにはいられない性質を持っていた。 衝動的に、幾度となく命がけで露出を繰り返す日々。 やがてイルミネーションの美しい日に、公然わいせつと公務執行妨害で逮捕された。 法廷で自己弁護を行い、自らの露出は芸術であったと述べるが、決して理解されることはなく。 警察への暴行と度重なる露出行為によって、判決は下った。 言い渡された懲役は、10年。 そして「更生不能」と判断され、チューリップ・プリズンへと投獄されたのだった。 魑魅魍魎跋扈する牢獄で、露出狂は生き残ることができるのか？ “HENTAI”と呼ばれる性犯罪者たちの監獄は、決して楽園ではない――"
+        },
+        "released": "2022-01-28",
+        "year": 2022,
+        "image": "https://t.vndb.org/cv/10/94410.jpg",
+        "lengthMinutes": 3392,
+        "genres": [
+          "Qruppo",
+          "监狱",
+          "搞笑"
+        ],
+        "platforms": [
+          "win",
+          "and"
+        ]
+      },
+      "vndbScore": 86.7,
+      "vndbVotes": 2069,
+      "bangumiScore": 86,
+      "bangumiVotes": 4003,
+      "egsScore": 88.63,
+      "egsVotes": 1050,
       "egsMedian": 90
     },
     {
@@ -706,50 +743,13 @@
           "n3d"
         ]
       },
-      "vndbScore": 87.9,
-      "vndbVotes": 7946,
+      "vndbScore": 87.8,
+      "vndbVotes": 7951,
       "bangumiScore": 84,
       "bangumiVotes": 3183,
       "egsScore": 86.5,
       "egsVotes": 474,
       "egsMedian": 89
-    },
-    {
-      "name": "ヘンタイ・プリズン",
-      "vndbId": "v31055",
-      "bangumiId": "347780",
-      "egsId": "31550",
-      "metadata": {
-        "titles": {
-          "en": "HENPRI: HENTAI PRISON",
-          "zh": "变态监狱",
-          "ja": "ヘンタイ・プリズン"
-        },
-        "descriptions": {
-          "en": "-\"Tulip Prison\" This is where the worst of the worst, the ones deemed \"beyond redemption,\" are locked up. The legendary Ninth Correctional Precinct was an inescapable fortress, constructed on a remote island far out in the open seas. Once upon a time, in the bustling metropolis of Tokyo, there lived an eccentric young man named Minato Shuuichirou. He was infamous among law enforcement as the \"Flasher.\" Shuuichirou absolutely loathed the idea of clothing, and being stark naked was just second nature to him. He was a daredevil who lived life on the edge, never hesitating to put his neck on the line time and time again. Then, one fateful sunny day, his luck ran out, and he was arrested for public indecency and obstruction of justice. In court, he passionately defended his actions, claiming his brazen exhibitions were a form of art. Nonetheless, his arguments landed with a thud, as the bewildered listeners couldn't wrap their heads around such an offbeat perspective. He was ultimately convicted of assaulting a police officer and multiple counts of indecent exposure, earning him a 10-year sentence filled with back-breaking labor. To make matters worse, he was considered \"beyond rehabilitation\" and banished to the notorious Tulip Prison. Can this daring exhibitionist make it in a prison packed with shady characters? This institution, ominously nicknamed \"HENTAI,\" is anything but a picnic for the unlucky folks stuck inside. [Translated and edited from official website]",
-          "zh": "――ここは、変態の流刑地 ――“チューリップ・プリズン”。 ここは、全国で「更生不能」と判断された性犯罪者のみが収監される監獄。 幻の9つ目の矯正管区は、絶海の孤島に造られた脱獄不能の牢獄だった。 東京に住む少年、湊柊一郎。 警察につけられた二つ名は、「全裸マン」。 彼は服という存在が許せず、全裸にならずにはいられない性質を持っていた。 衝動的に、幾度となく命がけで露出を繰り返す日々。 やがてイルミネーションの美しい日に、公然わいせつと公務執行妨害で逮捕された。 法廷で自己弁護を行い、自らの露出は芸術であったと述べるが、決して理解されることはなく。 警察への暴行と度重なる露出行為によって、判決は下った。 言い渡された懲役は、10年。 そして「更生不能」と判断され、チューリップ・プリズンへと投獄されたのだった。 魑魅魍魎跋扈する牢獄で、露出狂は生き残ることができるのか？ “HENTAI”と呼ばれる性犯罪者たちの監獄は、決して楽園ではない――"
-        },
-        "released": "2022-01-28",
-        "year": 2022,
-        "image": "https://t.vndb.org/cv/10/94410.jpg",
-        "lengthMinutes": 3392,
-        "genres": [
-          "Qruppo",
-          "监狱",
-          "搞笑"
-        ],
-        "platforms": [
-          "win",
-          "and"
-        ]
-      },
-      "vndbScore": 86.7,
-      "vndbVotes": 2069,
-      "bangumiScore": 86,
-      "bangumiVotes": 4002,
-      "egsScore": 88.63,
-      "egsVotes": 1050,
-      "egsMedian": 90
     },
     {
       "name": "逆転裁判3",
@@ -790,9 +790,9 @@
         ]
       },
       "vndbScore": 85.6,
-      "vndbVotes": 6683,
+      "vndbVotes": 6685,
       "bangumiScore": 88,
-      "bangumiVotes": 4389,
+      "bangumiVotes": 4390,
       "egsScore": 84.47,
       "egsVotes": 64,
       "egsMedian": 85
@@ -830,9 +830,9 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 3342,
+      "vndbVotes": 3344,
       "bangumiScore": 89,
-      "bangumiVotes": 4833,
+      "bangumiVotes": 4834,
       "egsScore": 79.98,
       "egsVotes": 255,
       "egsMedian": 80
@@ -895,7 +895,7 @@
         "released": "2004-01-30",
         "year": 2004,
         "image": "https://t.vndb.org/cv/71/89071.jpg",
-        "lengthMinutes": 5370,
+        "lengthMinutes": 5362,
         "genres": [
           "Type-Moon",
           "Fate",
@@ -917,7 +917,7 @@
         ]
       },
       "vndbScore": 86.3,
-      "vndbVotes": 19634,
+      "vndbVotes": 19639,
       "bangumiScore": 83,
       "bangumiVotes": 5632,
       "egsScore": 86.88,
@@ -960,7 +960,7 @@
         ]
       },
       "vndbScore": 88.1,
-      "vndbVotes": 3160,
+      "vndbVotes": 3164,
       "bangumiScore": 82,
       "bangumiVotes": 2045,
       "egsScore": 87.04,
@@ -985,7 +985,7 @@
         "released": "2012-04-12",
         "year": 2012,
         "image": "https://t.vndb.org/cv/24/85324.jpg",
-        "lengthMinutes": 1836,
+        "lengthMinutes": 1837,
         "genres": [
           "TypeMoon",
           "奈須きのこ",
@@ -1000,9 +1000,9 @@
         ]
       },
       "vndbScore": 86.2,
-      "vndbVotes": 5890,
+      "vndbVotes": 5901,
       "bangumiScore": 86,
-      "bangumiVotes": 7341,
+      "bangumiVotes": 7344,
       "egsScore": 82.11,
       "egsVotes": 1099,
       "egsMedian": 85
@@ -1049,9 +1049,9 @@
         ]
       },
       "vndbScore": 86.1,
-      "vndbVotes": 11636,
+      "vndbVotes": 11642,
       "bangumiScore": 83,
-      "bangumiVotes": 1322,
+      "bangumiVotes": 1323,
       "egsScore": 83.96,
       "egsVotes": 1156,
       "egsMedian": 85
@@ -1093,7 +1093,7 @@
       "vndbScore": 86.4,
       "vndbVotes": 9446,
       "bangumiScore": 85,
-      "bangumiVotes": 2897,
+      "bangumiVotes": 2899,
       "egsScore": 83.02,
       "egsVotes": 1778,
       "egsMedian": 85
@@ -1128,7 +1128,7 @@
         ]
       },
       "vndbScore": 88,
-      "vndbVotes": 371,
+      "vndbVotes": 372,
       "bangumiScore": 83,
       "bangumiVotes": 333,
       "egsScore": 83.91,
@@ -1166,9 +1166,9 @@
         ]
       },
       "vndbScore": 87.1,
-      "vndbVotes": 757,
+      "vndbVotes": 758,
       "bangumiScore": 83,
-      "bangumiVotes": 541
+      "bangumiVotes": 542
     },
     {
       "name": "もんむす・くえすと！　ぱらどっくすRPG中章",
@@ -1201,7 +1201,7 @@
         ]
       },
       "vndbScore": 86.1,
-      "vndbVotes": 429,
+      "vndbVotes": 430,
       "bangumiScore": 80,
       "bangumiVotes": 100,
       "egsScore": 86.78,
@@ -1226,7 +1226,7 @@
         "released": "2015-08-16",
         "year": 2015,
         "image": "https://t.vndb.org/cv/39/95039.jpg",
-        "lengthMinutes": 825,
+        "lengthMinutes": 830,
         "genres": [
           "Novectacle",
           "同人",
@@ -1241,9 +1241,9 @@
         ]
       },
       "vndbScore": 85.5,
-      "vndbVotes": 2801,
+      "vndbVotes": 2804,
       "bangumiScore": 85,
-      "bangumiVotes": 1486,
+      "bangumiVotes": 1487,
       "egsScore": 82.85,
       "egsVotes": 147,
       "egsMedian": 85
@@ -1279,7 +1279,7 @@
       "vndbScore": 86.2,
       "vndbVotes": 246,
       "bangumiScore": 83,
-      "bangumiVotes": 501,
+      "bangumiVotes": 502,
       "egsScore": 87.43,
       "egsVotes": 244,
       "egsMedian": 88
@@ -1317,9 +1317,9 @@
         ]
       },
       "vndbScore": 87.3,
-      "vndbVotes": 1988,
+      "vndbVotes": 1990,
       "bangumiScore": 82,
-      "bangumiVotes": 2133,
+      "bangumiVotes": 2134,
       "egsScore": 87.28,
       "egsVotes": 647,
       "egsMedian": 88
@@ -1471,12 +1471,48 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 8561,
+      "vndbVotes": 8563,
       "bangumiScore": 86,
-      "bangumiVotes": 5442,
+      "bangumiVotes": 5444,
       "egsScore": 80.24,
       "egsVotes": 1871,
       "egsMedian": 82
+    },
+    {
+      "name": "スロウ・ダメージ",
+      "vndbId": "v19035",
+      "bangumiId": "170222",
+      "egsId": "23389",
+      "metadata": {
+        "titles": {
+          "en": "Slow Damage",
+          "zh": "Slow Damage 慢性伤害",
+          "ja": "スロウ・ダメージ"
+        },
+        "descriptions": {
+          "en": "The year is 20XX, and the declining nation of Japan has built the ultimate casino resort: Shinkoumi. This \"special administrative region,\" once known as Tokyo Waterfront City, is functionally its own separate country under the complete control of a private managing organization known as the Takasatogumi. With the economy in turmoil, the masses flock to Shinkoumi with the hope of getting rich quick, or at the very least, venting the stress of their overworked, underpaid lives. With no restriction on who can enter, crime has flourished, and entire districts have decayed. Our protagonist, Towa, lives a life of indolence on the third floor of a small neighborhood clinic. For you see, he has a hobby: painting human desire. Specifically, the moment before those suppressed urges break free from their constraints. And to do so, naturally, he must experience it himself firsthand. In the art world, he is known as \"euphoria\". It can be dangerous to grant people's darkest desires – sometimes, even deadly. But in the spirit of avant-garde, Towa is willing to die for his art... [From the digital manual included with r59230]",
+          "zh": "20XX年。日本。 深刻な不況を打破するために、日本の一大カジノ・リゾートとして開発された特別行政区「新神海しんこうみ」。 かつて東京臨海副都心13号地に属していたその地は事実上、カジノの民間運営業者である「鷹郷組たかさとぐみ」が統治する国のような存在となっており、不況の中においても一定の繁栄を保っていた。 明日のこともわからぬ不安定な状況が続く中、人々は一攫千金を夢見て、あるいは鬱屈した気持ちを晴らしに新神海へ集まった。 有象無象をも受け入れる街の治安は乱れ、そこかしこに退廃の影が漂い、犯罪が多発していた。 そんな街に住む主人公トワは、知り合いの医師タクの病院に居候しつつ、明日のことなど考えない、自堕落で刹那的な日々を送っていた。 トワにはある趣味があった。 それは「人の欲望を描くこと」。 人の心の奥底に押し込められた爆発寸前の欲望をモチーフにして油彩画を制作する。 欲望を自分にぶつけさせて、その体験を筆に乗せるのだ。 作家としての名は「euphoria」。 欲望を叶えた結果、自分と相手がたとえ瀕死の重傷を負ったとしても構わない。 それが、相手にとっての「幸せ」なのだから……。"
+        },
+        "released": "2021-02-25",
+        "year": 2021,
+        "image": "https://t.vndb.org/cv/61/75661.jpg",
+        "lengthMinutes": 3150,
+        "genres": [
+          "BL",
+          "Nitro+CHiRAL",
+          "淵井鏑"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 85.8,
+      "vndbVotes": 1584,
+      "bangumiScore": 65,
+      "bangumiVotes": 87,
+      "egsScore": 82.61,
+      "egsVotes": 46,
+      "egsMedian": 85
     },
     {
       "name": "BALDR SKY Dive1 \"Lost Memory\"",
@@ -1545,48 +1581,12 @@
         ]
       },
       "vndbScore": 87,
-      "vndbVotes": 1169,
+      "vndbVotes": 1171,
       "bangumiScore": 81,
-      "bangumiVotes": 3609,
+      "bangumiVotes": 3608,
       "egsScore": 89.27,
       "egsVotes": 1419,
       "egsMedian": 92
-    },
-    {
-      "name": "スロウ・ダメージ",
-      "vndbId": "v19035",
-      "bangumiId": "170222",
-      "egsId": "23389",
-      "metadata": {
-        "titles": {
-          "en": "Slow Damage",
-          "zh": "Slow Damage 慢性伤害",
-          "ja": "スロウ・ダメージ"
-        },
-        "descriptions": {
-          "en": "The year is 20XX, and the declining nation of Japan has built the ultimate casino resort: Shinkoumi. This \"special administrative region,\" once known as Tokyo Waterfront City, is functionally its own separate country under the complete control of a private managing organization known as the Takasatogumi. With the economy in turmoil, the masses flock to Shinkoumi with the hope of getting rich quick, or at the very least, venting the stress of their overworked, underpaid lives. With no restriction on who can enter, crime has flourished, and entire districts have decayed. Our protagonist, Towa, lives a life of indolence on the third floor of a small neighborhood clinic. For you see, he has a hobby: painting human desire. Specifically, the moment before those suppressed urges break free from their constraints. And to do so, naturally, he must experience it himself firsthand. In the art world, he is known as \"euphoria\". It can be dangerous to grant people's darkest desires – sometimes, even deadly. But in the spirit of avant-garde, Towa is willing to die for his art... [From the digital manual included with r59230]",
-          "zh": "20XX年。日本。 深刻な不況を打破するために、日本の一大カジノ・リゾートとして開発された特別行政区「新神海しんこうみ」。 かつて東京臨海副都心13号地に属していたその地は事実上、カジノの民間運営業者である「鷹郷組たかさとぐみ」が統治する国のような存在となっており、不況の中においても一定の繁栄を保っていた。 明日のこともわからぬ不安定な状況が続く中、人々は一攫千金を夢見て、あるいは鬱屈した気持ちを晴らしに新神海へ集まった。 有象無象をも受け入れる街の治安は乱れ、そこかしこに退廃の影が漂い、犯罪が多発していた。 そんな街に住む主人公トワは、知り合いの医師タクの病院に居候しつつ、明日のことなど考えない、自堕落で刹那的な日々を送っていた。 トワにはある趣味があった。 それは「人の欲望を描くこと」。 人の心の奥底に押し込められた爆発寸前の欲望をモチーフにして油彩画を制作する。 欲望を自分にぶつけさせて、その体験を筆に乗せるのだ。 作家としての名は「euphoria」。 欲望を叶えた結果、自分と相手がたとえ瀕死の重傷を負ったとしても構わない。 それが、相手にとっての「幸せ」なのだから……。"
-        },
-        "released": "2021-02-25",
-        "year": 2021,
-        "image": "https://t.vndb.org/cv/61/75661.jpg",
-        "lengthMinutes": 3150,
-        "genres": [
-          "BL",
-          "Nitro+CHiRAL",
-          "淵井鏑"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 85.7,
-      "vndbVotes": 1582,
-      "bangumiScore": 65,
-      "bangumiVotes": 87,
-      "egsScore": 82.61,
-      "egsVotes": 46,
-      "egsMedian": 85
     },
     {
       "name": "428 〜封鎖された渋谷で〜",
@@ -1665,7 +1665,7 @@
         ]
       },
       "vndbScore": 80.7,
-      "vndbVotes": 2282,
+      "vndbVotes": 2283,
       "bangumiScore": 84,
       "bangumiVotes": 1330,
       "egsScore": 89.61,
@@ -1707,7 +1707,7 @@
       "vndbScore": 84.6,
       "vndbVotes": 3215,
       "bangumiScore": 83,
-      "bangumiVotes": 8305,
+      "bangumiVotes": 8308,
       "egsScore": 86.42,
       "egsVotes": 3673,
       "egsMedian": 88
@@ -1744,7 +1744,7 @@
         ]
       },
       "vndbScore": 86.1,
-      "vndbVotes": 705,
+      "vndbVotes": 706,
       "bangumiScore": 83,
       "bangumiVotes": 1159,
       "egsScore": 84.27,
@@ -1780,7 +1780,7 @@
         ]
       },
       "vndbScore": 84.4,
-      "vndbVotes": 1743,
+      "vndbVotes": 1745,
       "bangumiScore": 81,
       "bangumiVotes": 1920,
       "egsScore": 88.95,
@@ -1862,7 +1862,7 @@
       "vndbScore": 81.4,
       "vndbVotes": 2464,
       "bangumiScore": 85,
-      "bangumiVotes": 3108,
+      "bangumiVotes": 3111,
       "egsScore": 86.62,
       "egsVotes": 671,
       "egsMedian": 88
@@ -1897,7 +1897,7 @@
         ]
       },
       "vndbScore": 83.8,
-      "vndbVotes": 1730,
+      "vndbVotes": 1731,
       "bangumiScore": 81,
       "bangumiVotes": 2860,
       "egsScore": 87.66,
@@ -1941,7 +1941,7 @@
         ]
       },
       "vndbScore": 83.7,
-      "vndbVotes": 5316,
+      "vndbVotes": 5319,
       "bangumiScore": 84,
       "bangumiVotes": 4771,
       "egsScore": 85.21,
@@ -2019,9 +2019,9 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 4894,
+      "vndbVotes": 4898,
       "bangumiScore": 82,
-      "bangumiVotes": 5970,
+      "bangumiVotes": 5972,
       "egsScore": 85.84,
       "egsVotes": 1275,
       "egsMedian": 86
@@ -2137,7 +2137,7 @@
       "vndbScore": 81.4,
       "vndbVotes": 6939,
       "bangumiScore": 81,
-      "bangumiVotes": 3413,
+      "bangumiVotes": 3414,
       "egsScore": 85.93,
       "egsVotes": 5799,
       "egsMedian": 88
@@ -2223,7 +2223,7 @@
       "vndbScore": 78.9,
       "vndbVotes": 4943,
       "bangumiScore": 85,
-      "bangumiVotes": 4396,
+      "bangumiVotes": 4398,
       "egsScore": 85.5,
       "egsVotes": 4624,
       "egsMedian": 90
@@ -2259,7 +2259,7 @@
         ]
       },
       "vndbScore": 84.4,
-      "vndbVotes": 1191,
+      "vndbVotes": 1192,
       "bangumiScore": 79,
       "bangumiVotes": 225,
       "egsScore": 79.6,
@@ -2298,9 +2298,9 @@
         ]
       },
       "vndbScore": 80.6,
-      "vndbVotes": 959,
+      "vndbVotes": 960,
       "bangumiScore": 84,
-      "bangumiVotes": 966,
+      "bangumiVotes": 967,
       "egsScore": 84.96,
       "egsVotes": 623,
       "egsMedian": 85
@@ -2334,7 +2334,7 @@
         ]
       },
       "vndbScore": 82.2,
-      "vndbVotes": 373,
+      "vndbVotes": 374,
       "bangumiScore": 79,
       "bangumiVotes": 542,
       "egsScore": 85.02,
@@ -2372,7 +2372,7 @@
       "vndbScore": 83.4,
       "vndbVotes": 1557,
       "bangumiScore": 82,
-      "bangumiVotes": 2312,
+      "bangumiVotes": 2314,
       "egsScore": 83.83,
       "egsVotes": 1157,
       "egsMedian": 85
@@ -2410,9 +2410,9 @@
         ]
       },
       "vndbScore": 83.4,
-      "vndbVotes": 13066,
+      "vndbVotes": 13068,
       "bangumiScore": 77,
-      "bangumiVotes": 1554,
+      "bangumiVotes": 1555,
       "egsScore": 83.22,
       "egsVotes": 3289,
       "egsMedian": 85
@@ -2447,9 +2447,9 @@
         ]
       },
       "vndbScore": 84.8,
-      "vndbVotes": 2335,
+      "vndbVotes": 2340,
       "bangumiScore": 74,
-      "bangumiVotes": 1905,
+      "bangumiVotes": 1906,
       "egsScore": 87.97,
       "egsVotes": 1503,
       "egsMedian": 90
@@ -2521,9 +2521,9 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 1027,
+      "vndbVotes": 1028,
       "bangumiScore": 84,
-      "bangumiVotes": 1433,
+      "bangumiVotes": 1432,
       "egsScore": 79.57,
       "egsVotes": 95,
       "egsMedian": 80
@@ -2563,7 +2563,7 @@
         ]
       },
       "vndbScore": 79.1,
-      "vndbVotes": 948,
+      "vndbVotes": 949,
       "bangumiScore": 81,
       "bangumiVotes": 1220,
       "egsScore": 85.17,
@@ -2601,8 +2601,8 @@
           "bdp"
         ]
       },
-      "vndbScore": 83.2,
-      "vndbVotes": 650,
+      "vndbScore": 83.1,
+      "vndbVotes": 651,
       "bangumiScore": 78,
       "bangumiVotes": 131,
       "egsScore": 82.44,
@@ -2627,7 +2627,7 @@
         "released": "2000-08-11",
         "year": 2000,
         "image": "https://t.vndb.org/cv/48/90048.jpg",
-        "lengthMinutes": 2585,
+        "lengthMinutes": 2581,
         "genres": [
           "Type-Moon",
           "奈须きのこ",
@@ -2648,7 +2648,7 @@
         ]
       },
       "vndbScore": 81.8,
-      "vndbVotes": 11820,
+      "vndbVotes": 11825,
       "bangumiScore": 82,
       "bangumiVotes": 2627,
       "egsScore": 83.75,
@@ -2690,7 +2690,7 @@
         ]
       },
       "vndbScore": 83.2,
-      "vndbVotes": 3202,
+      "vndbVotes": 3205,
       "bangumiScore": 80,
       "bangumiVotes": 1613,
       "egsScore": 83.2,
@@ -2733,7 +2733,7 @@
         ]
       },
       "vndbScore": 82.8,
-      "vndbVotes": 9224,
+      "vndbVotes": 9226,
       "bangumiScore": 80,
       "bangumiVotes": 2481,
       "egsScore": 80.38,
@@ -2805,10 +2805,10 @@
           "psp"
         ]
       },
-      "vndbScore": 86,
-      "vndbVotes": 357,
+      "vndbScore": 86.1,
+      "vndbVotes": 358,
       "bangumiScore": 83,
-      "bangumiVotes": 663,
+      "bangumiVotes": 664,
       "egsScore": 80.41,
       "egsVotes": 757,
       "egsMedian": 82
@@ -2845,7 +2845,7 @@
         ]
       },
       "vndbScore": 82,
-      "vndbVotes": 12231,
+      "vndbVotes": 12234,
       "bangumiScore": 78,
       "bangumiVotes": 4661,
       "egsScore": 84.69,
@@ -2996,9 +2996,9 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 3742,
+      "vndbVotes": 3743,
       "bangumiScore": 77,
-      "bangumiVotes": 4404,
+      "bangumiVotes": 4405,
       "egsScore": 85.72,
       "egsVotes": 1760,
       "egsMedian": 86
@@ -3074,9 +3074,9 @@
         ]
       },
       "vndbScore": 83.2,
-      "vndbVotes": 1175,
+      "vndbVotes": 1177,
       "bangumiScore": 81,
-      "bangumiVotes": 1323,
+      "bangumiVotes": 1324,
       "egsScore": 81.72,
       "egsVotes": 207,
       "egsMedian": 82
@@ -3121,9 +3121,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 13581,
+      "vndbVotes": 13587,
       "bangumiScore": 85,
-      "bangumiVotes": 5188,
+      "bangumiVotes": 5189,
       "egsScore": 83.47,
       "egsVotes": 291,
       "egsMedian": 85
@@ -3163,9 +3163,9 @@
         ]
       },
       "vndbScore": 74.5,
-      "vndbVotes": 1740,
+      "vndbVotes": 1741,
       "bangumiScore": 83,
-      "bangumiVotes": 2358,
+      "bangumiVotes": 2357,
       "egsScore": 85.71,
       "egsVotes": 1877,
       "egsMedian": 88
@@ -3237,7 +3237,7 @@
         ]
       },
       "vndbScore": 82.8,
-      "vndbVotes": 862,
+      "vndbVotes": 864,
       "bangumiScore": 81,
       "bangumiVotes": 1052,
       "egsScore": 82.22,
@@ -3262,7 +3262,7 @@
         "released": "2023-04-28",
         "year": 2023,
         "image": "https://t.vndb.org/cv/64/79664.jpg",
-        "lengthMinutes": 1856,
+        "lengthMinutes": 1875,
         "genres": [
           "海豹社",
           "纯爱",
@@ -3316,7 +3316,7 @@
         ]
       },
       "vndbScore": 82.1,
-      "vndbVotes": 6084,
+      "vndbVotes": 6086,
       "bangumiScore": 80,
       "bangumiVotes": 1245,
       "egsScore": 82.59,
@@ -3355,7 +3355,7 @@
         ]
       },
       "vndbScore": 85,
-      "vndbVotes": 3923,
+      "vndbVotes": 3927,
       "bangumiScore": 74,
       "bangumiVotes": 2280,
       "egsScore": 85.32,
@@ -3435,7 +3435,7 @@
       "vndbScore": 81.6,
       "vndbVotes": 658,
       "bangumiScore": 79,
-      "bangumiVotes": 3194,
+      "bangumiVotes": 3197,
       "egsScore": 84.78,
       "egsVotes": 1762,
       "egsMedian": 85
@@ -3480,55 +3480,12 @@
         ]
       },
       "vndbScore": 78.1,
-      "vndbVotes": 3061,
+      "vndbVotes": 3060,
       "bangumiScore": 83,
-      "bangumiVotes": 2739,
+      "bangumiVotes": 2740,
       "egsScore": 82.98,
       "egsVotes": 3240,
       "egsMedian": 85
-    },
-    {
-      "name": "ラッキードッグ１",
-      "vndbId": "v1564",
-      "bangumiId": "13139",
-      "egsId": "10384",
-      "metadata": {
-        "titles": {
-          "en": "Luckydog1",
-          "zh": "Lucky Dog1",
-          "ja": "ラッキードッグ１"
-        },
-        "descriptions": {
-          "en": "It all starts with the slam of a prison door. Four captains from the same Mafia family, the CR:5, are taken out in one fell swoop and left to rot behind bars. Lucky for them, our hero’s already there. Gian’s just a run-of-the-mill wiseguy, passing his time doing petty jobs for the family when he’s on the outside and living the lazy life when he’s in the slammer. But those easy days come to an end when he gets word from the boss: if he can break the captains out, Gian will earn a spot at the top of the hierarchy. Can he pull off a job this big, or is it more than even Gian’s fabled good luck can manage? [From MangaGamer]",
-          "zh": "物語は、その名を轟かせていたマフィアグループの幹部4人が芋づる式に逮捕されるという、前代未聞のスキャンダルから幕が開ける。 主人公はというと、刑務所の中。 同じグループに属するマフィアの一味、訳あって刑務所暮らしをしているが、一構成員でしかない主人公は、幹部が捕まっても、特に興味もなくのんびりと過ごしていた。 そんな時に、突如、チャンスは落ちてきた。 一構成員である主人公が、マフィアのボスになれるという、人生最大のチャンス。 そのチャンスを活かすか、逃がすか。 それは『LUCKY DOG』と呼ばれる主人公の運次第。"
-        },
-        "released": "2009-06-10",
-        "year": 2009,
-        "image": "https://t.vndb.org/cv/76/22076.jpg",
-        "lengthMinutes": 2128,
-        "genres": [
-          "BL",
-          "由良",
-          "BL-Game"
-        ],
-        "platforms": [
-          "win",
-          "lin",
-          "mac",
-          "ios",
-          "and",
-          "psv",
-          "swi",
-          "web"
-        ]
-      },
-      "vndbScore": 81.9,
-      "vndbVotes": 358,
-      "bangumiScore": 81,
-      "bangumiVotes": 372,
-      "egsScore": 82.32,
-      "egsVotes": 78,
-      "egsMedian": 83
     },
     {
       "name": "ディメンション凸ラバース！！",
@@ -3567,6 +3524,49 @@
       "egsScore": 86.99,
       "egsVotes": 848,
       "egsMedian": 88
+    },
+    {
+      "name": "ラッキードッグ１",
+      "vndbId": "v1564",
+      "bangumiId": "13139",
+      "egsId": "10384",
+      "metadata": {
+        "titles": {
+          "en": "Luckydog1",
+          "zh": "Lucky Dog1",
+          "ja": "ラッキードッグ１"
+        },
+        "descriptions": {
+          "en": "It all starts with the slam of a prison door. Four captains from the same Mafia family, the CR:5, are taken out in one fell swoop and left to rot behind bars. Lucky for them, our hero’s already there. Gian’s just a run-of-the-mill wiseguy, passing his time doing petty jobs for the family when he’s on the outside and living the lazy life when he’s in the slammer. But those easy days come to an end when he gets word from the boss: if he can break the captains out, Gian will earn a spot at the top of the hierarchy. Can he pull off a job this big, or is it more than even Gian’s fabled good luck can manage? [From MangaGamer]",
+          "zh": "物語は、その名を轟かせていたマフィアグループの幹部4人が芋づる式に逮捕されるという、前代未聞のスキャンダルから幕が開ける。 主人公はというと、刑務所の中。 同じグループに属するマフィアの一味、訳あって刑務所暮らしをしているが、一構成員でしかない主人公は、幹部が捕まっても、特に興味もなくのんびりと過ごしていた。 そんな時に、突如、チャンスは落ちてきた。 一構成員である主人公が、マフィアのボスになれるという、人生最大のチャンス。 そのチャンスを活かすか、逃がすか。 それは『LUCKY DOG』と呼ばれる主人公の運次第。"
+        },
+        "released": "2009-06-10",
+        "year": 2009,
+        "image": "https://t.vndb.org/cv/76/22076.jpg",
+        "lengthMinutes": 2128,
+        "genres": [
+          "BL",
+          "由良",
+          "BL-Game"
+        ],
+        "platforms": [
+          "win",
+          "lin",
+          "mac",
+          "ios",
+          "and",
+          "psv",
+          "swi",
+          "web"
+        ]
+      },
+      "vndbScore": 81.8,
+      "vndbVotes": 360,
+      "bangumiScore": 81,
+      "bangumiVotes": 372,
+      "egsScore": 82.32,
+      "egsVotes": 78,
+      "egsMedian": 83
     },
     {
       "name": "逆転裁判",
@@ -3608,7 +3608,7 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 9654,
+      "vndbVotes": 9658,
       "bangumiScore": 83,
       "bangumiVotes": 4609,
       "egsScore": 80.61,
@@ -3721,7 +3721,7 @@
         ]
       },
       "vndbScore": 81.6,
-      "vndbVotes": 1010,
+      "vndbVotes": 1011,
       "bangumiScore": 78,
       "bangumiVotes": 1541,
       "egsScore": 83.72,
@@ -3757,7 +3757,7 @@
         ]
       },
       "vndbScore": 82,
-      "vndbVotes": 5099,
+      "vndbVotes": 5100,
       "bangumiScore": 78,
       "bangumiVotes": 226,
       "egsScore": 79.86,
@@ -3796,7 +3796,7 @@
       "vndbScore": 75.1,
       "vndbVotes": 769,
       "bangumiScore": 85,
-      "bangumiVotes": 1159,
+      "bangumiVotes": 1158,
       "egsScore": 81.56,
       "egsVotes": 939,
       "egsMedian": 85
@@ -3836,9 +3836,9 @@
         ]
       },
       "vndbScore": 82.6,
-      "vndbVotes": 6760,
+      "vndbVotes": 6761,
       "bangumiScore": 78,
-      "bangumiVotes": 4546,
+      "bangumiVotes": 4550,
       "egsScore": 83.27,
       "egsVotes": 1802,
       "egsMedian": 85
@@ -3917,7 +3917,7 @@
       "vndbScore": 75.8,
       "vndbVotes": 3158,
       "bangumiScore": 84,
-      "bangumiVotes": 2626,
+      "bangumiVotes": 2628,
       "egsScore": 84.05,
       "egsVotes": 2293,
       "egsMedian": 85
@@ -3956,7 +3956,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 5978,
+      "vndbVotes": 5981,
       "bangumiScore": 78,
       "bangumiVotes": 1775,
       "egsScore": 82.36,
@@ -3996,7 +3996,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 1036,
+      "vndbVotes": 1037,
       "bangumiScore": 78,
       "bangumiVotes": 99
     },
@@ -4068,48 +4068,12 @@
         ]
       },
       "vndbScore": 80.9,
-      "vndbVotes": 589,
+      "vndbVotes": 590,
       "bangumiScore": 76,
       "bangumiVotes": 2393,
       "egsScore": 85.99,
       "egsVotes": 1609,
       "egsMedian": 87
-    },
-    {
-      "name": "景の海のアペイリア",
-      "vndbId": "v20860",
-      "bangumiId": "210068",
-      "egsId": "24991",
-      "metadata": {
-        "titles": {
-          "en": "Hikari no Umi no Apeiria",
-          "zh": "流景之海的艾佩理雅",
-          "ja": "景の海のアペイリア"
-        },
-        "descriptions": {
-          "en": "\"I don't know where you are, I don't remember your face or name. I don't even know if you really exist. But I promise I will find you.\" \"This mail was sent from the future...\" Winter, year 2045. Kirishima Reiichi, who belongs to the AI research club, had finally succeed in developing an artificial intelligence called \"Apeiria\". Using the functions of Apeiria, he made the technology called \"VRMMO: the virtual world\", which is a fusion of magic, science and all those things from the books. However, VRMMO was a dangerous game with no control. Unfortunately, Apeiria was captured in the virtual world. Now the protagonist and his friends: his step sister Miu, a rude girl with no friends, his kouhai Mashiro, which wants to be his \"slave\" and Kuon, a girl with a kind personality, who had chuunibyou syndrome two years ago have to rescue Apeiria from the virtual world. This is story about love, youth and science. [From Getchu]",
-          "zh": "名前も顔も居場所も知らない。 実在するかさえわからない。 お前を必ず見つけ出す―― 『このメールは未来から送信されている』 2045年 冬。 双葉学園 萌えるAI研究会に所属する 桐島零一 は、偶然にも自我のある人工知能 アペイリア の開発に成功する。 触れてみたい、とパソコンの中の彼女が言う。 零一はAI研究会の部員たちと共に、デジタルの彼女に触れる方法を模索する。 そしてアペイリアの機能を使い、完全没入型VRMMO『セカンド』を作った。 剣と魔法、科学の融合したその仮想世界は第二の現実で、彼らは馬鹿騒ぎをしながら冒険を始める。 だが、『セカンド』は制御の利かない危険なゲームだった。 仮想世界に囚われたアペイリアを救うため、零一たちは命懸けでログインするのだが…… 自我を持った人工知能と、彼女を開発した零一。 そしてその仲間たちが送る、恋と青春の科学冒険ファンタジー。 ――やがて彼は、一つの仮説に辿り着く。 アペイリアを奪おうとしている、何者かの存在に。"
-        },
-        "released": "2017-07-28",
-        "year": 2017,
-        "image": "https://t.vndb.org/cv/37/89537.jpg",
-        "lengthMinutes": 1742,
-        "genres": [
-          "悬疑",
-          "范乃秋晴",
-          "SF"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 80.5,
-      "vndbVotes": 575,
-      "bangumiScore": 79,
-      "bangumiVotes": 2821,
-      "egsScore": 83.72,
-      "egsVotes": 1415,
-      "egsMedian": 85
     },
     {
       "name": "腐り姫 ～euthanasia～",
@@ -4143,10 +4107,46 @@
       "vndbScore": 79.1,
       "vndbVotes": 585,
       "bangumiScore": 82,
-      "bangumiVotes": 2475,
+      "bangumiVotes": 2476,
       "egsScore": 80.29,
       "egsVotes": 1419,
       "egsMedian": 81
+    },
+    {
+      "name": "景の海のアペイリア",
+      "vndbId": "v20860",
+      "bangumiId": "210068",
+      "egsId": "24991",
+      "metadata": {
+        "titles": {
+          "en": "Hikari no Umi no Apeiria",
+          "zh": "流景之海的艾佩理雅",
+          "ja": "景の海のアペイリア"
+        },
+        "descriptions": {
+          "en": "\"I don't know where you are, I don't remember your face or name. I don't even know if you really exist. But I promise I will find you.\" \"This mail was sent from the future...\" Winter, year 2045. Kirishima Reiichi, who belongs to the AI research club, had finally succeed in developing an artificial intelligence called \"Apeiria\". Using the functions of Apeiria, he made the technology called \"VRMMO: the virtual world\", which is a fusion of magic, science and all those things from the books. However, VRMMO was a dangerous game with no control. Unfortunately, Apeiria was captured in the virtual world. Now the protagonist and his friends: his step sister Miu, a rude girl with no friends, his kouhai Mashiro, which wants to be his \"slave\" and Kuon, a girl with a kind personality, who had chuunibyou syndrome two years ago have to rescue Apeiria from the virtual world. This is story about love, youth and science. [From Getchu]",
+          "zh": "名前も顔も居場所も知らない。 実在するかさえわからない。 お前を必ず見つけ出す―― 『このメールは未来から送信されている』 2045年 冬。 双葉学園 萌えるAI研究会に所属する 桐島零一 は、偶然にも自我のある人工知能 アペイリア の開発に成功する。 触れてみたい、とパソコンの中の彼女が言う。 零一はAI研究会の部員たちと共に、デジタルの彼女に触れる方法を模索する。 そしてアペイリアの機能を使い、完全没入型VRMMO『セカンド』を作った。 剣と魔法、科学の融合したその仮想世界は第二の現実で、彼らは馬鹿騒ぎをしながら冒険を始める。 だが、『セカンド』は制御の利かない危険なゲームだった。 仮想世界に囚われたアペイリアを救うため、零一たちは命懸けでログインするのだが…… 自我を持った人工知能と、彼女を開発した零一。 そしてその仲間たちが送る、恋と青春の科学冒険ファンタジー。 ――やがて彼は、一つの仮説に辿り着く。 アペイリアを奪おうとしている、何者かの存在に。"
+        },
+        "released": "2017-07-28",
+        "year": 2017,
+        "image": "https://t.vndb.org/cv/37/89537.jpg",
+        "lengthMinutes": 1725,
+        "genres": [
+          "悬疑",
+          "范乃秋晴",
+          "SF"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 80.5,
+      "vndbVotes": 575,
+      "bangumiScore": 79,
+      "bangumiVotes": 2821,
+      "egsScore": 83.72,
+      "egsVotes": 1415,
+      "egsMedian": 85
     },
     {
       "name": "あけいろ怪奇譚",
@@ -4214,7 +4214,7 @@
         ]
       },
       "vndbScore": 81.9,
-      "vndbVotes": 1561,
+      "vndbVotes": 1564,
       "bangumiScore": 77,
       "bangumiVotes": 344,
       "egsScore": 56,
@@ -4289,7 +4289,7 @@
       "vndbScore": 80.4,
       "vndbVotes": 4857,
       "bangumiScore": 76,
-      "bangumiVotes": 1074,
+      "bangumiVotes": 1075,
       "egsScore": 82.98,
       "egsVotes": 2313,
       "egsMedian": 84
@@ -4396,7 +4396,7 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 3932,
+      "vndbVotes": 3933,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 80.64,
@@ -4421,7 +4421,7 @@
         "released": "2007-07-27",
         "year": 2007,
         "image": "https://t.vndb.org/cv/62/93362.jpg",
-        "lengthMinutes": 780,
+        "lengthMinutes": 774,
         "genres": [
           "Nitro+",
           "虚渊玄",
@@ -4431,10 +4431,10 @@
           "win"
         ]
       },
-      "vndbScore": 78,
-      "vndbVotes": 292,
+      "vndbScore": 77.9,
+      "vndbVotes": 293,
       "bangumiScore": 82,
-      "bangumiVotes": 1114,
+      "bangumiVotes": 1113,
       "egsScore": 79.79,
       "egsVotes": 786,
       "egsMedian": 80
@@ -4468,7 +4468,7 @@
         ]
       },
       "vndbScore": 81.8,
-      "vndbVotes": 823,
+      "vndbVotes": 824,
       "bangumiScore": 74,
       "bangumiVotes": 64,
       "egsScore": 78.43,
@@ -4551,9 +4551,9 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 3732,
+      "vndbVotes": 3733,
       "bangumiScore": 81,
-      "bangumiVotes": 5834,
+      "bangumiVotes": 5838,
       "egsScore": 83.37,
       "egsVotes": 93,
       "egsMedian": 85
@@ -4598,43 +4598,6 @@
       "egsMedian": 75
     },
     {
-      "name": "神咒神威神楽",
-      "vndbId": "v5844",
-      "bangumiId": "14895",
-      "egsId": "14822",
-      "metadata": {
-        "titles": {
-          "en": "Kajiri Kamui Kagura",
-          "zh": "神咒神威神乐",
-          "ja": "神咒神威神楽"
-        },
-        "descriptions": {
-          "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
-          "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
-        },
-        "released": "2011-09-30",
-        "year": 2011,
-        "image": "https://t.vndb.org/cv/92/79692.jpg",
-        "lengthMinutes": 3645,
-        "genres": [
-          "LIGHT",
-          "正田崇",
-          "中二"
-        ],
-        "platforms": [
-          "win",
-          "psv"
-        ]
-      },
-      "vndbScore": 84,
-      "vndbVotes": 427,
-      "bangumiScore": 76,
-      "bangumiVotes": 124,
-      "egsScore": 79.1,
-      "egsVotes": 543,
-      "egsMedian": 80
-    },
-    {
       "name": "SWAN SONG",
       "vndbId": "v914",
       "bangumiId": "2722",
@@ -4664,9 +4627,9 @@
         ]
       },
       "vndbScore": 76.2,
-      "vndbVotes": 3681,
+      "vndbVotes": 3682,
       "bangumiScore": 81,
-      "bangumiVotes": 2326,
+      "bangumiVotes": 2327,
       "egsScore": 84.41,
       "egsVotes": 2258,
       "egsMedian": 85
@@ -4702,11 +4665,48 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 811,
+      "vndbVotes": 812,
       "bangumiScore": 79,
       "bangumiVotes": 693,
       "egsScore": 80.9,
       "egsVotes": 212,
+      "egsMedian": 80
+    },
+    {
+      "name": "神咒神威神楽",
+      "vndbId": "v5844",
+      "bangumiId": "14895",
+      "egsId": "14822",
+      "metadata": {
+        "titles": {
+          "en": "Kajiri Kamui Kagura",
+          "zh": "神咒神威神乐",
+          "ja": "神咒神威神楽"
+        },
+        "descriptions": {
+          "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
+          "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
+        },
+        "released": "2011-09-30",
+        "year": 2011,
+        "image": "https://t.vndb.org/cv/92/79692.jpg",
+        "lengthMinutes": 3645,
+        "genres": [
+          "LIGHT",
+          "正田崇",
+          "中二"
+        ],
+        "platforms": [
+          "win",
+          "psv"
+        ]
+      },
+      "vndbScore": 84,
+      "vndbVotes": 427,
+      "bangumiScore": 75,
+      "bangumiVotes": 124,
+      "egsScore": 79.1,
+      "egsVotes": 543,
       "egsMedian": 80
     },
     {
@@ -4743,9 +4743,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 7864,
+      "vndbVotes": 7865,
       "bangumiScore": 79,
-      "bangumiVotes": 3372,
+      "bangumiVotes": 3373,
       "egsScore": 79.67,
       "egsVotes": 138,
       "egsMedian": 80
@@ -4783,7 +4783,7 @@
         ]
       },
       "vndbScore": 81.3,
-      "vndbVotes": 4032,
+      "vndbVotes": 4035,
       "bangumiScore": 78,
       "bangumiVotes": 256,
       "egsScore": 70.15,
@@ -4890,7 +4890,7 @@
       "vndbScore": 79.3,
       "vndbVotes": 443,
       "bangumiScore": 79,
-      "bangumiVotes": 1394,
+      "bangumiVotes": 1395,
       "egsScore": 83.95,
       "egsVotes": 326,
       "egsMedian": 85
@@ -4924,7 +4924,7 @@
         ]
       },
       "vndbScore": 80.4,
-      "vndbVotes": 2517,
+      "vndbVotes": 2518,
       "bangumiScore": 75,
       "bangumiVotes": 75,
       "egsScore": 79.39,
@@ -4969,42 +4969,6 @@
       "egsMedian": 85
     },
     {
-      "name": "ウウウルトラC",
-      "vndbId": "v23393",
-      "bangumiId": "277373",
-      "egsId": "30070",
-      "metadata": {
-        "titles": {
-          "en": "UuultraC",
-          "zh": "ウウウルトラC",
-          "ja": "ウウウルトラC"
-        },
-        "descriptions": {
-          "en": "A golden era of artists, actors, and heroes is shaken to its core when kaiju straight out of black & white cinema attack Japan! One couple falls victim to the attacks and must face the reality of the kaiju's infectious nature turning others into more kaiju and join the fight for acceptance. One couple must deal with the strain and stress of fighting the kaiju and defending the people as the superhero team, Icarus Rangers. And one couple must struggle with their complex relationships with both sides of the kaiju versus hero battles. With kaiju, heroes, robots, and more abound, you won't want to miss this homage to classic tokusatsu and its deep exploration of identity and one's place in the world! [From Official Website]",
-          "zh": "昭和45年3月。 東京は祖師谷に住む正太郎は恋人・狐塚君と二人暮らし。 世間では人の怪獣化が感染症として認知され、 受け入れを促す一方で不穏な空気が漂っていた。 正太郎は正義に憧れるその一人。 しかし、感染者の血を浴びたことにより日常は変容する。 怪獣、 ヒーロー、 巨大ロボット、 3人の主人公たち。 昭和の遺物を巡るアバンギャルドな特撮ドラマ。 どなたもどうかお入りください。"
-        },
-        "released": "2020-09-18",
-        "year": 2020,
-        "image": "https://t.vndb.org/cv/88/77788.jpg",
-        "lengthMinutes": 840,
-        "genres": [
-          "BL",
-          "くろさわ凛子",
-          "ADELTA"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 80.5,
-      "vndbVotes": 546,
-      "bangumiScore": 76,
-      "bangumiVotes": 96,
-      "egsScore": 81.95,
-      "egsVotes": 42,
-      "egsMedian": 80
-    },
-    {
       "name": "金色ラブリッチェ",
       "vndbId": "v21852",
       "bangumiId": "225784",
@@ -5038,9 +5002,9 @@
         ]
       },
       "vndbScore": 81.5,
-      "vndbVotes": 3926,
+      "vndbVotes": 3927,
       "bangumiScore": 76,
-      "bangumiVotes": 3408,
+      "bangumiVotes": 3409,
       "egsScore": 82.69,
       "egsVotes": 1954,
       "egsMedian": 84
@@ -5084,6 +5048,42 @@
       "egsMedian": 80
     },
     {
+      "name": "ウウウルトラC",
+      "vndbId": "v23393",
+      "bangumiId": "277373",
+      "egsId": "30070",
+      "metadata": {
+        "titles": {
+          "en": "UuultraC",
+          "zh": "ウウウルトラC",
+          "ja": "ウウウルトラC"
+        },
+        "descriptions": {
+          "en": "A golden era of artists, actors, and heroes is shaken to its core when kaiju straight out of black & white cinema attack Japan! One couple falls victim to the attacks and must face the reality of the kaiju's infectious nature turning others into more kaiju and join the fight for acceptance. One couple must deal with the strain and stress of fighting the kaiju and defending the people as the superhero team, Icarus Rangers. And one couple must struggle with their complex relationships with both sides of the kaiju versus hero battles. With kaiju, heroes, robots, and more abound, you won't want to miss this homage to classic tokusatsu and its deep exploration of identity and one's place in the world! [From Official Website]",
+          "zh": "昭和45年3月。 東京は祖師谷に住む正太郎は恋人・狐塚君と二人暮らし。 世間では人の怪獣化が感染症として認知され、 受け入れを促す一方で不穏な空気が漂っていた。 正太郎は正義に憧れるその一人。 しかし、感染者の血を浴びたことにより日常は変容する。 怪獣、 ヒーロー、 巨大ロボット、 3人の主人公たち。 昭和の遺物を巡るアバンギャルドな特撮ドラマ。 どなたもどうかお入りください。"
+        },
+        "released": "2020-09-18",
+        "year": 2020,
+        "image": "https://t.vndb.org/cv/88/77788.jpg",
+        "lengthMinutes": 840,
+        "genres": [
+          "BL",
+          "くろさわ凛子",
+          "ADELTA"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 80.5,
+      "vndbVotes": 546,
+      "bangumiScore": 75,
+      "bangumiVotes": 96,
+      "egsScore": 81.95,
+      "egsVotes": 42,
+      "egsMedian": 80
+    },
+    {
       "name": "媚肉の香り～ネトリネトラレヤリヤラレ～",
       "vndbId": "v470",
       "bangumiId": "17436",
@@ -5114,7 +5114,7 @@
       "vndbScore": 79.3,
       "vndbVotes": 803,
       "bangumiScore": 79,
-      "bangumiVotes": 3032,
+      "bangumiVotes": 3035,
       "egsScore": 81.48,
       "egsVotes": 1004,
       "egsMedian": 82
@@ -5171,8 +5171,8 @@
         "image": "https://t.vndb.org/cv/66/75866.jpg",
         "lengthMinutes": 1838,
         "genres": [
-          "秋之回忆",
           "KID",
+          "秋之回忆",
           "白河萤"
         ],
         "platforms": [
@@ -5194,7 +5194,7 @@
       "vndbScore": 78.9,
       "vndbVotes": 239,
       "bangumiScore": 80,
-      "bangumiVotes": 1958,
+      "bangumiVotes": 1959,
       "egsScore": 77,
       "egsVotes": 119,
       "egsMedian": 78
@@ -5279,7 +5279,7 @@
       "vndbScore": 75.5,
       "vndbVotes": 2910,
       "bangumiScore": 82,
-      "bangumiVotes": 3678,
+      "bangumiVotes": 3679,
       "egsScore": 81.76,
       "egsVotes": 935,
       "egsMedian": 82
@@ -5316,7 +5316,7 @@
         ]
       },
       "vndbScore": 79.6,
-      "vndbVotes": 5189,
+      "vndbVotes": 5190,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 75.68,
@@ -5358,7 +5358,7 @@
       "vndbScore": 81.9,
       "vndbVotes": 1526,
       "bangumiScore": 72,
-      "bangumiVotes": 463,
+      "bangumiVotes": 464,
       "egsScore": 76.2,
       "egsVotes": 25,
       "egsMedian": 78
@@ -5444,9 +5444,9 @@
         ]
       },
       "vndbScore": 75.1,
-      "vndbVotes": 7231,
+      "vndbVotes": 7232,
       "bangumiScore": 84,
-      "bangumiVotes": 6741,
+      "bangumiVotes": 6742,
       "egsScore": 79.79,
       "egsVotes": 1420,
       "egsMedian": 80
@@ -5482,47 +5482,10 @@
       "vndbScore": 82.6,
       "vndbVotes": 829,
       "bangumiScore": 76,
-      "bangumiVotes": 1122,
+      "bangumiVotes": 1123,
       "egsScore": 81.68,
       "egsVotes": 360,
       "egsMedian": 81
-    },
-    {
-      "name": "相州戦神館學園 八命陣",
-      "vndbId": "v12455",
-      "bangumiId": "71221",
-      "egsId": "18949",
-      "metadata": {
-        "titles": {
-          "en": "Soushuu Senshinkan Gakuen: Hachimyoujin",
-          "zh": "相州战神馆学园 八命阵",
-          "ja": "相州戦神館學園 八命陣"
-        },
-        "descriptions": {
-          "en": "Yoshiya has been seeing continuous lucid dreams every night since he was small. Even though his mind doesn’t get to rest during his ‘sleep’, he still doesn’t experience heavy fatigue nor have ill health. Instead, he is brighter and more capable than other people his age. He thought of his special ability as one of his good points, and intended to live a relatively normal life. That was until he met Mizuki, who also had the same ability as him. They were able to enter the dream world at will, but soon they found themselves caught in a world which could kill people and change history. It was a world from which one cannot escape. They were faced with the choice of either giving up and taking their own lives or to charge forward and try to break through this nightmare. However, they all felt like they were not caught up in this absurd situation by chance, but rather because it was their own wishes. [From Hau~ Omochikaeri!]",
-          "zh": "昨夜見た夢の続きを今夜見て、その続きを明晩見る。 情景は鮮明。それが夢であることを常に理解し、かつ起きた後も忘れない。 つまり、連続した明晰夢。たとえ身体は眠っていても、心は片時も止まっていない。 幼い頃から毎夜そうした夢を見続けてきた柊四四八は、通常なら人生の三分の一を要する休眠を、 精神的な面ではしていないも同然だった。 ゆえに心配される疲労も、不健康も、なぜか彼には一切無い。 むしろ覚醒が途切れないことで気持ちは同世代の友人たちより数年先行しており、能力も高い秀才としてさえ通っていた。 異常体質と言えば異常体質。 だが実際に問題は起きてないので四四八はこれを己の長所と解釈しており、 それ以外はごく普通の学生として日々の生活を送っていた。 しかし、そうした自分と同じ特徴を持つ初めての相手―― 世良水希に出会ったことで四四八の人生は一変する。 彼の友人たちも夢の世界に入ることが可能となり、 当初は不思議に思いつつも楽しんでいた面々だったが、 ある日を境に自分たちが巨大な歯車に絡め取られたのを自覚した。 この夢は人を殺す。 この夢は歴史を変える。 この夢は、一度足を踏み入れた者を絶対に逃がさない。 生涯不眠を貫くことなど不可能である以上、死の夢は夜毎四四八たちを招き入れる。 ゆえに、そこから脱する方法は二つだけ。 今すぐ自ら命を絶つか、どこまでも突き進んで悪夢の謎を解き明かすか。 否応のない二択であり、戦わなくてはならない動機もあった。 そして何より、四四八たちは皆が等しく思っていたのだ。 これほど理不尽で不可解な状況なのに、なぜか巻き込まれたという気がまったく起きない。 まるで、こうなることこそ皆の総意…… 自ら選んだ願いなのだというかのように。"
-        },
-        "released": "2014-02-28",
-        "year": 2014,
-        "image": "https://t.vndb.org/cv/68/138468.jpg",
-        "lengthMinutes": 3261,
-        "genres": [
-          "LIGHT",
-          "正田崇",
-          "燃"
-        ],
-        "platforms": [
-          "win",
-          "psv"
-        ]
-      },
-      "vndbScore": 82.9,
-      "vndbVotes": 346,
-      "bangumiScore": 73,
-      "bangumiVotes": 225,
-      "egsScore": 79.69,
-      "egsVotes": 600,
-      "egsMedian": 80
     },
     {
       "name": "ノラと皇女と野良猫ハート2",
@@ -5559,7 +5522,7 @@
       "vndbScore": 79.6,
       "vndbVotes": 666,
       "bangumiScore": 75,
-      "bangumiVotes": 1009,
+      "bangumiVotes": 1011,
       "egsScore": 81.93,
       "egsVotes": 1150,
       "egsMedian": 82
@@ -5599,10 +5562,47 @@
       "vndbScore": 79.6,
       "vndbVotes": 1173,
       "bangumiScore": 76,
-      "bangumiVotes": 5400,
+      "bangumiVotes": 5404,
       "egsScore": 84.13,
       "egsVotes": 2560,
       "egsMedian": 85
+    },
+    {
+      "name": "相州戦神館學園 八命陣",
+      "vndbId": "v12455",
+      "bangumiId": "71221",
+      "egsId": "18949",
+      "metadata": {
+        "titles": {
+          "en": "Soushuu Senshinkan Gakuen: Hachimyoujin",
+          "zh": "相州战神馆学园 八命阵",
+          "ja": "相州戦神館學園 八命陣"
+        },
+        "descriptions": {
+          "en": "Yoshiya has been seeing continuous lucid dreams every night since he was small. Even though his mind doesn’t get to rest during his ‘sleep’, he still doesn’t experience heavy fatigue nor have ill health. Instead, he is brighter and more capable than other people his age. He thought of his special ability as one of his good points, and intended to live a relatively normal life. That was until he met Mizuki, who also had the same ability as him. They were able to enter the dream world at will, but soon they found themselves caught in a world which could kill people and change history. It was a world from which one cannot escape. They were faced with the choice of either giving up and taking their own lives or to charge forward and try to break through this nightmare. However, they all felt like they were not caught up in this absurd situation by chance, but rather because it was their own wishes. [From Hau~ Omochikaeri!]",
+          "zh": "昨夜見た夢の続きを今夜見て、その続きを明晩見る。 情景は鮮明。それが夢であることを常に理解し、かつ起きた後も忘れない。 つまり、連続した明晰夢。たとえ身体は眠っていても、心は片時も止まっていない。 幼い頃から毎夜そうした夢を見続けてきた柊四四八は、通常なら人生の三分の一を要する休眠を、 精神的な面ではしていないも同然だった。 ゆえに心配される疲労も、不健康も、なぜか彼には一切無い。 むしろ覚醒が途切れないことで気持ちは同世代の友人たちより数年先行しており、能力も高い秀才としてさえ通っていた。 異常体質と言えば異常体質。 だが実際に問題は起きてないので四四八はこれを己の長所と解釈しており、 それ以外はごく普通の学生として日々の生活を送っていた。 しかし、そうした自分と同じ特徴を持つ初めての相手―― 世良水希に出会ったことで四四八の人生は一変する。 彼の友人たちも夢の世界に入ることが可能となり、 当初は不思議に思いつつも楽しんでいた面々だったが、 ある日を境に自分たちが巨大な歯車に絡め取られたのを自覚した。 この夢は人を殺す。 この夢は歴史を変える。 この夢は、一度足を踏み入れた者を絶対に逃がさない。 生涯不眠を貫くことなど不可能である以上、死の夢は夜毎四四八たちを招き入れる。 ゆえに、そこから脱する方法は二つだけ。 今すぐ自ら命を絶つか、どこまでも突き進んで悪夢の謎を解き明かすか。 否応のない二択であり、戦わなくてはならない動機もあった。 そして何より、四四八たちは皆が等しく思っていたのだ。 これほど理不尽で不可解な状況なのに、なぜか巻き込まれたという気がまったく起きない。 まるで、こうなることこそ皆の総意…… 自ら選んだ願いなのだというかのように。"
+        },
+        "released": "2014-02-28",
+        "year": 2014,
+        "image": "https://t.vndb.org/cv/68/138468.jpg",
+        "lengthMinutes": 3261,
+        "genres": [
+          "LIGHT",
+          "正田崇",
+          "燃"
+        ],
+        "platforms": [
+          "win",
+          "psv"
+        ]
+      },
+      "vndbScore": 82.8,
+      "vndbVotes": 347,
+      "bangumiScore": 73,
+      "bangumiVotes": 225,
+      "egsScore": 79.69,
+      "egsVotes": 600,
+      "egsMedian": 80
     },
     {
       "name": "紙の上の魔法使い",
@@ -5622,7 +5622,7 @@
         "released": "2014-12-19",
         "year": 2014,
         "image": "https://t.vndb.org/cv/70/92770.jpg",
-        "lengthMinutes": 2040,
+        "lengthMinutes": 2064,
         "genres": [
           "桐葉",
           "紙の上の魔法使い",
@@ -5637,7 +5637,7 @@
       "vndbScore": 82,
       "vndbVotes": 742,
       "bangumiScore": 78,
-      "bangumiVotes": 4588,
+      "bangumiVotes": 4589,
       "egsScore": 81.19,
       "egsVotes": 1181,
       "egsMedian": 83
@@ -5714,7 +5714,7 @@
       "vndbScore": 81.6,
       "vndbVotes": 388,
       "bangumiScore": 74,
-      "bangumiVotes": 534,
+      "bangumiVotes": 535,
       "egsScore": 79.86,
       "egsVotes": 1791,
       "egsMedian": 82
@@ -5748,9 +5748,45 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 1317,
+      "vndbVotes": 1318,
       "bangumiScore": 77,
       "bangumiVotes": 104
+    },
+    {
+      "name": "真剣で私に恋しなさい！A-2",
+      "vndbId": "v20599",
+      "bangumiId": "126957",
+      "egsId": "17716",
+      "metadata": {
+        "titles": {
+          "en": "Maji de Watashi ni Koishinasai! A-2",
+          "zh": "真剣で私に恋しなさい！A-2",
+          "ja": "真剣で私に恋しなさい！A-2"
+        },
+        "descriptions": {
+          "en": "A fandisc featuring routes for Seiso and Cookie 4 IS, as well as an after story for Monshiro.",
+          "zh": "大ヒット「武士娘恋愛ADV」のアペンド第2弾！ 「真剣で私に恋しなさい！」「真剣で私に恋しなさい！S」で、人気はあったもののストーリーが掘り下げられなかったキャラクター達が活き活きと活躍します！ 今回のヒロインは、めちゃかわ、だけど実は…… な二面性ガール「葉桜清楚」、みなとそふとデビュー作より登場している九鬼財閥の末妹「九鬼紋白」、九鬼財閥が生み出した最新型御奉仕ロボット「クッキー4IS」の3人。 今回各キャラも、個性と魅力が盛りだくさんのてんこ盛りっ！ シナリオライター タカヒロが生み出す、テンポの良い掛け合いや、ギャグの数々も必見！ もちろん、18禁なので、ドキドキ、ムフフな展開もタップリ楽しめます！ 「まじこい」シリーズをプレイしたことのない人も、既にプレイしている人も、ドキドキワクワクな学園恋愛生活をお楽しみ下さい！"
+        },
+        "released": "2013-07-12",
+        "year": 2013,
+        "image": "https://t.vndb.org/cv/45/88945.jpg",
+        "lengthMinutes": 900,
+        "genres": [
+          "みなとそふと",
+          "真剑恋",
+          "タカヒロ"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 79.5,
+      "vndbVotes": 2229,
+      "bangumiScore": 74,
+      "bangumiVotes": 73,
+      "egsScore": 78.05,
+      "egsVotes": 377,
+      "egsMedian": 79
     },
     {
       "name": "終のステラ",
@@ -5784,49 +5820,13 @@
           "swi"
         ]
       },
-      "vndbScore": 81.1,
-      "vndbVotes": 1907,
+      "vndbScore": 81,
+      "vndbVotes": 1910,
       "bangumiScore": 75,
-      "bangumiVotes": 3287,
+      "bangumiVotes": 3290,
       "egsScore": 85.17,
       "egsVotes": 1047,
       "egsMedian": 85
-    },
-    {
-      "name": "真剣で私に恋しなさい！A-2",
-      "vndbId": "v20599",
-      "bangumiId": "126957",
-      "egsId": "17716",
-      "metadata": {
-        "titles": {
-          "en": "Maji de Watashi ni Koishinasai! A-2",
-          "zh": "真剣で私に恋しなさい！A-2",
-          "ja": "真剣で私に恋しなさい！A-2"
-        },
-        "descriptions": {
-          "en": "A fandisc featuring routes for Seiso and Cookie 4 IS, as well as an after story for Monshiro.",
-          "zh": "大ヒット「武士娘恋愛ADV」のアペンド第2弾！ 「真剣で私に恋しなさい！」「真剣で私に恋しなさい！S」で、人気はあったもののストーリーが掘り下げられなかったキャラクター達が活き活きと活躍します！ 今回のヒロインは、めちゃかわ、だけど実は…… な二面性ガール「葉桜清楚」、みなとそふとデビュー作より登場している九鬼財閥の末妹「九鬼紋白」、九鬼財閥が生み出した最新型御奉仕ロボット「クッキー4IS」の3人。 今回各キャラも、個性と魅力が盛りだくさんのてんこ盛りっ！ シナリオライター タカヒロが生み出す、テンポの良い掛け合いや、ギャグの数々も必見！ もちろん、18禁なので、ドキドキ、ムフフな展開もタップリ楽しめます！ 「まじこい」シリーズをプレイしたことのない人も、既にプレイしている人も、ドキドキワクワクな学園恋愛生活をお楽しみ下さい！"
-        },
-        "released": "2013-07-12",
-        "year": 2013,
-        "image": "https://t.vndb.org/cv/45/88945.jpg",
-        "lengthMinutes": 900,
-        "genres": [
-          "みなとそふと",
-          "真剑恋",
-          "タカヒロ"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 79.5,
-      "vndbVotes": 2228,
-      "bangumiScore": 74,
-      "bangumiVotes": 73,
-      "egsScore": 78.05,
-      "egsVotes": 377,
-      "egsMedian": 79
     },
     {
       "name": "殻ノ少女",
@@ -5860,7 +5860,7 @@
         ]
       },
       "vndbScore": 80.3,
-      "vndbVotes": 8119,
+      "vndbVotes": 8123,
       "bangumiScore": 75,
       "bangumiVotes": 3795,
       "egsScore": 81.52,
@@ -5900,7 +5900,7 @@
         ]
       },
       "vndbScore": 78.6,
-      "vndbVotes": 759,
+      "vndbVotes": 760,
       "bangumiScore": 77,
       "bangumiVotes": 2004,
       "egsScore": 81.42,
@@ -6028,8 +6028,8 @@
           "web"
         ]
       },
-      "vndbScore": 79.9,
-      "vndbVotes": 478,
+      "vndbScore": 80,
+      "vndbVotes": 480,
       "bangumiScore": 78,
       "bangumiVotes": 813,
       "egsScore": 79.23,
@@ -6073,7 +6073,7 @@
         ]
       },
       "vndbScore": 78.8,
-      "vndbVotes": 18874,
+      "vndbVotes": 18877,
       "bangumiScore": 73,
       "bangumiVotes": 252,
       "egsScore": 72.74,
@@ -6112,7 +6112,7 @@
       "vndbScore": 76.1,
       "vndbVotes": 958,
       "bangumiScore": 81,
-      "bangumiVotes": 1072,
+      "bangumiVotes": 1073,
       "egsScore": 77.59,
       "egsVotes": 93,
       "egsMedian": 78
@@ -6186,7 +6186,7 @@
       "vndbScore": 81.7,
       "vndbVotes": 1249,
       "bangumiScore": 72,
-      "bangumiVotes": 961,
+      "bangumiVotes": 963,
       "egsScore": 81.06,
       "egsVotes": 627,
       "egsMedian": 81
@@ -6299,7 +6299,7 @@
       "vndbScore": 80.8,
       "vndbVotes": 418,
       "bangumiScore": 72,
-      "bangumiVotes": 1059,
+      "bangumiVotes": 1060,
       "egsScore": 82.29,
       "egsVotes": 1017,
       "egsMedian": 83
@@ -6335,9 +6335,9 @@
         ]
       },
       "vndbScore": 80.9,
-      "vndbVotes": 1091,
+      "vndbVotes": 1092,
       "bangumiScore": 75,
-      "bangumiVotes": 1528,
+      "bangumiVotes": 1530,
       "egsScore": 91.21,
       "egsVotes": 126,
       "egsMedian": 95
@@ -6401,8 +6401,8 @@
         "lengthMinutes": 1985,
         "genres": [
           "あざらしそふと",
-          "纯爱",
-          "海豹社"
+          "海豹社",
+          "纯爱"
         ],
         "platforms": [
           "win",
@@ -6415,7 +6415,7 @@
       "vndbScore": 80.9,
       "vndbVotes": 345,
       "bangumiScore": 72,
-      "bangumiVotes": 256,
+      "bangumiVotes": 257,
       "egsScore": 79.45,
       "egsVotes": 424,
       "egsMedian": 80
@@ -6454,7 +6454,7 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 1579,
+      "vndbVotes": 1580,
       "bangumiScore": 74,
       "bangumiVotes": 443,
       "egsScore": 78.82,
@@ -6490,9 +6490,9 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 2805,
+      "vndbVotes": 2808,
       "bangumiScore": 74,
-      "bangumiVotes": 3295,
+      "bangumiVotes": 3298,
       "egsScore": 83.99,
       "egsVotes": 902,
       "egsMedian": 85
@@ -6564,7 +6564,7 @@
         ]
       },
       "vndbScore": 80.6,
-      "vndbVotes": 1991,
+      "vndbVotes": 1993,
       "bangumiScore": 74,
       "bangumiVotes": 2123,
       "egsScore": 80.76,
@@ -6679,6 +6679,46 @@
       "egsMedian": 80
     },
     {
+      "name": "君と彼女と彼女の恋。",
+      "vndbId": "v7738",
+      "bangumiId": "59842",
+      "egsId": "15929",
+      "metadata": {
+        "titles": {
+          "en": "YOU and ME and HER: A Love Story",
+          "zh": "你和她和她的恋爱。",
+          "ja": "君と彼女と彼女の恋。"
+        },
+        "descriptions": {
+          "en": "Life is like a staircase. You just gotta keep climbing. Otherwise, if you start to overthink it, you'll have trouble taking the next step. Shinichi wants nothing more than to lead a quiet life. Though he was once close friends with Miyuki, the most popular girl in school, his desire for normalcy now keeps them from being anything more than classmates. Everything changes, however, one day on the roof, when the class oddball, Aoi, suddenly tries to kiss him. Miyuki appears just in time to stop her, but afterward, Shinichi feels the urge to bring some light to this friendless girl's eyes. He enlists Miyuki's aid, and thus, a trio is born. The days pass, and little by little, Aoi learns what it means to be friends. But at the same time, long-dormant feelings awaken in Miyuki's heart. As the distance between her and Shinichi shrinks, the hard-earned bonds the three share begin to fray. Miyuki or Aoi－when the time comes, who will Shinichi choose?",
+          "zh": "毎日は、階段のように過ぎていく。 每天，仿佛走台阶一般的度过。 まるでモブのように無個性な主人公・心一。 宛如路人一般缺乏个性的男主角・心一。 学園のヒロイン・美雪とは幼馴染みだが、目立ちたくないがために声をかけることもなく、ただのクラスメイトの1人として、平凡な日々を過ごしていた。 虽然和学园的偶像・美雪是青梅竹马，但因为不想引人注目，也基本和她没有来往，就这样作为普通的同学度过着平凡的每一天。 そんなある日、親友の雄太郎に呼び出され向かった屋上で出会ったのは、クラスで浮いている電波少女・アオイ。 一天，心一被好友雄太郎叫到了屋顶，不过在那里他遇见的、却是无法融入班级的电波少女・向日葵。 「ビリビリ、するの？」そんな言葉とともに、突然キスを迫られた心一。偶然居合わせた美雪に助けられ、なんとかその場は切り抜けたが、それ以後アオイに奇妙につきまとわれるようになる。 “要来，哔哩哔哩么？”向日葵一边这么说着，一边逼近心一要和他接吻。不过凑巧被当时在场的美雪帮了一把才勉强逃掉，不过事后他却依然不断的被向日葵纠缠。 友達もなく、人間らしい感情を持たないアオイ。彼女に友達との付き合い方を教えてやりたくて、意を決して美雪に頼み込み、3人で時間を過ごすことに。 面对既没有朋友，也没有人类应有情感的向日葵。心一想要教会她与人的交流方式，于是下定决心拜托美雪。就这样，三人凑在了一起。 日が経つにつれ、徐々に人間らしい感情に目覚めていくアオイ。一方美雪も、幼い頃無理矢理押さえ込んでいた心一への想いが蘇り、徐々に主人公との距離を詰めていく。せっかく友達同士になれたのに、日に日にギクシャクしていく3人の関係。 随着时间的推移，向日葵也开始逐渐的唤醒了人类应有的情感。另一方面，美雪自幼抑制着的对心一的感情也开始唤醒，不断的缩短和心一的距离。好不容易成为了朋友的三人，关系却变得日渐尴尬起来。 ずっと、一緒にいられると思ってた—— 本以为会一直在一起的—— でも、3人ではもう、いられない—— 但是已经不能在一起的三人—— 主人公が選ぶのは美雪か、それともアオイか……？ 心一会选择的，到底会是美雪，还是向日葵……？"
+        },
+        "released": "2013-06-28",
+        "year": 2013,
+        "image": "https://t.vndb.org/cv/07/77907.jpg",
+        "lengthMinutes": 903,
+        "genres": [
+          "Nitro+",
+          "METAGAME",
+          "meta"
+        ],
+        "platforms": [
+          "win",
+          "lin",
+          "ios",
+          "and",
+          "swi"
+        ]
+      },
+      "vndbScore": 79.3,
+      "vndbVotes": 8662,
+      "bangumiScore": 74,
+      "bangumiVotes": 3916,
+      "egsScore": 79.11,
+      "egsVotes": 1130,
+      "egsMedian": 80
+    },
+    {
       "name": "Z.A.T.O. // I Love the World and Everything In It",
       "vndbId": "v58641",
       "bangumiId": "604105",
@@ -6714,90 +6754,13 @@
           "web"
         ]
       },
-      "vndbScore": 79.8,
-      "vndbVotes": 1379,
+      "vndbScore": 79.7,
+      "vndbVotes": 1383,
       "bangumiScore": 76,
-      "bangumiVotes": 1417,
+      "bangumiVotes": 1419,
       "egsScore": 76,
       "egsVotes": 25,
       "egsMedian": 75
-    },
-    {
-      "name": "君と彼女と彼女の恋。",
-      "vndbId": "v7738",
-      "bangumiId": "59842",
-      "egsId": "15929",
-      "metadata": {
-        "titles": {
-          "en": "YOU and ME and HER: A Love Story",
-          "zh": "你和她和她的恋爱。",
-          "ja": "君と彼女と彼女の恋。"
-        },
-        "descriptions": {
-          "en": "Life is like a staircase. You just gotta keep climbing. Otherwise, if you start to overthink it, you'll have trouble taking the next step. Shinichi wants nothing more than to lead a quiet life. Though he was once close friends with Miyuki, the most popular girl in school, his desire for normalcy now keeps them from being anything more than classmates. Everything changes, however, one day on the roof, when the class oddball, Aoi, suddenly tries to kiss him. Miyuki appears just in time to stop her, but afterward, Shinichi feels the urge to bring some light to this friendless girl's eyes. He enlists Miyuki's aid, and thus, a trio is born. The days pass, and little by little, Aoi learns what it means to be friends. But at the same time, long-dormant feelings awaken in Miyuki's heart. As the distance between her and Shinichi shrinks, the hard-earned bonds the three share begin to fray. Miyuki or Aoi－when the time comes, who will Shinichi choose?",
-          "zh": "毎日は、階段のように過ぎていく。 每天，仿佛走台阶一般的度过。 まるでモブのように無個性な主人公・心一。 宛如路人一般缺乏个性的男主角・心一。 学園のヒロイン・美雪とは幼馴染みだが、目立ちたくないがために声をかけることもなく、ただのクラスメイトの1人として、平凡な日々を過ごしていた。 虽然和学园的偶像・美雪是青梅竹马，但因为不想引人注目，也基本和她没有来往，就这样作为普通的同学度过着平凡的每一天。 そんなある日、親友の雄太郎に呼び出され向かった屋上で出会ったのは、クラスで浮いている電波少女・アオイ。 一天，心一被好友雄太郎叫到了屋顶，不过在那里他遇见的、却是无法融入班级的电波少女・向日葵。 「ビリビリ、するの？」そんな言葉とともに、突然キスを迫られた心一。偶然居合わせた美雪に助けられ、なんとかその場は切り抜けたが、それ以後アオイに奇妙につきまとわれるようになる。 “要来，哔哩哔哩么？”向日葵一边这么说着，一边逼近心一要和他接吻。不过凑巧被当时在场的美雪帮了一把才勉强逃掉，不过事后他却依然不断的被向日葵纠缠。 友達もなく、人間らしい感情を持たないアオイ。彼女に友達との付き合い方を教えてやりたくて、意を決して美雪に頼み込み、3人で時間を過ごすことに。 面对既没有朋友，也没有人类应有情感的向日葵。心一想要教会她与人的交流方式，于是下定决心拜托美雪。就这样，三人凑在了一起。 日が経つにつれ、徐々に人間らしい感情に目覚めていくアオイ。一方美雪も、幼い頃無理矢理押さえ込んでいた心一への想いが蘇り、徐々に主人公との距離を詰めていく。せっかく友達同士になれたのに、日に日にギクシャクしていく3人の関係。 随着时间的推移，向日葵也开始逐渐的唤醒了人类应有的情感。另一方面，美雪自幼抑制着的对心一的感情也开始唤醒，不断的缩短和心一的距离。好不容易成为了朋友的三人，关系却变得日渐尴尬起来。 ずっと、一緒にいられると思ってた—— 本以为会一直在一起的—— でも、3人ではもう、いられない—— 但是已经不能在一起的三人—— 主人公が選ぶのは美雪か、それともアオイか……？ 心一会选择的，到底会是美雪，还是向日葵……？"
-        },
-        "released": "2013-06-28",
-        "year": 2013,
-        "image": "https://t.vndb.org/cv/07/77907.jpg",
-        "lengthMinutes": 903,
-        "genres": [
-          "Nitro+",
-          "METAGAME",
-          "meta"
-        ],
-        "platforms": [
-          "win",
-          "lin",
-          "ios",
-          "and",
-          "swi"
-        ]
-      },
-      "vndbScore": 79.3,
-      "vndbVotes": 8656,
-      "bangumiScore": 74,
-      "bangumiVotes": 3915,
-      "egsScore": 79.11,
-      "egsVotes": 1130,
-      "egsMedian": 80
-    },
-    {
-      "name": "あまえんぼ冬",
-      "vndbId": "v44101",
-      "bangumiId": "427028",
-      "egsId": "34132",
-      "metadata": {
-        "titles": {
-          "en": "Winter Memories",
-          "zh": "冬日狂想曲",
-          "ja": "あまえんぼ冬"
-        },
-        "descriptions": {
-          "en": "After the unforgettable summer memories you’ve made half a year ago, Yui, Rio, and Miyuki are back. With the change of seasons and the cold falling snow, a new page to your story is about to begin. Revisit the peaceful, seaside town, and spend time catching up with your family and friends. What new memories will you make this winter? [From Steam]",
-          "zh": "夏を舞台にした前作「あまえんぼ」から約半年後の冬――― 季節はめぐり、再び彼女達との新たな物語が描かれます。 ※注意※ 本作品は前作「あまえんぼ」「あまえんぼ+」の続編にあたる作品となります。 本作「あまえんぼ冬」をプレイして頂く前に、 前作「あまえんぼ」「あまえんぼ+」をプレイして頂くことを強く推奨します。"
-        },
-        "released": "2023-07-14",
-        "year": 2023,
-        "image": "https://t.vndb.org/cv/71/76571.jpg",
-        "lengthMinutes": 1026,
-        "genres": [
-          "拔作",
-          "像素",
-          "SLG"
-        ],
-        "platforms": [
-          "win",
-          "and"
-        ]
-      },
-      "vndbScore": 81.5,
-      "vndbVotes": 417,
-      "bangumiScore": 75,
-      "bangumiVotes": 616,
-      "egsScore": 79.17,
-      "egsVotes": 30,
-      "egsMedian": 79
     },
     {
       "name": "月の彼方で逢いましょう",
@@ -6829,13 +6792,50 @@
           "swi"
         ]
       },
-      "vndbScore": 80.9,
-      "vndbVotes": 507,
+      "vndbScore": 81,
+      "vndbVotes": 508,
       "bangumiScore": 73,
       "bangumiVotes": 977,
       "egsScore": 80.91,
       "egsVotes": 603,
       "egsMedian": 82
+    },
+    {
+      "name": "あまえんぼ冬",
+      "vndbId": "v44101",
+      "bangumiId": "427028",
+      "egsId": "34132",
+      "metadata": {
+        "titles": {
+          "en": "Winter Memories",
+          "zh": "冬日狂想曲",
+          "ja": "あまえんぼ冬"
+        },
+        "descriptions": {
+          "en": "After the unforgettable summer memories you’ve made half a year ago, Yui, Rio, and Miyuki are back. With the change of seasons and the cold falling snow, a new page to your story is about to begin. Revisit the peaceful, seaside town, and spend time catching up with your family and friends. What new memories will you make this winter? [From Steam]",
+          "zh": "夏を舞台にした前作「あまえんぼ」から約半年後の冬――― 季節はめぐり、再び彼女達との新たな物語が描かれます。 ※注意※ 本作品は前作「あまえんぼ」「あまえんぼ+」の続編にあたる作品となります。 本作「あまえんぼ冬」をプレイして頂く前に、 前作「あまえんぼ」「あまえんぼ+」をプレイして頂くことを強く推奨します。"
+        },
+        "released": "2023-07-14",
+        "year": 2023,
+        "image": "https://t.vndb.org/cv/71/76571.jpg",
+        "lengthMinutes": 1026,
+        "genres": [
+          "像素",
+          "拔作",
+          "SLG"
+        ],
+        "platforms": [
+          "win",
+          "and"
+        ]
+      },
+      "vndbScore": 81.5,
+      "vndbVotes": 417,
+      "bangumiScore": 75,
+      "bangumiVotes": 616,
+      "egsScore": 79.17,
+      "egsVotes": 30,
+      "egsMedian": 79
     },
     {
       "name": "いろとりどりのセカイ",
@@ -6903,8 +6903,8 @@
           "bdp"
         ]
       },
-      "vndbScore": 83.5,
-      "vndbVotes": 597,
+      "vndbScore": 83.4,
+      "vndbVotes": 599,
       "bangumiScore": 75,
       "bangumiVotes": 1212,
       "egsScore": 77.51,
@@ -7056,7 +7056,7 @@
       "vndbScore": 79.3,
       "vndbVotes": 666,
       "bangumiScore": 75,
-      "bangumiVotes": 1559,
+      "bangumiVotes": 1562,
       "egsScore": 80.55,
       "egsVotes": 428,
       "egsMedian": 80
@@ -7168,7 +7168,7 @@
       "vndbScore": 82,
       "vndbVotes": 727,
       "bangumiScore": 73,
-      "bangumiVotes": 1898,
+      "bangumiVotes": 1901,
       "egsScore": 81.8,
       "egsVotes": 429,
       "egsMedian": 82
@@ -7244,7 +7244,7 @@
         ]
       },
       "vndbScore": 80.3,
-      "vndbVotes": 526,
+      "vndbVotes": 527,
       "bangumiScore": 74,
       "bangumiVotes": 1602,
       "egsScore": 78.45,
@@ -7319,7 +7319,7 @@
       "vndbScore": 80,
       "vndbVotes": 1756,
       "bangumiScore": 74,
-      "bangumiVotes": 1777,
+      "bangumiVotes": 1778,
       "egsScore": 75.03,
       "egsVotes": 1062,
       "egsMedian": 78
@@ -7389,8 +7389,8 @@
           "win"
         ]
       },
-      "vndbScore": 81.2,
-      "vndbVotes": 550,
+      "vndbScore": 81.1,
+      "vndbVotes": 551,
       "bangumiScore": 71,
       "bangumiVotes": 547,
       "egsScore": 77.68,
@@ -7463,7 +7463,7 @@
         ]
       },
       "vndbScore": 79.5,
-      "vndbVotes": 754,
+      "vndbVotes": 755,
       "bangumiScore": 65,
       "bangumiVotes": 228,
       "egsScore": 77.38,
@@ -7504,7 +7504,7 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 2112,
+      "vndbVotes": 2113,
       "bangumiScore": 72,
       "bangumiVotes": 1466,
       "egsScore": 77.29,
@@ -7581,7 +7581,7 @@
         ]
       },
       "vndbScore": 79.8,
-      "vndbVotes": 743,
+      "vndbVotes": 744,
       "bangumiScore": 70,
       "bangumiVotes": 842,
       "egsScore": 76.62,
@@ -7618,7 +7618,7 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 644,
+      "vndbVotes": 645,
       "bangumiScore": 69,
       "bangumiVotes": 463,
       "egsScore": 74.73,
@@ -7655,9 +7655,9 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 758,
+      "vndbVotes": 760,
       "bangumiScore": 69,
-      "bangumiVotes": 1935,
+      "bangumiVotes": 1936,
       "egsScore": 83.17,
       "egsVotes": 829,
       "egsMedian": 84
@@ -7694,7 +7694,7 @@
       "vndbScore": 81,
       "vndbVotes": 534,
       "bangumiScore": 71,
-      "bangumiVotes": 1179,
+      "bangumiVotes": 1180,
       "egsScore": 77.87,
       "egsVotes": 734,
       "egsMedian": 80
@@ -7731,7 +7731,7 @@
       "vndbScore": 80.4,
       "vndbVotes": 524,
       "bangumiScore": 74,
-      "bangumiVotes": 3669,
+      "bangumiVotes": 3670,
       "egsScore": 82.21,
       "egsVotes": 319,
       "egsMedian": 82
@@ -7805,7 +7805,7 @@
       "vndbScore": 84.6,
       "vndbVotes": 437,
       "bangumiScore": 72,
-      "bangumiVotes": 1156,
+      "bangumiVotes": 1157,
       "egsScore": 76,
       "egsVotes": 4,
       "egsMedian": 78
@@ -7840,9 +7840,9 @@
         ]
       },
       "vndbScore": 82.1,
-      "vndbVotes": 384,
+      "vndbVotes": 385,
       "bangumiScore": 70,
-      "bangumiVotes": 1019,
+      "bangumiVotes": 1020,
       "egsScore": 81.61,
       "egsVotes": 269,
       "egsMedian": 82
@@ -7901,7 +7901,7 @@
         "released": "2025-07-18",
         "year": 2025,
         "image": "https://t.vndb.org/cv/34/100334.jpg",
-        "lengthMinutes": 1908,
+        "lengthMinutes": 1912,
         "genres": [
           "百合",
           "推理",
@@ -7916,7 +7916,7 @@
       "vndbScore": 79.8,
       "vndbVotes": 1476,
       "bangumiScore": 72,
-      "bangumiVotes": 4849,
+      "bangumiVotes": 4850,
       "egsScore": 83.79,
       "egsVotes": 522,
       "egsMedian": 85
@@ -7990,7 +7990,7 @@
         ]
       },
       "vndbScore": 80,
-      "vndbVotes": 681,
+      "vndbVotes": 682,
       "bangumiScore": 66,
       "bangumiVotes": 717,
       "egsScore": 81.13,
@@ -8027,7 +8027,7 @@
         ]
       },
       "vndbScore": 78.8,
-      "vndbVotes": 1210,
+      "vndbVotes": 1212,
       "bangumiScore": 64,
       "bangumiVotes": 626,
       "egsScore": 75.69,
