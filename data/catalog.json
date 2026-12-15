@@ -69,9 +69,9 @@
         ]
       },
       "vndbScore": 90.1,
-      "vndbVotes": 4811,
+      "vndbVotes": 4814,
       "bangumiScore": 91,
-      "bangumiVotes": 7293,
+      "bangumiVotes": 7297,
       "egsScore": 89.57,
       "egsVotes": 2642,
       "egsMedian": 94
@@ -117,9 +117,9 @@
         ]
       },
       "vndbScore": 90.2,
-      "vndbVotes": 17372,
+      "vndbVotes": 17379,
       "bangumiScore": 89,
-      "bangumiVotes": 8755,
+      "bangumiVotes": 8757,
       "egsScore": 90.59,
       "egsVotes": 506,
       "egsMedian": 93
@@ -159,9 +159,9 @@
         ]
       },
       "vndbScore": 90,
-      "vndbVotes": 11595,
+      "vndbVotes": 11599,
       "bangumiScore": 88,
-      "bangumiVotes": 4177,
+      "bangumiVotes": 4179,
       "egsScore": 89.45,
       "egsVotes": 3721,
       "egsMedian": 94
@@ -204,9 +204,9 @@
         ]
       },
       "vndbScore": 89.8,
-      "vndbVotes": 11328,
+      "vndbVotes": 11336,
       "bangumiScore": 86,
-      "bangumiVotes": 1555,
+      "bangumiVotes": 1556,
       "egsScore": 73.48,
       "egsVotes": 205,
       "egsMedian": 75
@@ -242,9 +242,9 @@
         ]
       },
       "vndbScore": 90.2,
-      "vndbVotes": 6528,
+      "vndbVotes": 6534,
       "bangumiScore": 86,
-      "bangumiVotes": 4618,
+      "bangumiVotes": 4622,
       "egsScore": 88.88,
       "egsVotes": 3047,
       "egsMedian": 90
@@ -280,7 +280,7 @@
       "vndbScore": 86.7,
       "vndbVotes": 2778,
       "bangumiScore": 88,
-      "bangumiVotes": 3296,
+      "bangumiVotes": 3297,
       "egsScore": 88.94,
       "egsVotes": 2387,
       "egsMedian": 90
@@ -316,7 +316,7 @@
       "vndbScore": 88.4,
       "vndbVotes": 201,
       "bangumiScore": 88,
-      "bangumiVotes": 1128,
+      "bangumiVotes": 1129,
       "egsScore": 84.46,
       "egsVotes": 57,
       "egsMedian": 88
@@ -361,9 +361,9 @@
         ]
       },
       "vndbScore": 88.4,
-      "vndbVotes": 8236,
+      "vndbVotes": 8239,
       "bangumiScore": 84,
-      "bangumiVotes": 912,
+      "bangumiVotes": 913,
       "egsScore": 83.41,
       "egsVotes": 386,
       "egsMedian": 85
@@ -411,9 +411,9 @@
         ]
       },
       "vndbScore": 88.7,
-      "vndbVotes": 14312,
+      "vndbVotes": 14316,
       "bangumiScore": 84,
-      "bangumiVotes": 2612,
+      "bangumiVotes": 2615,
       "egsScore": 76.06,
       "egsVotes": 362,
       "egsMedian": 78
@@ -447,10 +447,10 @@
           "and"
         ]
       },
-      "vndbScore": 87.4,
-      "vndbVotes": 2720,
+      "vndbScore": 87.3,
+      "vndbVotes": 2730,
       "bangumiScore": 87,
-      "bangumiVotes": 6835,
+      "bangumiVotes": 6836,
       "egsScore": 88.56,
       "egsVotes": 2720,
       "egsMedian": 90
@@ -494,9 +494,9 @@
         ]
       },
       "vndbScore": 84.5,
-      "vndbVotes": 8888,
+      "vndbVotes": 8892,
       "bangumiScore": 90,
-      "bangumiVotes": 10148,
+      "bangumiVotes": 10154,
       "egsScore": 89.35,
       "egsVotes": 480,
       "egsMedian": 91
@@ -519,7 +519,7 @@
         "released": "2004-04-28",
         "year": 2004,
         "image": "https://t.vndb.org/cv/95/75895.jpg",
-        "lengthMinutes": 4692,
+        "lengthMinutes": 4694,
         "genres": [
           "key",
           "CLANNAD",
@@ -541,9 +541,9 @@
         ]
       },
       "vndbScore": 87.3,
-      "vndbVotes": 11688,
+      "vndbVotes": 11693,
       "bangumiScore": 88,
-      "bangumiVotes": 6574,
+      "bangumiVotes": 6575,
       "egsScore": 87.25,
       "egsVotes": 3303,
       "egsMedian": 90
@@ -624,7 +624,7 @@
         ]
       },
       "vndbScore": 89.1,
-      "vndbVotes": 3009,
+      "vndbVotes": 3010,
       "bangumiScore": 82,
       "bangumiVotes": 1577,
       "egsScore": 89.59,
@@ -665,12 +665,54 @@
         ]
       },
       "vndbScore": 86.8,
-      "vndbVotes": 12619,
+      "vndbVotes": 12629,
       "bangumiScore": 87,
-      "bangumiVotes": 8692,
+      "bangumiVotes": 8693,
       "egsScore": 86.58,
       "egsVotes": 3312,
       "egsMedian": 90
+    },
+    {
+      "name": "ファタモルガーナの館",
+      "vndbId": "v12402",
+      "bangumiId": "73806",
+      "egsId": "18111",
+      "metadata": {
+        "titles": {
+          "en": "The House in Fata Morgana",
+          "zh": "海市蜃楼之馆",
+          "ja": "ファタモルガーナの館"
+        },
+        "descriptions": {
+          "en": "You awaken in a decrepit old mansion. A woman with eyes of jade stands before You, informing You that You are the Master of the house, and she Your Maid. However, You have no memories, no concept of self—or, indeed, any certainty that You are even alive. The Maid invites You to join her on a journey through the mansion's lifeless halls, to behold the numerous tragedies that have befallen its residents. She suggests that among them, perhaps You will find some trace of Yourself. Beyond the first door lies the year 1603. It is an era of unparalleled beauty, where art and theatre flourish. Roses bloom abundantly in the garden where the inseparable Rhodes siblings play, and though they appear to be free of worry and strife... not everyone is content to see them happy. Beyond the second door lies the year 1707. In this era, the mansion lies in ruins, and a beast dwells within. He claims to yearn for a life of serenity, but it is not long before he yields to his innate savagery and a massacre ensues. Beyond the third door lies the year 1869. In this technologically advanced era, people are always on the move. The mansion's master is an ambitious businessman who has invested in the rail industry. However, his obsession with wealth and power leads him to neglect and mistreat his wife. Beyond the fourth door lies the year 1099. The Maid tells You that this is the final tale. In this era, You see a young man who claims to be cursed and a girl with white hair, called Giselle, who has been branded a witch and marked for death. Having borne witness to these four tragedies, each set in a",
+          "zh": "「海市蜃楼之馆」是一个以被诅咒的洋馆为背景的哥特式悬疑故事，是一部讲述跨越千年的悲剧、人性及狂乱的长篇视觉小说。 当「你」回过神时，发现自己身处在一座破旧的古宅。 眼前有一位将「你」当作老爷敬慕的翡翠色瞳的女仆。 可是「你」没有记忆，不知道自己是何人。 就连自己是否还活着，都无从知晓。 为了取回「你」的记忆，女仆提议带「你」一览曾在这座古宅里所发生的悲剧。 在那里，也许会有关于「你」的线索…… 最初的门扉发生在1603年。 身处在那个齐聚了各色各异的蔷薇，美丽富饶的年代里的是一对相处和睦的罗兹兄妹。 从他们身上看不到一丝不安与不幸的阴影，两人的未来本不该有任何不幸…… 第二扇门扉发生在1707年。 在那个年代，宅邸已是一栋荒宅。居住在这座宅邸里的野兽，虽渴望着平稳的世界， 却无法抑制住自身的暴力冲动，最终走向了虐杀的道路。 第三扇门扉发生在1869年。 那个年代里，人们因为文明的发展而过着急促的生活。 投身于铁道事业的资产家的青年， 在追求金钱与权力的途中，开始逐渐冷落自己的妻子。 第四扇门扉发生在1099年。 女仆告诉「你」，这便是最后一扇门扉。 身处在那个时代的是自称「被诅咒」的青年， 与被烙下了魔女的烙印的白发少女\"吉赛儿\"。 「你」跨越时代与场所，目睹了这四个悲剧。 将这些悲剧作为故事完结，抑或继续追求更为前方的真相…… 这一切都由「你」来裁夺。 可是，有人曾这么说过。 「正因为是别人的悲剧，所以才能承受。」 简介原文： 「あなた」は気づけば、古ぼけた屋敷にいた。 目の前には、「あなた」を旦那さまと慕う、翡翠の目をした女中がいる。 しかし「あなた」には記憶がなく、自分が何者なのかわからない。 生きているのかさえも。 そんな「あなた」に、女中は屋敷で起きた数々の悲劇を見せるという。 そこに、「あなた」の痕跡があるかもしれない……。 最初の扉は1603年。 豊かな薔薇が咲き誇る、美しい時代に、仲睦まじいローズ兄弟がいた。 彼らには一切の不安も、不幸の陰りもないように見えたのだが……。 二番目の扉は1707年。 その時代、屋敷は荒廃していた。その屋敷に住み着いた獣は、平穏な世界を望むものの やがて獣本来の暴力性を抑えられなくなり、虐殺に走ることとなる。 三番目の扉は1869年。 この時代、文明の発達により人々は急いた生活を送っていた。 鉄道事業に身を乗り出す資産家の青年は、 金と権力を追うあまり自分の妻をないがしろにしていく。 四番目の扉は1099年。 女中はこれが最後の扉だと告げる。 その時代にいるのは、自らを「呪われている」と告げる青年と、 魔女の烙印を押された白い髪の娘≪ジゼル≫だった。 「あなた」は時代と場所を超えた四つの悲劇を目撃する。 これらの物語を終えてしまうのか、あるいはその先を求めるのかは…… 「あなた」次第だ。 しかし、どこかの誰かはこう言うだろう。 「他人の悲劇だから耐えてこられたんだよ」"
+        },
+        "released": "2012-12-31",
+        "year": 2012,
+        "image": "https://t.vndb.org/cv/31/77731.jpg",
+        "lengthMinutes": 2117,
+        "genres": [
+          "同人",
+          "推理悬疑",
+          "Novectacle"
+        ],
+        "platforms": [
+          "win",
+          "ios",
+          "and",
+          "ps4",
+          "psv",
+          "swi",
+          "n3d"
+        ]
+      },
+      "vndbScore": 87.9,
+      "vndbVotes": 7958,
+      "bangumiScore": 84,
+      "bangumiVotes": 3185,
+      "egsScore": 86.5,
+      "egsVotes": 474,
+      "egsMedian": 89
     },
     {
       "name": "ヘンタイ・プリズン",
@@ -702,54 +744,12 @@
         ]
       },
       "vndbScore": 86.7,
-      "vndbVotes": 2069,
+      "vndbVotes": 2071,
       "bangumiScore": 86,
-      "bangumiVotes": 4003,
+      "bangumiVotes": 4005,
       "egsScore": 88.63,
       "egsVotes": 1050,
       "egsMedian": 90
-    },
-    {
-      "name": "ファタモルガーナの館",
-      "vndbId": "v12402",
-      "bangumiId": "73806",
-      "egsId": "18111",
-      "metadata": {
-        "titles": {
-          "en": "The House in Fata Morgana",
-          "zh": "海市蜃楼之馆",
-          "ja": "ファタモルガーナの館"
-        },
-        "descriptions": {
-          "en": "You awaken in a decrepit old mansion. A woman with eyes of jade stands before You, informing You that You are the Master of the house, and she Your Maid. However, You have no memories, no concept of self—or, indeed, any certainty that You are even alive. The Maid invites You to join her on a journey through the mansion's lifeless halls, to behold the numerous tragedies that have befallen its residents. She suggests that among them, perhaps You will find some trace of Yourself. Beyond the first door lies the year 1603. It is an era of unparalleled beauty, where art and theatre flourish. Roses bloom abundantly in the garden where the inseparable Rhodes siblings play, and though they appear to be free of worry and strife... not everyone is content to see them happy. Beyond the second door lies the year 1707. In this era, the mansion lies in ruins, and a beast dwells within. He claims to yearn for a life of serenity, but it is not long before he yields to his innate savagery and a massacre ensues. Beyond the third door lies the year 1869. In this technologically advanced era, people are always on the move. The mansion's master is an ambitious businessman who has invested in the rail industry. However, his obsession with wealth and power leads him to neglect and mistreat his wife. Beyond the fourth door lies the year 1099. The Maid tells You that this is the final tale. In this era, You see a young man who claims to be cursed and a girl with white hair, called Giselle, who has been branded a witch and marked for death. Having borne witness to these four tragedies, each set in a",
-          "zh": "「海市蜃楼之馆」是一个以被诅咒的洋馆为背景的哥特式悬疑故事，是一部讲述跨越千年的悲剧、人性及狂乱的长篇视觉小说。 当「你」回过神时，发现自己身处在一座破旧的古宅。 眼前有一位将「你」当作老爷敬慕的翡翠色瞳的女仆。 可是「你」没有记忆，不知道自己是何人。 就连自己是否还活着，都无从知晓。 为了取回「你」的记忆，女仆提议带「你」一览曾在这座古宅里所发生的悲剧。 在那里，也许会有关于「你」的线索…… 最初的门扉发生在1603年。 身处在那个齐聚了各色各异的蔷薇，美丽富饶的年代里的是一对相处和睦的罗兹兄妹。 从他们身上看不到一丝不安与不幸的阴影，两人的未来本不该有任何不幸…… 第二扇门扉发生在1707年。 在那个年代，宅邸已是一栋荒宅。居住在这座宅邸里的野兽，虽渴望着平稳的世界， 却无法抑制住自身的暴力冲动，最终走向了虐杀的道路。 第三扇门扉发生在1869年。 那个年代里，人们因为文明的发展而过着急促的生活。 投身于铁道事业的资产家的青年， 在追求金钱与权力的途中，开始逐渐冷落自己的妻子。 第四扇门扉发生在1099年。 女仆告诉「你」，这便是最后一扇门扉。 身处在那个时代的是自称「被诅咒」的青年， 与被烙下了魔女的烙印的白发少女\"吉赛儿\"。 「你」跨越时代与场所，目睹了这四个悲剧。 将这些悲剧作为故事完结，抑或继续追求更为前方的真相…… 这一切都由「你」来裁夺。 可是，有人曾这么说过。 「正因为是别人的悲剧，所以才能承受。」 简介原文： 「あなた」は気づけば、古ぼけた屋敷にいた。 目の前には、「あなた」を旦那さまと慕う、翡翠の目をした女中がいる。 しかし「あなた」には記憶がなく、自分が何者なのかわからない。 生きているのかさえも。 そんな「あなた」に、女中は屋敷で起きた数々の悲劇を見せるという。 そこに、「あなた」の痕跡があるかもしれない……。 最初の扉は1603年。 豊かな薔薇が咲き誇る、美しい時代に、仲睦まじいローズ兄弟がいた。 彼らには一切の不安も、不幸の陰りもないように見えたのだが……。 二番目の扉は1707年。 その時代、屋敷は荒廃していた。その屋敷に住み着いた獣は、平穏な世界を望むものの やがて獣本来の暴力性を抑えられなくなり、虐殺に走ることとなる。 三番目の扉は1869年。 この時代、文明の発達により人々は急いた生活を送っていた。 鉄道事業に身を乗り出す資産家の青年は、 金と権力を追うあまり自分の妻をないがしろにしていく。 四番目の扉は1099年。 女中はこれが最後の扉だと告げる。 その時代にいるのは、自らを「呪われている」と告げる青年と、 魔女の烙印を押された白い髪の娘≪ジゼル≫だった。 「あなた」は時代と場所を超えた四つの悲劇を目撃する。 これらの物語を終えてしまうのか、あるいはその先を求めるのかは…… 「あなた」次第だ。 しかし、どこかの誰かはこう言うだろう。 「他人の悲劇だから耐えてこられたんだよ」"
-        },
-        "released": "2012-12-31",
-        "year": 2012,
-        "image": "https://t.vndb.org/cv/31/77731.jpg",
-        "lengthMinutes": 2116,
-        "genres": [
-          "同人",
-          "推理悬疑",
-          "Novectacle"
-        ],
-        "platforms": [
-          "win",
-          "ios",
-          "and",
-          "ps4",
-          "psv",
-          "swi",
-          "n3d"
-        ]
-      },
-      "vndbScore": 87.8,
-      "vndbVotes": 7951,
-      "bangumiScore": 84,
-      "bangumiVotes": 3183,
-      "egsScore": 86.5,
-      "egsVotes": 474,
-      "egsMedian": 89
     },
     {
       "name": "逆転裁判3",
@@ -790,9 +790,9 @@
         ]
       },
       "vndbScore": 85.6,
-      "vndbVotes": 6685,
+      "vndbVotes": 6687,
       "bangumiScore": 88,
-      "bangumiVotes": 4390,
+      "bangumiVotes": 4391,
       "egsScore": 84.47,
       "egsVotes": 64,
       "egsMedian": 85
@@ -830,9 +830,9 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 3344,
+      "vndbVotes": 3347,
       "bangumiScore": 89,
-      "bangumiVotes": 4834,
+      "bangumiVotes": 4836,
       "egsScore": 79.98,
       "egsVotes": 255,
       "egsMedian": 80
@@ -917,9 +917,9 @@
         ]
       },
       "vndbScore": 86.3,
-      "vndbVotes": 19639,
+      "vndbVotes": 19645,
       "bangumiScore": 83,
-      "bangumiVotes": 5632,
+      "bangumiVotes": 5631,
       "egsScore": 86.88,
       "egsVotes": 4885,
       "egsMedian": 90
@@ -960,9 +960,9 @@
         ]
       },
       "vndbScore": 88.1,
-      "vndbVotes": 3164,
+      "vndbVotes": 3166,
       "bangumiScore": 82,
-      "bangumiVotes": 2045,
+      "bangumiVotes": 2046,
       "egsScore": 87.04,
       "egsVotes": 334,
       "egsMedian": 87
@@ -1000,9 +1000,9 @@
         ]
       },
       "vndbScore": 86.2,
-      "vndbVotes": 5901,
+      "vndbVotes": 5906,
       "bangumiScore": 86,
-      "bangumiVotes": 7344,
+      "bangumiVotes": 7350,
       "egsScore": 82.11,
       "egsVotes": 1099,
       "egsMedian": 85
@@ -1049,9 +1049,9 @@
         ]
       },
       "vndbScore": 86.1,
-      "vndbVotes": 11642,
+      "vndbVotes": 11646,
       "bangumiScore": 83,
-      "bangumiVotes": 1323,
+      "bangumiVotes": 1326,
       "egsScore": 83.96,
       "egsVotes": 1156,
       "egsMedian": 85
@@ -1091,9 +1091,9 @@
         ]
       },
       "vndbScore": 86.4,
-      "vndbVotes": 9446,
+      "vndbVotes": 9451,
       "bangumiScore": 85,
-      "bangumiVotes": 2899,
+      "bangumiVotes": 2900,
       "egsScore": 83.02,
       "egsVotes": 1778,
       "egsMedian": 85
@@ -1166,9 +1166,9 @@
         ]
       },
       "vndbScore": 87.1,
-      "vndbVotes": 758,
+      "vndbVotes": 759,
       "bangumiScore": 83,
-      "bangumiVotes": 542
+      "bangumiVotes": 543
     },
     {
       "name": "もんむす・くえすと！　ぱらどっくすRPG中章",
@@ -1203,7 +1203,7 @@
       "vndbScore": 86.1,
       "vndbVotes": 430,
       "bangumiScore": 80,
-      "bangumiVotes": 100,
+      "bangumiVotes": 102,
       "egsScore": 86.78,
       "egsVotes": 93,
       "egsMedian": 88
@@ -1241,9 +1241,9 @@
         ]
       },
       "vndbScore": 85.5,
-      "vndbVotes": 2804,
+      "vndbVotes": 2806,
       "bangumiScore": 85,
-      "bangumiVotes": 1487,
+      "bangumiVotes": 1488,
       "egsScore": 82.85,
       "egsVotes": 147,
       "egsMedian": 85
@@ -1277,9 +1277,9 @@
         ]
       },
       "vndbScore": 86.2,
-      "vndbVotes": 246,
+      "vndbVotes": 247,
       "bangumiScore": 83,
-      "bangumiVotes": 502,
+      "bangumiVotes": 503,
       "egsScore": 87.43,
       "egsVotes": 244,
       "egsMedian": 88
@@ -1316,10 +1316,10 @@
           "swi"
         ]
       },
-      "vndbScore": 87.3,
-      "vndbVotes": 1990,
+      "vndbScore": 87.2,
+      "vndbVotes": 1991,
       "bangumiScore": 82,
-      "bangumiVotes": 2134,
+      "bangumiVotes": 2133,
       "egsScore": 87.28,
       "egsVotes": 647,
       "egsMedian": 88
@@ -1354,8 +1354,8 @@
           "web"
         ]
       },
-      "vndbScore": 88.3,
-      "vndbVotes": 449,
+      "vndbScore": 88.4,
+      "vndbVotes": 453,
       "bangumiScore": 63,
       "bangumiVotes": 75,
       "egsScore": 86.24,
@@ -1392,7 +1392,7 @@
         ]
       },
       "vndbScore": 83.7,
-      "vndbVotes": 6165,
+      "vndbVotes": 6166,
       "bangumiScore": 82,
       "bangumiVotes": 2915,
       "egsScore": 88.2,
@@ -1430,7 +1430,7 @@
         ]
       },
       "vndbScore": 82.3,
-      "vndbVotes": 706,
+      "vndbVotes": 707,
       "bangumiScore": 81,
       "bangumiVotes": 509,
       "egsScore": 86.3,
@@ -1471,48 +1471,12 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 8563,
+      "vndbVotes": 8568,
       "bangumiScore": 86,
-      "bangumiVotes": 5444,
+      "bangumiVotes": 5445,
       "egsScore": 80.24,
       "egsVotes": 1871,
       "egsMedian": 82
-    },
-    {
-      "name": "スロウ・ダメージ",
-      "vndbId": "v19035",
-      "bangumiId": "170222",
-      "egsId": "23389",
-      "metadata": {
-        "titles": {
-          "en": "Slow Damage",
-          "zh": "Slow Damage 慢性伤害",
-          "ja": "スロウ・ダメージ"
-        },
-        "descriptions": {
-          "en": "The year is 20XX, and the declining nation of Japan has built the ultimate casino resort: Shinkoumi. This \"special administrative region,\" once known as Tokyo Waterfront City, is functionally its own separate country under the complete control of a private managing organization known as the Takasatogumi. With the economy in turmoil, the masses flock to Shinkoumi with the hope of getting rich quick, or at the very least, venting the stress of their overworked, underpaid lives. With no restriction on who can enter, crime has flourished, and entire districts have decayed. Our protagonist, Towa, lives a life of indolence on the third floor of a small neighborhood clinic. For you see, he has a hobby: painting human desire. Specifically, the moment before those suppressed urges break free from their constraints. And to do so, naturally, he must experience it himself firsthand. In the art world, he is known as \"euphoria\". It can be dangerous to grant people's darkest desires – sometimes, even deadly. But in the spirit of avant-garde, Towa is willing to die for his art... [From the digital manual included with r59230]",
-          "zh": "20XX年。日本。 深刻な不況を打破するために、日本の一大カジノ・リゾートとして開発された特別行政区「新神海しんこうみ」。 かつて東京臨海副都心13号地に属していたその地は事実上、カジノの民間運営業者である「鷹郷組たかさとぐみ」が統治する国のような存在となっており、不況の中においても一定の繁栄を保っていた。 明日のこともわからぬ不安定な状況が続く中、人々は一攫千金を夢見て、あるいは鬱屈した気持ちを晴らしに新神海へ集まった。 有象無象をも受け入れる街の治安は乱れ、そこかしこに退廃の影が漂い、犯罪が多発していた。 そんな街に住む主人公トワは、知り合いの医師タクの病院に居候しつつ、明日のことなど考えない、自堕落で刹那的な日々を送っていた。 トワにはある趣味があった。 それは「人の欲望を描くこと」。 人の心の奥底に押し込められた爆発寸前の欲望をモチーフにして油彩画を制作する。 欲望を自分にぶつけさせて、その体験を筆に乗せるのだ。 作家としての名は「euphoria」。 欲望を叶えた結果、自分と相手がたとえ瀕死の重傷を負ったとしても構わない。 それが、相手にとっての「幸せ」なのだから……。"
-        },
-        "released": "2021-02-25",
-        "year": 2021,
-        "image": "https://t.vndb.org/cv/61/75661.jpg",
-        "lengthMinutes": 3150,
-        "genres": [
-          "BL",
-          "Nitro+CHiRAL",
-          "淵井鏑"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 85.8,
-      "vndbVotes": 1584,
-      "bangumiScore": 65,
-      "bangumiVotes": 87,
-      "egsScore": 82.61,
-      "egsVotes": 46,
-      "egsMedian": 85
     },
     {
       "name": "BALDR SKY Dive1 \"Lost Memory\"",
@@ -1543,7 +1507,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 3253,
+      "vndbVotes": 3254,
       "bangumiScore": 84,
       "bangumiVotes": 3225,
       "egsScore": 87.56,
@@ -1581,12 +1545,48 @@
         ]
       },
       "vndbScore": 87,
-      "vndbVotes": 1171,
+      "vndbVotes": 1175,
       "bangumiScore": 81,
-      "bangumiVotes": 3608,
+      "bangumiVotes": 3610,
       "egsScore": 89.27,
       "egsVotes": 1419,
       "egsMedian": 92
+    },
+    {
+      "name": "スロウ・ダメージ",
+      "vndbId": "v19035",
+      "bangumiId": "170222",
+      "egsId": "23389",
+      "metadata": {
+        "titles": {
+          "en": "Slow Damage",
+          "zh": "Slow Damage 慢性伤害",
+          "ja": "スロウ・ダメージ"
+        },
+        "descriptions": {
+          "en": "The year is 20XX, and the declining nation of Japan has built the ultimate casino resort: Shinkoumi. This \"special administrative region,\" once known as Tokyo Waterfront City, is functionally its own separate country under the complete control of a private managing organization known as the Takasatogumi. With the economy in turmoil, the masses flock to Shinkoumi with the hope of getting rich quick, or at the very least, venting the stress of their overworked, underpaid lives. With no restriction on who can enter, crime has flourished, and entire districts have decayed. Our protagonist, Towa, lives a life of indolence on the third floor of a small neighborhood clinic. For you see, he has a hobby: painting human desire. Specifically, the moment before those suppressed urges break free from their constraints. And to do so, naturally, he must experience it himself firsthand. In the art world, he is known as \"euphoria\". It can be dangerous to grant people's darkest desires – sometimes, even deadly. But in the spirit of avant-garde, Towa is willing to die for his art... [From the digital manual included with r59230]",
+          "zh": "20XX年。日本。 深刻な不況を打破するために、日本の一大カジノ・リゾートとして開発された特別行政区「新神海しんこうみ」。 かつて東京臨海副都心13号地に属していたその地は事実上、カジノの民間運営業者である「鷹郷組たかさとぐみ」が統治する国のような存在となっており、不況の中においても一定の繁栄を保っていた。 明日のこともわからぬ不安定な状況が続く中、人々は一攫千金を夢見て、あるいは鬱屈した気持ちを晴らしに新神海へ集まった。 有象無象をも受け入れる街の治安は乱れ、そこかしこに退廃の影が漂い、犯罪が多発していた。 そんな街に住む主人公トワは、知り合いの医師タクの病院に居候しつつ、明日のことなど考えない、自堕落で刹那的な日々を送っていた。 トワにはある趣味があった。 それは「人の欲望を描くこと」。 人の心の奥底に押し込められた爆発寸前の欲望をモチーフにして油彩画を制作する。 欲望を自分にぶつけさせて、その体験を筆に乗せるのだ。 作家としての名は「euphoria」。 欲望を叶えた結果、自分と相手がたとえ瀕死の重傷を負ったとしても構わない。 それが、相手にとっての「幸せ」なのだから……。"
+        },
+        "released": "2021-02-25",
+        "year": 2021,
+        "image": "https://t.vndb.org/cv/61/75661.jpg",
+        "lengthMinutes": 3150,
+        "genres": [
+          "BL",
+          "Nitro+CHiRAL",
+          "淵井鏑"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 85.7,
+      "vndbVotes": 1589,
+      "bangumiScore": 65,
+      "bangumiVotes": 87,
+      "egsScore": 82.61,
+      "egsVotes": 46,
+      "egsMedian": 85
     },
     {
       "name": "428 〜封鎖された渋谷で〜",
@@ -1625,7 +1625,7 @@
       "vndbScore": 83.7,
       "vndbVotes": 1755,
       "bangumiScore": 85,
-      "bangumiVotes": 3254,
+      "bangumiVotes": 3257,
       "egsScore": 84.04,
       "egsVotes": 23,
       "egsMedian": 85
@@ -1665,7 +1665,7 @@
         ]
       },
       "vndbScore": 80.7,
-      "vndbVotes": 2283,
+      "vndbVotes": 2287,
       "bangumiScore": 84,
       "bangumiVotes": 1330,
       "egsScore": 89.61,
@@ -1705,9 +1705,9 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 3215,
+      "vndbVotes": 3218,
       "bangumiScore": 83,
-      "bangumiVotes": 8308,
+      "bangumiVotes": 8310,
       "egsScore": 86.42,
       "egsVotes": 3673,
       "egsMedian": 88
@@ -1744,47 +1744,51 @@
         ]
       },
       "vndbScore": 86.1,
-      "vndbVotes": 706,
+      "vndbVotes": 707,
       "bangumiScore": 83,
-      "bangumiVotes": 1159,
+      "bangumiVotes": 1161,
       "egsScore": 84.27,
       "egsVotes": 2909,
       "egsMedian": 86
     },
     {
-      "name": "天ノ少女",
-      "vndbId": "v17012",
-      "bangumiId": "163041",
-      "egsId": "22704",
+      "name": "さくら、もゆ。-as the Night's, Reincarnation-",
+      "vndbId": "v22313",
+      "bangumiId": "233030",
+      "egsId": "26245",
       "metadata": {
         "titles": {
-          "en": "The Shell Part III: Paradiso",
-          "zh": "天之少女",
-          "ja": "天ノ少女"
+          "en": "Sakura, Moyu -as the Night's, Reincarnation-",
+          "zh": "樱花、萌放。-as the Night's, Reincarnation-",
+          "ja": "さくら、もゆ。-as the Night's, Reincarnation-"
         },
         "descriptions": {
-          "en": "The year is Showa 33—or 1958, by the new calendar. It is an especially cold January, and amid the dour gray snow, a funeral is being held. A portrait of a girl’s face sits there draped in snow, looking almost embarrassed and a little lonely… The imprisoned painter Shinzo Mamiya died a scant few weeks after the Blessed Congregation’s crimes came to light. Detective Reiji Tokisaka has been recruited by his old friend Maris Stella to help sort through the man’s belongings, but instead they find an unknown work in his studio: a one-winged angel with no arms. The work, which they name Exile Of Paradise, is as beautiful as it is sinister—and it resembles his infamous masterpiece Girl In Shell. A few more days later, a woman’s corpse is found, modified in the manner depicted in Exile. She is identified as having formerly worked with Tomoyuki Masaki. There may be no one left who can cut the chain of obsession that began with Girl In Shell—nobody but one small girl. E quell’ossessione fa girare il sole e tutte le stelle. [From Shiravune's description of The Shell Part III: Paradiso].",
-          "zh": "そして、星は巡る―― 昭和三十三年、一月。 珍しく雪が多く、とても寒い年だった。その日灰色の雪が舞う中、少女の葬儀は執り行われた。 雪に包まれた遺影の少女は、どこか気恥ずかしそうで、どこか寂しげな表情で其処に居た―― 天恵会をめぐる事件が一応の解決をして数日後、獄中にあった画家・間宮心像が死去した。 時坂玲人は旧知の学芸員マリス・ステラと共に、間宮心像の遺品の整理へ赴く。 そこにあったのは腕のない片翼の天使を描いた未発表作だった。 因縁のある『殻ノ少女』にも通じる、美しさと禍々しさの入り交じったその絵は『天罰』と名付けられた。 それからさらに数日後、『天罰』の天使と同じように装飾された女性の死体が発見された。 彼女はかつて真崎智之と同じ職場に勤めていた人物だった。 『殻ノ少女』から始まり、『天罰』へと紡がれていく絡み合った偏執を断ち切ることができるのは、たった一人の小さな少女の存在なのかもしれない。 その愛＜パラノイア＞は紡ぐ、太陽と、すべての星々を――"
+          "en": "This is a story of magical girls. Once upon a time, a handful of magical girls are said to have saved the world. In a tale that's all too common, war was waged. Blood and tears were shed, and all prayed for salvation. And yet, when all was said and done— when blood and tears were wrung dry, and all prayers gone— not a soul offered them any thanks. None even knew it had happened at all. Nonetheless, the war was won. These girls made their tale's end a happy one. Ten years later. Present day... Spring. A season of meetings and partings, awash with blossom's vows. The girls who once saved the world now lead peaceful lives, having forgotten how to use magic entirely. One day, beneath the petals scattering in the sky. \"Please...\" A boy named Taiga finds himself reunited with a girl, and face to face with spring once more. \"Turn me back into a magical girl.\" This is a story of magical girls. Nay, it is a tale of seeking happiness; of prayer. A story of something to live for. A story of a trigger pulled, so that you never need feel sorrow again, on the night the blossoms bloom. If it's to save you and you alone... I'll scatter and fall as many times as it takes... [From official english website]",
+          "zh": "——这是一个为了「魔法少女」的故事。 在很久以前， 有几个女孩——「魔法少女」们拯救了人类的未来。 那是一场极为惨烈的战役。 大家伤痕累累。 大家落下眼泪。 不管是谁都不停地祈祷著。 那里发生着仿若理所应当的“战斗的故事”。 但是…… 就算受伤、就算落泪、就算是祈祷了， 少女们没有被任何人感谢，少女们没有被任何人赞扬， ……甚至，谁也不知道有少女们的存在。 不过即使如此，这场战役还是顺利地结束了。 「守护人类未来的故事」以最好的快乐结局划下句点， 直到了约十年后的今天。 ……春天。 一个樱花盛开，象征相遇与离别的季节。 以前曾经拯救过人类未来的少女们已经忘了「魔法」，过得和一般少女没有两样的生活。 她们也像其他人一样会遭遇困难，在困难之前抱头苦思、迷惘、探寻活下去的道路。 就在那样的日子， 樱花花瓣飞舞飘落的春日。 「……求求你。」 少年，奏大雅，和另一个春再度相遇了。 「求求你。请你再让我变回魔法少女吧！」 这不是一个述说「魔法少女」的故事。 这是一个为了找出幸福的方法的故事。 这是一个，为了你的人生的故事。 在这个樱花萌放的夜...... 不会再让你感受到悲伤—— 来吧，扣下扳机吧！ 为了救下你一个人。 我就算是， 就算是会就此凋零消散，也会一直一直这样做下去…… ――これは“魔法少女”のための物語だ。 遠い昔。 幾人かの特別な女の子たち――“魔法少女”が人類の未来を救ったという。 その闘いは熾烈を極めた。 誰もが傷つき。 誰もが泣いて。 誰もが祈った。 ごく当たり前にすぎる“戦いの物語”がそこにはあった。 しかし……。 傷つき。 泣いて。 祈っても。 少女らは誰に感謝されることもなく。 誰に賞賛されることもなく。 ……誰に、知られることもなく。 それでも“戦い”は、無事に終わった。 “人類の未来を守るための物語”を、これ以上ないハッピーエンドに導いた。 そしてそれからおよそ十年後の現在。 ……春。 さくら咲き乱れる出会いと別れのその季節。 かつて人類の未来を救った少女たちは、今はもう“魔法”を忘れごくふつうの少女として生きていた。 誰もが当たり前に遭遇する、ごくごくふつうの当たり前な困難に、頭を抱え、迷い、生きる道を探してた。 そんなある日。 さくら舞い散る、春の中。 「……お願いします」 少年、奏大雅は、もうひとつの春と再び出会った。 「お願いします。どうか私を、魔法少女に戻してください」 これは“魔法少女”のための物語……。 なんかでは、ない。 これは、幸せを探し出すための物語。 これは、あなたの人生のための、物語。 さくらもゆ“夜”の中……。 もう二度と、君が悲しまなくてもいいように さあ、引き金を引け。 たったひとりの君を救うため。 俺は。 俺は何度だって、散りゆくのだと――……"
         },
-        "released": "2020-12-25",
-        "year": 2020,
-        "image": "https://t.vndb.org/cv/72/101372.jpg",
-        "lengthMinutes": 1728,
+        "released": "2019-01-31",
+        "year": 2019,
+        "image": "https://t.vndb.org/cv/71/79671.jpg",
+        "lengthMinutes": 3660,
         "genres": [
-          "InnocentGrey",
-          "杉菜水姫",
-          "悬疑"
+          "FAVORITE",
+          "漆原雪人",
+          "F社"
         ],
         "platforms": [
-          "win"
+          "win",
+          "and",
+          "psp",
+          "ps4",
+          "swi"
         ]
       },
-      "vndbScore": 84.4,
-      "vndbVotes": 1745,
-      "bangumiScore": 81,
-      "bangumiVotes": 1920,
-      "egsScore": 88.95,
-      "egsVotes": 698,
+      "vndbScore": 85.5,
+      "vndbVotes": 921,
+      "bangumiScore": 82,
+      "bangumiVotes": 2811,
+      "egsScore": 86.4,
+      "egsVotes": 1179,
       "egsMedian": 90
     },
     {
@@ -1822,12 +1826,48 @@
         ]
       },
       "vndbScore": 85,
-      "vndbVotes": 1983,
+      "vndbVotes": 1984,
       "bangumiScore": 82,
       "bangumiVotes": 1033,
       "egsScore": 85.07,
       "egsVotes": 29,
       "egsMedian": 85
+    },
+    {
+      "name": "天ノ少女",
+      "vndbId": "v17012",
+      "bangumiId": "163041",
+      "egsId": "22704",
+      "metadata": {
+        "titles": {
+          "en": "The Shell Part III: Paradiso",
+          "zh": "天之少女",
+          "ja": "天ノ少女"
+        },
+        "descriptions": {
+          "en": "The year is Showa 33—or 1958, by the new calendar. It is an especially cold January, and amid the dour gray snow, a funeral is being held. A portrait of a girl’s face sits there draped in snow, looking almost embarrassed and a little lonely… The imprisoned painter Shinzo Mamiya died a scant few weeks after the Blessed Congregation’s crimes came to light. Detective Reiji Tokisaka has been recruited by his old friend Maris Stella to help sort through the man’s belongings, but instead they find an unknown work in his studio: a one-winged angel with no arms. The work, which they name Exile Of Paradise, is as beautiful as it is sinister—and it resembles his infamous masterpiece Girl In Shell. A few more days later, a woman’s corpse is found, modified in the manner depicted in Exile. She is identified as having formerly worked with Tomoyuki Masaki. There may be no one left who can cut the chain of obsession that began with Girl In Shell—nobody but one small girl. E quell’ossessione fa girare il sole e tutte le stelle. [From Shiravune's description of The Shell Part III: Paradiso].",
+          "zh": "そして、星は巡る―― 昭和三十三年、一月。 珍しく雪が多く、とても寒い年だった。その日灰色の雪が舞う中、少女の葬儀は執り行われた。 雪に包まれた遺影の少女は、どこか気恥ずかしそうで、どこか寂しげな表情で其処に居た―― 天恵会をめぐる事件が一応の解決をして数日後、獄中にあった画家・間宮心像が死去した。 時坂玲人は旧知の学芸員マリス・ステラと共に、間宮心像の遺品の整理へ赴く。 そこにあったのは腕のない片翼の天使を描いた未発表作だった。 因縁のある『殻ノ少女』にも通じる、美しさと禍々しさの入り交じったその絵は『天罰』と名付けられた。 それからさらに数日後、『天罰』の天使と同じように装飾された女性の死体が発見された。 彼女はかつて真崎智之と同じ職場に勤めていた人物だった。 『殻ノ少女』から始まり、『天罰』へと紡がれていく絡み合った偏執を断ち切ることができるのは、たった一人の小さな少女の存在なのかもしれない。 その愛＜パラノイア＞は紡ぐ、太陽と、すべての星々を――"
+        },
+        "released": "2020-12-25",
+        "year": 2020,
+        "image": "https://t.vndb.org/cv/72/101372.jpg",
+        "lengthMinutes": 1728,
+        "genres": [
+          "InnocentGrey",
+          "杉菜水姫",
+          "悬疑"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 84.3,
+      "vndbVotes": 1747,
+      "bangumiScore": 81,
+      "bangumiVotes": 1921,
+      "egsScore": 88.95,
+      "egsVotes": 698,
+      "egsMedian": 90
     },
     {
       "name": "シンフォニック＝レイン",
@@ -1860,9 +1900,9 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 2464,
+      "vndbVotes": 2465,
       "bangumiScore": 85,
-      "bangumiVotes": 3111,
+      "bangumiVotes": 3113,
       "egsScore": 86.62,
       "egsVotes": 671,
       "egsMedian": 88
@@ -1897,9 +1937,9 @@
         ]
       },
       "vndbScore": 83.8,
-      "vndbVotes": 1731,
+      "vndbVotes": 1733,
       "bangumiScore": 81,
-      "bangumiVotes": 2860,
+      "bangumiVotes": 2861,
       "egsScore": 87.66,
       "egsVotes": 1448,
       "egsMedian": 89
@@ -1941,7 +1981,7 @@
         ]
       },
       "vndbScore": 83.7,
-      "vndbVotes": 5319,
+      "vndbVotes": 5322,
       "bangumiScore": 84,
       "bangumiVotes": 4771,
       "egsScore": 85.21,
@@ -1979,7 +2019,7 @@
         ]
       },
       "vndbScore": 86.9,
-      "vndbVotes": 537,
+      "vndbVotes": 538,
       "bangumiScore": 79,
       "bangumiVotes": 342,
       "egsScore": 77.36,
@@ -2003,7 +2043,7 @@
         },
         "released": "2018-06-29",
         "year": 2018,
-        "image": "https://t.vndb.org/cv/30/85430.jpg",
+        "image": "https://t.vndb.org/cv/08/75908.jpg",
         "lengthMinutes": 3268,
         "genres": [
           "key",
@@ -2019,9 +2059,9 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 4898,
+      "vndbVotes": 4902,
       "bangumiScore": 82,
-      "bangumiVotes": 5972,
+      "bangumiVotes": 5974,
       "egsScore": 85.84,
       "egsVotes": 1275,
       "egsMedian": 86
@@ -2063,46 +2103,6 @@
       "egsMedian": 85
     },
     {
-      "name": "さくら、もゆ。-as the Night's, Reincarnation-",
-      "vndbId": "v22313",
-      "bangumiId": "233030",
-      "egsId": "26245",
-      "metadata": {
-        "titles": {
-          "en": "Sakura, Moyu -as the Night's, Reincarnation-",
-          "zh": "樱花、萌放。-as the Night's, Reincarnation-",
-          "ja": "さくら、もゆ。-as the Night's, Reincarnation-"
-        },
-        "descriptions": {
-          "en": "This is a story of magical girls. Once upon a time, a handful of magical girls are said to have saved the world. In a tale that's all too common, war was waged. Blood and tears were shed, and all prayed for salvation. And yet, when all was said and done— when blood and tears were wrung dry, and all prayers gone— not a soul offered them any thanks. None even knew it had happened at all. Nonetheless, the war was won. These girls made their tale's end a happy one. Ten years later. Present day... Spring. A season of meetings and partings, awash with blossom's vows. The girls who once saved the world now lead peaceful lives, having forgotten how to use magic entirely. One day, beneath the petals scattering in the sky. \"Please...\" A boy named Taiga finds himself reunited with a girl, and face to face with spring once more. \"Turn me back into a magical girl.\" This is a story of magical girls. Nay, it is a tale of seeking happiness; of prayer. A story of something to live for. A story of a trigger pulled, so that you never need feel sorrow again, on the night the blossoms bloom. If it's to save you and you alone... I'll scatter and fall as many times as it takes... [From official english website]",
-          "zh": "——这是一个为了「魔法少女」的故事。 在很久以前， 有几个女孩——「魔法少女」们拯救了人类的未来。 那是一场极为惨烈的战役。 大家伤痕累累。 大家落下眼泪。 不管是谁都不停地祈祷著。 那里发生着仿若理所应当的“战斗的故事”。 但是…… 就算受伤、就算落泪、就算是祈祷了， 少女们没有被任何人感谢，少女们没有被任何人赞扬， ……甚至，谁也不知道有少女们的存在。 不过即使如此，这场战役还是顺利地结束了。 「守护人类未来的故事」以最好的快乐结局划下句点， 直到了约十年后的今天。 ……春天。 一个樱花盛开，象征相遇与离别的季节。 以前曾经拯救过人类未来的少女们已经忘了「魔法」，过得和一般少女没有两样的生活。 她们也像其他人一样会遭遇困难，在困难之前抱头苦思、迷惘、探寻活下去的道路。 就在那样的日子， 樱花花瓣飞舞飘落的春日。 「……求求你。」 少年，奏大雅，和另一个春再度相遇了。 「求求你。请你再让我变回魔法少女吧！」 这不是一个述说「魔法少女」的故事。 这是一个为了找出幸福的方法的故事。 这是一个，为了你的人生的故事。 在这个樱花萌放的夜...... 不会再让你感受到悲伤—— 来吧，扣下扳机吧！ 为了救下你一个人。 我就算是， 就算是会就此凋零消散，也会一直一直这样做下去…… ――これは“魔法少女”のための物語だ。 遠い昔。 幾人かの特別な女の子たち――“魔法少女”が人類の未来を救ったという。 その闘いは熾烈を極めた。 誰もが傷つき。 誰もが泣いて。 誰もが祈った。 ごく当たり前にすぎる“戦いの物語”がそこにはあった。 しかし……。 傷つき。 泣いて。 祈っても。 少女らは誰に感謝されることもなく。 誰に賞賛されることもなく。 ……誰に、知られることもなく。 それでも“戦い”は、無事に終わった。 “人類の未来を守るための物語”を、これ以上ないハッピーエンドに導いた。 そしてそれからおよそ十年後の現在。 ……春。 さくら咲き乱れる出会いと別れのその季節。 かつて人類の未来を救った少女たちは、今はもう“魔法”を忘れごくふつうの少女として生きていた。 誰もが当たり前に遭遇する、ごくごくふつうの当たり前な困難に、頭を抱え、迷い、生きる道を探してた。 そんなある日。 さくら舞い散る、春の中。 「……お願いします」 少年、奏大雅は、もうひとつの春と再び出会った。 「お願いします。どうか私を、魔法少女に戻してください」 これは“魔法少女”のための物語……。 なんかでは、ない。 これは、幸せを探し出すための物語。 これは、あなたの人生のための、物語。 さくらもゆ“夜”の中……。 もう二度と、君が悲しまなくてもいいように さあ、引き金を引け。 たったひとりの君を救うため。 俺は。 俺は何度だって、散りゆくのだと――……"
-        },
-        "released": "2019-01-31",
-        "year": 2019,
-        "image": "https://t.vndb.org/cv/71/79671.jpg",
-        "lengthMinutes": 3660,
-        "genres": [
-          "FAVORITE",
-          "漆原雪人",
-          "F社"
-        ],
-        "platforms": [
-          "win",
-          "and",
-          "psp",
-          "ps4",
-          "swi"
-        ]
-      },
-      "vndbScore": 85.5,
-      "vndbVotes": 920,
-      "bangumiScore": 81,
-      "bangumiVotes": 2812,
-      "egsScore": 86.4,
-      "egsVotes": 1179,
-      "egsMedian": 90
-    },
-    {
       "name": "車輪の国、向日葵の少女",
       "vndbId": "v57",
       "bangumiId": "1124",
@@ -2135,9 +2135,9 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 6939,
+      "vndbVotes": 6942,
       "bangumiScore": 81,
-      "bangumiVotes": 3414,
+      "bangumiVotes": 3415,
       "egsScore": 85.93,
       "egsVotes": 5799,
       "egsMedian": 88
@@ -2172,9 +2172,9 @@
         ]
       },
       "vndbScore": 85.4,
-      "vndbVotes": 2055,
+      "vndbVotes": 2057,
       "bangumiScore": 82,
-      "bangumiVotes": 3186,
+      "bangumiVotes": 3187,
       "egsScore": 83.54,
       "egsVotes": 1025,
       "egsMedian": 85
@@ -2221,9 +2221,9 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 4943,
+      "vndbVotes": 4946,
       "bangumiScore": 85,
-      "bangumiVotes": 4398,
+      "bangumiVotes": 4399,
       "egsScore": 85.5,
       "egsVotes": 4624,
       "egsMedian": 90
@@ -2259,7 +2259,7 @@
         ]
       },
       "vndbScore": 84.4,
-      "vndbVotes": 1192,
+      "vndbVotes": 1195,
       "bangumiScore": 79,
       "bangumiVotes": 225,
       "egsScore": 79.6,
@@ -2297,10 +2297,10 @@
           "web"
         ]
       },
-      "vndbScore": 80.6,
-      "vndbVotes": 960,
+      "vndbScore": 80.5,
+      "vndbVotes": 962,
       "bangumiScore": 84,
-      "bangumiVotes": 967,
+      "bangumiVotes": 969,
       "egsScore": 84.96,
       "egsVotes": 623,
       "egsMedian": 85
@@ -2410,11 +2410,48 @@
         ]
       },
       "vndbScore": 83.4,
-      "vndbVotes": 13068,
+      "vndbVotes": 13071,
       "bangumiScore": 77,
       "bangumiVotes": 1555,
       "egsScore": 83.22,
       "egsVotes": 3289,
+      "egsMedian": 85
+    },
+    {
+      "name": "真剣で私に恋しなさい！",
+      "vndbId": "v1143",
+      "bangumiId": "11298",
+      "egsId": "11236",
+      "metadata": {
+        "titles": {
+          "en": "Majikoi! Love Me Seriously!!",
+          "zh": "认真和我恋爱",
+          "ja": "真剣で私に恋しなさい！"
+        },
+        "descriptions": {
+          "en": "Kawakami City is famous for its strong dedication to its samurai ancestors. A strong fighting spirit is always valued and it's even an important factor in succeeding in school there. Yamato, a second year student from Kawakami Highschool is always with his close friends (4 boys and 3 girls). They have known each other since they were young and have done loads of things together. They have many other friends, but these seven people are a close-knit group, they even have a secret base where they meet... With the new semester, they welcome two girls into their group and shortly after things start to change...",
+          "zh": "在互相信任的集体中，我们过着不知不觉间无法回到过去的时光。 川神学園的2年级生直江大和，有着一班非常重要的同伴。 男4人与女3人。从小开始就一直做着各种蠢事，一直成长到现在。 虽然发生了各种事情，直到现在大家还是好朋友。称心如意的空间。 这时加入了2名新同伴，周围的气氛变得更加热闹。 而且所有女性都以武道为嗜好，血脉也是源于武士的族谱，其成员构成相当可靠。 不要输给威风凛凛的武士女啊，男人们。 2009年4月，故事开始——"
+        },
+        "released": "2009-08-28",
+        "year": 2009,
+        "image": "https://t.vndb.org/cv/40/79440.jpg",
+        "lengthMinutes": 3942,
+        "genres": [
+          "神CV阵",
+          "欢乐日常",
+          "真剑"
+        ],
+        "platforms": [
+          "win",
+          "ps3"
+        ]
+      },
+      "vndbScore": 83.4,
+      "vndbVotes": 9573,
+      "bangumiScore": 79,
+      "bangumiVotes": 668,
+      "egsScore": 81.73,
+      "egsVotes": 2872,
       "egsMedian": 85
     },
     {
@@ -2446,50 +2483,13 @@
           "swi"
         ]
       },
-      "vndbScore": 84.8,
-      "vndbVotes": 2340,
+      "vndbScore": 84.7,
+      "vndbVotes": 2343,
       "bangumiScore": 74,
-      "bangumiVotes": 1906,
+      "bangumiVotes": 1907,
       "egsScore": 87.97,
       "egsVotes": 1503,
       "egsMedian": 90
-    },
-    {
-      "name": "真剣で私に恋しなさい！",
-      "vndbId": "v1143",
-      "bangumiId": "11298",
-      "egsId": "11236",
-      "metadata": {
-        "titles": {
-          "en": "Majikoi! Love Me Seriously!!",
-          "zh": "认真和我恋爱",
-          "ja": "真剣で私に恋しなさい！"
-        },
-        "descriptions": {
-          "en": "Kawakami City is famous for its strong dedication to its samurai ancestors. A strong fighting spirit is always valued and it's even an important factor in succeeding in school there. Yamato, a second year student from Kawakami Highschool is always with his close friends (4 boys and 3 girls). They have known each other since they were young and have done loads of things together. They have many other friends, but these seven people are a close-knit group, they even have a secret base where they meet... With the new semester, they welcome two girls into their group and shortly after things start to change...",
-          "zh": "在互相信任的集体中，我们过着不知不觉间无法回到过去的时光。 川神学園的2年级生直江大和，有着一班非常重要的同伴。 男4人与女3人。从小开始就一直做着各种蠢事，一直成长到现在。 虽然发生了各种事情，直到现在大家还是好朋友。称心如意的空间。 这时加入了2名新同伴，周围的气氛变得更加热闹。 而且所有女性都以武道为嗜好，血脉也是源于武士的族谱，其成员构成相当可靠。 不要输给威风凛凛的武士女啊，男人们。 2009年4月，故事开始——"
-        },
-        "released": "2009-08-28",
-        "year": 2009,
-        "image": "https://t.vndb.org/cv/40/79440.jpg",
-        "lengthMinutes": 3921,
-        "genres": [
-          "神CV阵",
-          "欢乐日常",
-          "真剑"
-        ],
-        "platforms": [
-          "win",
-          "ps3"
-        ]
-      },
-      "vndbScore": 83.4,
-      "vndbVotes": 9573,
-      "bangumiScore": 79,
-      "bangumiVotes": 668,
-      "egsScore": 81.73,
-      "egsVotes": 2872,
-      "egsMedian": 85
     },
     {
       "name": "SeaBed",
@@ -2521,9 +2521,9 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 1028,
+      "vndbVotes": 1029,
       "bangumiScore": 84,
-      "bangumiVotes": 1432,
+      "bangumiVotes": 1434,
       "egsScore": 79.57,
       "egsVotes": 95,
       "egsMedian": 80
@@ -2644,13 +2644,14 @@
           "psv",
           "swi",
           "vnd",
+          "xb3",
           "web"
         ]
       },
       "vndbScore": 81.8,
-      "vndbVotes": 11825,
+      "vndbVotes": 11830,
       "bangumiScore": 82,
-      "bangumiVotes": 2627,
+      "bangumiVotes": 2629,
       "egsScore": 83.75,
       "egsVotes": 2384,
       "egsMedian": 85
@@ -2690,7 +2691,7 @@
         ]
       },
       "vndbScore": 83.2,
-      "vndbVotes": 3205,
+      "vndbVotes": 3206,
       "bangumiScore": 80,
       "bangumiVotes": 1613,
       "egsScore": 83.2,
@@ -2733,9 +2734,9 @@
         ]
       },
       "vndbScore": 82.8,
-      "vndbVotes": 9226,
+      "vndbVotes": 9230,
       "bangumiScore": 80,
-      "bangumiVotes": 2481,
+      "bangumiVotes": 2483,
       "egsScore": 80.38,
       "egsVotes": 124,
       "egsMedian": 80
@@ -2769,7 +2770,7 @@
         ]
       },
       "vndbScore": 83.1,
-      "vndbVotes": 907,
+      "vndbVotes": 909,
       "bangumiScore": 82,
       "bangumiVotes": 517,
       "egsScore": 71.84,
@@ -2798,17 +2799,17 @@
         "genres": [
           "田中ロミオ",
           "哲学",
-          "科幻"
+          "求汉化"
         ],
         "platforms": [
           "win",
           "psp"
         ]
       },
-      "vndbScore": 86.1,
-      "vndbVotes": 358,
+      "vndbScore": 86,
+      "vndbVotes": 359,
       "bangumiScore": 83,
-      "bangumiVotes": 664,
+      "bangumiVotes": 665,
       "egsScore": 80.41,
       "egsVotes": 757,
       "egsMedian": 82
@@ -2831,7 +2832,7 @@
         "released": "2008-05-29",
         "year": 2008,
         "image": "https://t.vndb.org/cv/67/88067.jpg",
-        "lengthMinutes": 2128,
+        "lengthMinutes": 2137,
         "genres": [
           "G线上的魔王",
           "AKABEiSOFT2",
@@ -2845,7 +2846,7 @@
         ]
       },
       "vndbScore": 82,
-      "vndbVotes": 12234,
+      "vndbVotes": 12235,
       "bangumiScore": 78,
       "bangumiVotes": 4661,
       "egsScore": 84.69,
@@ -2881,9 +2882,9 @@
         ]
       },
       "vndbScore": 79.2,
-      "vndbVotes": 191,
+      "vndbVotes": 192,
       "bangumiScore": 87,
-      "bangumiVotes": 1806,
+      "bangumiVotes": 1807,
       "egsScore": 76.67,
       "egsVotes": 1027,
       "egsMedian": 80
@@ -2996,50 +2997,12 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 3743,
+      "vndbVotes": 3745,
       "bangumiScore": 77,
-      "bangumiVotes": 4405,
+      "bangumiVotes": 4407,
       "egsScore": 85.72,
       "egsVotes": 1760,
       "egsMedian": 86
-    },
-    {
-      "name": "もんむす・くえすと！ ぱらどっくすRPG前章",
-      "vndbId": "v17046",
-      "bangumiId": "131500",
-      "egsId": "20981",
-      "metadata": {
-        "titles": {
-          "en": "Monmusu Quest! Paradox RPG Zenshou",
-          "zh": "勇者大战魔物娘RPG 前章",
-          "ja": "もんむす・くえすと！ ぱらどっくすRPG前章"
-        },
-        "descriptions": {
-          "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... This! Is! Monmusu Quest! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 150 enemy monsters in Part One alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [Based of English DLsite]",
-          "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 主人公は、勇者見習いの少年。 英雄だった父の背を追い、冒険の旅に! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・前章の総モンスター数は150体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※バグ修正アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※発売から約一週間後に、Hシーン全解放済セーブデータを公式サイトで配布予定。"
-        },
-        "released": "2015-03-14",
-        "year": 2015,
-        "image": "https://t.vndb.org/cv/78/66378.jpg",
-        "lengthMinutes": 2400,
-        "genres": [
-          "RPG",
-          "魔物娘",
-          "同人"
-        ],
-        "platforms": [
-          "win",
-          "and",
-          "web"
-        ]
-      },
-      "vndbScore": 82.8,
-      "vndbVotes": 589,
-      "bangumiScore": 75,
-      "bangumiVotes": 149,
-      "egsScore": 85.1,
-      "egsVotes": 124,
-      "egsMedian": 85
     },
     {
       "name": "FLOWERS -Le volume sur été-",
@@ -3074,9 +3037,9 @@
         ]
       },
       "vndbScore": 83.2,
-      "vndbVotes": 1177,
+      "vndbVotes": 1179,
       "bangumiScore": 81,
-      "bangumiVotes": 1324,
+      "bangumiVotes": 1325,
       "egsScore": 81.72,
       "egsVotes": 207,
       "egsMedian": 82
@@ -3121,11 +3084,49 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 13587,
+      "vndbVotes": 13590,
       "bangumiScore": 85,
-      "bangumiVotes": 5189,
+      "bangumiVotes": 5190,
       "egsScore": 83.47,
       "egsVotes": 291,
+      "egsMedian": 85
+    },
+    {
+      "name": "もんむす・くえすと！ ぱらどっくすRPG前章",
+      "vndbId": "v17046",
+      "bangumiId": "131500",
+      "egsId": "20981",
+      "metadata": {
+        "titles": {
+          "en": "Monmusu Quest! Paradox RPG Zenshou",
+          "zh": "勇者大战魔物娘RPG 前章",
+          "ja": "もんむす・くえすと！ ぱらどっくすRPG前章"
+        },
+        "descriptions": {
+          "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... This! Is! Monmusu Quest! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 150 enemy monsters in Part One alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [Based of English DLsite]",
+          "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 主人公は、勇者見習いの少年。 英雄だった父の背を追い、冒険の旅に! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・前章の総モンスター数は150体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※バグ修正アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※発売から約一週間後に、Hシーン全解放済セーブデータを公式サイトで配布予定。"
+        },
+        "released": "2015-03-14",
+        "year": 2015,
+        "image": "https://t.vndb.org/cv/78/66378.jpg",
+        "lengthMinutes": 2400,
+        "genres": [
+          "RPG",
+          "魔物娘",
+          "同人"
+        ],
+        "platforms": [
+          "win",
+          "and",
+          "web"
+        ]
+      },
+      "vndbScore": 82.8,
+      "vndbVotes": 590,
+      "bangumiScore": 75,
+      "bangumiVotes": 151,
+      "egsScore": 85.1,
+      "egsVotes": 124,
       "egsMedian": 85
     },
     {
@@ -3163,7 +3164,7 @@
         ]
       },
       "vndbScore": 74.5,
-      "vndbVotes": 1741,
+      "vndbVotes": 1743,
       "bangumiScore": 83,
       "bangumiVotes": 2357,
       "egsScore": 85.71,
@@ -3206,6 +3207,44 @@
       "egsMedian": 80
     },
     {
+      "name": "アマカノ２＋",
+      "vndbId": "v31813",
+      "bangumiId": "345691",
+      "egsId": "33621",
+      "metadata": {
+        "titles": {
+          "en": "Amakano 2+",
+          "zh": "甜蜜女友2+",
+          "ja": "アマカノ２＋"
+        },
+        "descriptions": {
+          "en": "About half a year has passed since \"Amakano 2\", sets in autumn. As the seasons change, and summer approaches, a new love story is about to begin. Showing her true self as a matter of course, Yuuhi is now able to spend her age-appropriate youth together as lovers. Despite aiming for affection straightforwardly as a lover, becoming interested in her classmates, Rei's world around her has expanded a little. While attending college, acting like an older sister as before, the relationship as lovers with Chitose, continues to be deepened. And one more, attending the school as a first-year student, a new love story with Sara. Along with this new encounter, each affection gradually grows in the dazzling summer. Eventually, this feeling becomes the driving force to take a step from just a lover towards being bounded together in the future, marriage. [Translated and edited from the official website]",
+          "zh": "秋を舞台にした『アマカノ2』から約半年。 季節はめぐり、夏に向けて、新たな恋物語が描かれる。 素を見せることが当たり前となり、恋人として ともに年相応の青春を過ごすようになった結灯。 恋人として真っ直ぐな好意を向けつつ、 クラスメイトにも関心や興味を抱いたりと すこしだけ周りの世界が広がった玲。 大学に通いつつ、今まで通りお姉ちゃんとして、 そして恋人としても仲を深めていくちとせ。 そしてもう1人。新1年生として学園に入ってきた 咲來と描かれる夏の初恋物語。 新しい出会いも相まって、それぞれの恋愛模様は、 夏のまばゆさの中で大きく育まれる。 やがてその想いは、恋人から一歩踏み出す原動力となり、 結婚というさらなる未来へと繋がっていく。"
+        },
+        "released": "2023-04-28",
+        "year": 2023,
+        "image": "https://t.vndb.org/cv/64/79664.jpg",
+        "lengthMinutes": 1875,
+        "genres": [
+          "海豹社",
+          "纯爱",
+          "あざらしそふと"
+        ],
+        "platforms": [
+          "win",
+          "and",
+          "dvd"
+        ]
+      },
+      "vndbScore": 86.7,
+      "vndbVotes": 416,
+      "bangumiScore": 79,
+      "bangumiVotes": 1348,
+      "egsScore": 85.77,
+      "egsVotes": 319,
+      "egsMedian": 87
+    },
+    {
       "name": "FLOWERS -Le volume sur automne-",
       "vndbId": "v18152",
       "bangumiId": "167531",
@@ -3237,50 +3276,12 @@
         ]
       },
       "vndbScore": 82.8,
-      "vndbVotes": 864,
+      "vndbVotes": 866,
       "bangumiScore": 81,
-      "bangumiVotes": 1052,
+      "bangumiVotes": 1053,
       "egsScore": 82.22,
       "egsVotes": 170,
       "egsMedian": 82
-    },
-    {
-      "name": "アマカノ２＋",
-      "vndbId": "v31813",
-      "bangumiId": "345691",
-      "egsId": "33621",
-      "metadata": {
-        "titles": {
-          "en": "Amakano 2+",
-          "zh": "甜蜜女友2+",
-          "ja": "アマカノ２＋"
-        },
-        "descriptions": {
-          "en": "About half a year has passed since \"Amakano 2\", sets in autumn. As the seasons change, and summer approaches, a new love story is about to begin. Showing her true self as a matter of course, Yuuhi is now able to spend her age-appropriate youth together as lovers. Despite aiming for affection straightforwardly as a lover, becoming interested in her classmates, Rei's world around her has expanded a little. While attending college, acting like an older sister as before, the relationship as lovers with Chitose, continues to be deepened. And one more, attending the school as a first-year student, a new love story with Sara. Along with this new encounter, each affection gradually grows in the dazzling summer. Eventually, this feeling becomes the driving force to take a step from just a lover towards being bounded together in the future, marriage. [Translated and edited from the official website]",
-          "zh": "秋を舞台にした『アマカノ2』から約半年。 季節はめぐり、夏に向けて、新たな恋物語が描かれる。 素を見せることが当たり前となり、恋人として ともに年相応の青春を過ごすようになった結灯。 恋人として真っ直ぐな好意を向けつつ、 クラスメイトにも関心や興味を抱いたりと すこしだけ周りの世界が広がった玲。 大学に通いつつ、今まで通りお姉ちゃんとして、 そして恋人としても仲を深めていくちとせ。 そしてもう1人。新1年生として学園に入ってきた 咲來と描かれる夏の初恋物語。 新しい出会いも相まって、それぞれの恋愛模様は、 夏のまばゆさの中で大きく育まれる。 やがてその想いは、恋人から一歩踏み出す原動力となり、 結婚というさらなる未来へと繋がっていく。"
-        },
-        "released": "2023-04-28",
-        "year": 2023,
-        "image": "https://t.vndb.org/cv/64/79664.jpg",
-        "lengthMinutes": 1875,
-        "genres": [
-          "海豹社",
-          "纯爱",
-          "あざらしそふと"
-        ],
-        "platforms": [
-          "win",
-          "and",
-          "dvd"
-        ]
-      },
-      "vndbScore": 86.6,
-      "vndbVotes": 416,
-      "bangumiScore": 79,
-      "bangumiVotes": 1345,
-      "egsScore": 85.77,
-      "egsVotes": 319,
-      "egsMedian": 87
     },
     {
       "name": "極限脱出ADV 善人シボウデス",
@@ -3316,9 +3317,9 @@
         ]
       },
       "vndbScore": 82.1,
-      "vndbVotes": 6086,
+      "vndbVotes": 6089,
       "bangumiScore": 80,
-      "bangumiVotes": 1245,
+      "bangumiVotes": 1246,
       "egsScore": 82.59,
       "egsVotes": 54,
       "egsMedian": 84
@@ -3355,9 +3356,9 @@
         ]
       },
       "vndbScore": 85,
-      "vndbVotes": 3927,
+      "vndbVotes": 3931,
       "bangumiScore": 74,
-      "bangumiVotes": 2280,
+      "bangumiVotes": 2278,
       "egsScore": 85.32,
       "egsVotes": 796,
       "egsMedian": 86
@@ -3396,9 +3397,9 @@
         ]
       },
       "vndbScore": 82.1,
-      "vndbVotes": 2897,
+      "vndbVotes": 2898,
       "bangumiScore": 78,
-      "bangumiVotes": 535,
+      "bangumiVotes": 536,
       "egsScore": 83.96,
       "egsVotes": 196,
       "egsMedian": 85
@@ -3435,7 +3436,7 @@
       "vndbScore": 81.6,
       "vndbVotes": 658,
       "bangumiScore": 79,
-      "bangumiVotes": 3197,
+      "bangumiVotes": 3198,
       "egsScore": 84.78,
       "egsVotes": 1762,
       "egsMedian": 85
@@ -3480,50 +3481,12 @@
         ]
       },
       "vndbScore": 78.1,
-      "vndbVotes": 3060,
+      "vndbVotes": 3063,
       "bangumiScore": 83,
       "bangumiVotes": 2740,
       "egsScore": 82.98,
       "egsVotes": 3240,
       "egsMedian": 85
-    },
-    {
-      "name": "ディメンション凸ラバース！！",
-      "vndbId": "v60663",
-      "bangumiId": "611546",
-      "egsId": "39837",
-      "metadata": {
-        "titles": {
-          "en": "Dimension Totsu Lovers!!",
-          "zh": "越界恋人!!",
-          "ja": "ディメンション凸ラバース！！"
-        },
-        "descriptions": {
-          "en": "200 years have passed since humanity was driven to the brink of extinction by the “monsters”—anti-reality disasters unleashed across the entire globe by the Black Train. Japan has been rebuilt by an anti-reality organization known as the “Academy”. Yet darkness always lurks beneath a peaceful world. There are outlaws called “Mages” who cast aside human decency in the name of pursuing truth. The protagonist, Houzuki Enju, is one such Mage—and an enemy of mankind. “My son, infiltrate the Academy and assassinate Yoruno Sakura, the student council president.” Enju is stunned by his father’s order. Until now, he has done nothing but bury himself in magical research, with not a single friend. Socially awkward and utterly naive to the outside world, he has no way to pass himself off as an ordinary student and sneak into the Academy. But what shocks him even more is the name Yoruno Sakura. It is none other than the girl he fell madly in love with at first sight just days earlier—the girl of his first love. [Translated from Official website]",
-          "zh": "『黒列車』が地球全土にばらまいた怪獣たちにより、 人類が絶滅寸前まで追い込まれてから200年後。 日本は“学園”という対反現実組織によって復興を果たしていた。 しかし平和な世界の裏には、必ず闇が潜むものである。 “魔術師”と呼ばれる真理の為に人道を無視する不法の輩が居た。 主人公――崩月槐は、“魔術師”であり、人類の敵である。 『息子よ、“学園”に潜入し、生徒会長・夜乃桜を暗殺せよ』 父に命じられ、槐は驚愕する。 槐は今まで魔術の研究漬けの日々で友達も0人。コミュ障で世間知らず。 “学園”に普通の生徒として潜入なんて出来るわけないからだ。 けれどそれ以上に『夜乃桜』という名前に驚いた。 つい先日に槐が一目惚れをした――初恋の少女の名前だったから。"
-        },
-        "released": "2026-04-24",
-        "year": 2026,
-        "image": "https://t.vndb.org/cv/90/126490.jpg",
-        "lengthMinutes": 1703,
-        "genres": [
-          "CRYSTALiA",
-          "水晶社",
-          "逢縁奇演"
-        ],
-        "platforms": [
-          "win",
-          "lin",
-          "mac"
-        ]
-      },
-      "vndbScore": 82.4,
-      "vndbVotes": 590,
-      "bangumiScore": 78,
-      "bangumiVotes": 2106,
-      "egsScore": 86.99,
-      "egsVotes": 848,
-      "egsMedian": 88
     },
     {
       "name": "ラッキードッグ１",
@@ -3561,12 +3524,50 @@
         ]
       },
       "vndbScore": 81.8,
-      "vndbVotes": 360,
+      "vndbVotes": 361,
       "bangumiScore": 81,
       "bangumiVotes": 372,
       "egsScore": 82.32,
       "egsVotes": 78,
       "egsMedian": 83
+    },
+    {
+      "name": "ディメンション凸ラバース！！",
+      "vndbId": "v60663",
+      "bangumiId": "611546",
+      "egsId": "39837",
+      "metadata": {
+        "titles": {
+          "en": "Dimension Totsu Lovers!!",
+          "zh": "越界恋人!!",
+          "ja": "ディメンション凸ラバース！！"
+        },
+        "descriptions": {
+          "en": "200 years have passed since humanity was driven to the brink of extinction by the “monsters”—anti-reality disasters unleashed across the entire globe by the Black Train. Japan has been rebuilt by an anti-reality organization known as the “Academy”. Yet darkness always lurks beneath a peaceful world. There are outlaws called “Mages” who cast aside human decency in the name of pursuing truth. The protagonist, Houzuki Enju, is one such Mage—and an enemy of mankind. “My son, infiltrate the Academy and assassinate Yoruno Sakura, the student council president.” Enju is stunned by his father’s order. Until now, he has done nothing but bury himself in magical research, with not a single friend. Socially awkward and utterly naive to the outside world, he has no way to pass himself off as an ordinary student and sneak into the Academy. But what shocks him even more is the name Yoruno Sakura. It is none other than the girl he fell madly in love with at first sight just days earlier—the girl of his first love. [Translated from Official website]",
+          "zh": "『黒列車』が地球全土にばらまいた怪獣たちにより、 人類が絶滅寸前まで追い込まれてから200年後。 日本は“学園”という対反現実組織によって復興を果たしていた。 しかし平和な世界の裏には、必ず闇が潜むものである。 “魔術師”と呼ばれる真理の為に人道を無視する不法の輩が居た。 主人公――崩月槐は、“魔術師”であり、人類の敵である。 『息子よ、“学園”に潜入し、生徒会長・夜乃桜を暗殺せよ』 父に命じられ、槐は驚愕する。 槐は今まで魔術の研究漬けの日々で友達も0人。コミュ障で世間知らず。 “学園”に普通の生徒として潜入なんて出来るわけないからだ。 けれどそれ以上に『夜乃桜』という名前に驚いた。 つい先日に槐が一目惚れをした――初恋の少女の名前だったから。"
+        },
+        "released": "2026-04-24",
+        "year": 2026,
+        "image": "https://t.vndb.org/cv/90/126490.jpg",
+        "lengthMinutes": 1703,
+        "genres": [
+          "CRYSTALiA",
+          "水晶社",
+          "逢縁奇演"
+        ],
+        "platforms": [
+          "win",
+          "lin",
+          "mac"
+        ]
+      },
+      "vndbScore": 82.3,
+      "vndbVotes": 592,
+      "bangumiScore": 78,
+      "bangumiVotes": 2109,
+      "egsScore": 86.99,
+      "egsVotes": 848,
+      "egsMedian": 88
     },
     {
       "name": "逆転裁判",
@@ -3608,9 +3609,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 9658,
+      "vndbVotes": 9661,
       "bangumiScore": 83,
-      "bangumiVotes": 4609,
+      "bangumiVotes": 4608,
       "egsScore": 80.61,
       "egsVotes": 88,
       "egsMedian": 81
@@ -3682,7 +3683,7 @@
         ]
       },
       "vndbScore": 81.6,
-      "vndbVotes": 864,
+      "vndbVotes": 866,
       "bangumiScore": 70,
       "bangumiVotes": 41,
       "egsScore": 81.67,
@@ -3794,9 +3795,9 @@
         ]
       },
       "vndbScore": 75.1,
-      "vndbVotes": 769,
+      "vndbVotes": 771,
       "bangumiScore": 85,
-      "bangumiVotes": 1158,
+      "bangumiVotes": 1159,
       "egsScore": 81.56,
       "egsVotes": 939,
       "egsMedian": 85
@@ -3836,9 +3837,9 @@
         ]
       },
       "vndbScore": 82.6,
-      "vndbVotes": 6761,
+      "vndbVotes": 6764,
       "bangumiScore": 78,
-      "bangumiVotes": 4550,
+      "bangumiVotes": 4549,
       "egsScore": 83.27,
       "egsVotes": 1802,
       "egsMedian": 85
@@ -3915,7 +3916,7 @@
         ]
       },
       "vndbScore": 75.8,
-      "vndbVotes": 3158,
+      "vndbVotes": 3160,
       "bangumiScore": 84,
       "bangumiVotes": 2628,
       "egsScore": 84.05,
@@ -3956,7 +3957,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 5981,
+      "vndbVotes": 5985,
       "bangumiScore": 78,
       "bangumiVotes": 1775,
       "egsScore": 82.36,
@@ -3998,7 +3999,7 @@
       "vndbScore": 81.4,
       "vndbVotes": 1037,
       "bangumiScore": 78,
-      "bangumiVotes": 99
+      "bangumiVotes": 100
     },
     {
       "name": "ローズガンズデイズ",
@@ -4030,7 +4031,7 @@
         ]
       },
       "vndbScore": 81.3,
-      "vndbVotes": 1109,
+      "vndbVotes": 1110,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 76.21,
@@ -4068,12 +4069,45 @@
         ]
       },
       "vndbScore": 80.9,
-      "vndbVotes": 590,
+      "vndbVotes": 591,
       "bangumiScore": 76,
-      "bangumiVotes": 2393,
+      "bangumiVotes": 2394,
       "egsScore": 85.99,
       "egsVotes": 1609,
       "egsMedian": 87
+    },
+    {
+      "name": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）",
+      "vndbId": "v2133",
+      "egsId": "9320",
+      "metadata": {
+        "titles": {
+          "en": "Ar tonelico II: Melody of Metafalica",
+          "zh": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）",
+          "ja": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）"
+        },
+        "descriptions": {
+          "en": "Taking place in the desolate land of Metafalss, a tiny continent built upon the rim of a tower much like the first game's Ar tonelico, it revolves around two opposed factions: the ruling Grand Bell, which has recently declared war against the Goddess Frelia; and the Sacred Army, who believe that the Goddess enables Metafalss to exist. This ire against the Goddess stems from a failure centuries past at creating Metafalica, a paradise-like land spoken of in legend, which was interrupted by a vicious attack by her defenders. In addition to civil war, Metafalss is ravaged by outbreaks of I.P.D, a Reyvateil-specific disease which causes the victim to execute song magic uncontrollably and do much damage to herself and her surroundings. Protagonist Croix Bartel, a knight of the Grand Bell, is regularly tasked with stopping the harm done by those afflicted. It is while on a mission to contain one such outbreak that Croix, together with his adopted sister Cocona, is put in quite a different situation. The Holy Maiden Cloche, the Reyvateil who leads the Grand Bell in the war, has come under attack by the Sacred Army. He is soon entrusted with protecting her while they escape. While attempting to hide from the Sacred Army, they encounter Luca, another Reyvateil who has known Croix since childhood. Croix is soon to discover that neither the Grand Bell nor the Sacred Army are what they seem- and nor are Cloche or Luca. Unable to trust anyone except each other (and sometimes not even that), he and his companions struggle along their own path to thwart those who would manipulate them, dis",
+          "zh": "Taking place in the desolate land of Metafalss, a tiny continent built upon the rim of a tower much like the first game's Ar tonelico, it revolves around two opposed factions: the ruling Grand Bell, which has recently declared war against the Goddess Frelia; and the Sacred Army, who believe that the Goddess enables Metafalss to exist. This ire against the Goddess stems from a failure centuries past at creating Metafalica, a paradise-like land spoken of in legend, which was interrupted by a vicious attack by her defenders. In addition to civil war, Metafalss is ravaged by outbreaks of I.P.D, a Reyvateil-specific disease which causes the victim to execute song magic uncontrollably and do much damage to herself and her surroundings. Protagonist Croix Bartel, a knight of the Grand Bell, is regularly tasked with stopping the harm done by those afflicted. It is while on a mission to contain one such outbreak that Croix, together with his adopted sister Cocona, is put in quite a different situation. The Holy Maiden Cloche, the Reyvateil who leads the Grand Bell in the war, has come under attack by the Sacred Army. He is soon entrusted with protecting her while they escape. While attempting to hide from the Sacred Army, they encounter Luca, another Reyvateil who has known Croix since childhood. Croix is soon to discover that neither the Grand Bell nor the Sacred Army are what they seem- and nor are Cloche or Luca. Unable to trust anyone except each other (and sometimes not even that), he and his companions struggle along their own path to thwart those who would manipulate them, dis"
+        },
+        "released": "2007-10-10",
+        "year": 2007,
+        "image": "https://t.vndb.org/cv/31/99531.jpg",
+        "lengthMinutes": 3975,
+        "genres": [
+          "Visual novel"
+        ],
+        "platforms": [
+          "ps2"
+        ]
+      },
+      "vndbScore": 81.3,
+      "vndbVotes": 661,
+      "bangumiScore": null,
+      "bangumiVotes": null,
+      "egsScore": 79.03,
+      "egsVotes": 69,
+      "egsMedian": 80
     },
     {
       "name": "腐り姫 ～euthanasia～",
@@ -4104,10 +4138,10 @@
           "web"
         ]
       },
-      "vndbScore": 79.1,
-      "vndbVotes": 585,
+      "vndbScore": 79.2,
+      "vndbVotes": 587,
       "bangumiScore": 82,
-      "bangumiVotes": 2476,
+      "bangumiVotes": 2477,
       "egsScore": 80.29,
       "egsVotes": 1419,
       "egsMedian": 81
@@ -4141,9 +4175,9 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 575,
+      "vndbVotes": 576,
       "bangumiScore": 79,
-      "bangumiVotes": 2821,
+      "bangumiVotes": 2822,
       "egsScore": 83.72,
       "egsVotes": 1415,
       "egsMedian": 85
@@ -4214,45 +4248,12 @@
         ]
       },
       "vndbScore": 81.9,
-      "vndbVotes": 1564,
+      "vndbVotes": 1567,
       "bangumiScore": 77,
-      "bangumiVotes": 344,
+      "bangumiVotes": 345,
       "egsScore": 56,
       "egsVotes": 5,
       "egsMedian": 50
-    },
-    {
-      "name": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）",
-      "vndbId": "v2133",
-      "egsId": "9320",
-      "metadata": {
-        "titles": {
-          "en": "Ar tonelico II: Melody of Metafalica",
-          "zh": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）",
-          "ja": "アルトネリコ２　世界に響く少女たちの創造詩（メタファリカ）"
-        },
-        "descriptions": {
-          "en": "Taking place in the desolate land of Metafalss, a tiny continent built upon the rim of a tower much like the first game's Ar tonelico, it revolves around two opposed factions: the ruling Grand Bell, which has recently declared war against the Goddess Frelia; and the Sacred Army, who believe that the Goddess enables Metafalss to exist. This ire against the Goddess stems from a failure centuries past at creating Metafalica, a paradise-like land spoken of in legend, which was interrupted by a vicious attack by her defenders. In addition to civil war, Metafalss is ravaged by outbreaks of I.P.D, a Reyvateil-specific disease which causes the victim to execute song magic uncontrollably and do much damage to herself and her surroundings. Protagonist Croix Bartel, a knight of the Grand Bell, is regularly tasked with stopping the harm done by those afflicted. It is while on a mission to contain one such outbreak that Croix, together with his adopted sister Cocona, is put in quite a different situation. The Holy Maiden Cloche, the Reyvateil who leads the Grand Bell in the war, has come under attack by the Sacred Army. He is soon entrusted with protecting her while they escape. While attempting to hide from the Sacred Army, they encounter Luca, another Reyvateil who has known Croix since childhood. Croix is soon to discover that neither the Grand Bell nor the Sacred Army are what they seem- and nor are Cloche or Luca. Unable to trust anyone except each other (and sometimes not even that), he and his companions struggle along their own path to thwart those who would manipulate them, dis",
-          "zh": "Taking place in the desolate land of Metafalss, a tiny continent built upon the rim of a tower much like the first game's Ar tonelico, it revolves around two opposed factions: the ruling Grand Bell, which has recently declared war against the Goddess Frelia; and the Sacred Army, who believe that the Goddess enables Metafalss to exist. This ire against the Goddess stems from a failure centuries past at creating Metafalica, a paradise-like land spoken of in legend, which was interrupted by a vicious attack by her defenders. In addition to civil war, Metafalss is ravaged by outbreaks of I.P.D, a Reyvateil-specific disease which causes the victim to execute song magic uncontrollably and do much damage to herself and her surroundings. Protagonist Croix Bartel, a knight of the Grand Bell, is regularly tasked with stopping the harm done by those afflicted. It is while on a mission to contain one such outbreak that Croix, together with his adopted sister Cocona, is put in quite a different situation. The Holy Maiden Cloche, the Reyvateil who leads the Grand Bell in the war, has come under attack by the Sacred Army. He is soon entrusted with protecting her while they escape. While attempting to hide from the Sacred Army, they encounter Luca, another Reyvateil who has known Croix since childhood. Croix is soon to discover that neither the Grand Bell nor the Sacred Army are what they seem- and nor are Cloche or Luca. Unable to trust anyone except each other (and sometimes not even that), he and his companions struggle along their own path to thwart those who would manipulate them, dis"
-        },
-        "released": "2007-10-10",
-        "year": 2007,
-        "image": "https://t.vndb.org/cv/31/99531.jpg",
-        "lengthMinutes": 3975,
-        "genres": [
-          "Visual novel"
-        ],
-        "platforms": [
-          "ps2"
-        ]
-      },
-      "vndbScore": 81.2,
-      "vndbVotes": 660,
-      "bangumiScore": null,
-      "bangumiVotes": null,
-      "egsScore": 79.03,
-      "egsVotes": 69,
-      "egsMedian": 80
     },
     {
       "name": "グリザイアの迷宮 -LE LABYRINTHE DE LA GRISAIA-",
@@ -4287,7 +4288,7 @@
         ]
       },
       "vndbScore": 80.4,
-      "vndbVotes": 4857,
+      "vndbVotes": 4860,
       "bangumiScore": 76,
       "bangumiVotes": 1075,
       "egsScore": 82.98,
@@ -4359,7 +4360,7 @@
         ]
       },
       "vndbScore": 84.4,
-      "vndbVotes": 676,
+      "vndbVotes": 679,
       "bangumiScore": 77,
       "bangumiVotes": 1802,
       "egsScore": 83.06,
@@ -4396,7 +4397,7 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 3933,
+      "vndbVotes": 3934,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 80.64,
@@ -4431,8 +4432,8 @@
           "win"
         ]
       },
-      "vndbScore": 77.9,
-      "vndbVotes": 293,
+      "vndbScore": 78,
+      "vndbVotes": 295,
       "bangumiScore": 82,
       "bangumiVotes": 1113,
       "egsScore": 79.79,
@@ -4551,11 +4552,48 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 3733,
+      "vndbVotes": 3735,
       "bangumiScore": 81,
-      "bangumiVotes": 5838,
+      "bangumiVotes": 5840,
       "egsScore": 83.37,
       "egsVotes": 93,
+      "egsMedian": 85
+    },
+    {
+      "name": "SWAN SONG",
+      "vndbId": "v914",
+      "bangumiId": "2722",
+      "egsId": "5924",
+      "metadata": {
+        "titles": {
+          "en": "SWAN SONG",
+          "zh": "天鹅之歌",
+          "ja": "SWAN SONG"
+        },
+        "descriptions": {
+          "en": "It is a snowing Christmas Eve… Everything seems so peaceful when a huge earthquake occurs. The earthquake causes the city to be in ruin, and the surviving people need to find ways to stay alive. Some go crazy and rob others, some cling onto God, some gather to live together. The six main characters meet at a church while they were trying to find shelter from the snow. What will they see and experience in this extreme situation…? [From Yandere Translations]",
+          "zh": "——那时候，人们经历了绝望的试炼。 那个夜晚。 到那时为止还毫无瓜葛的我们，突然被投进一只名为命运的沸腾大锅。 标志着一年即将结束的12月24日，降诞祭前夕。 飞舞的雪花覆盖了这座深山包围下的都市，白色圣诞节—— 祝福喜庆气氛洋溢的街道。 渐渐地，日落西山，夜深人静，不久连餐厅和车站装饰的彩灯也开始沉睡。 本应沉浸在幸福之中进入梦乡的大地，却突如其来地剧烈呻吟，于是平和的世界一改其貌。 地面开裂，建筑物倒塌，黑暗中无数痛苦的悲鸣响彻云际。 平稳的住宅街瞬间成为地狱绘景。 一直以来过着单身生活的大学生尼子司，在这场混乱中奇迹般地生还。 彷徨在化作废墟的街道中时与患有自闭症的少女八坂あろえ相遇，为寻找避难所两人结伴而行。 行走在狂风肆虐，暴雪纷飞的街道，伴随踏足瓦砾的声响前进。 司二人终于找到一处能抵挡风雪的建筑物。 那是一所古旧的教会，司决定在这里暂时休息。 和司同样在地震中失去家园的年轻人们，也因为同样的理由，集聚此地。 于是，在这所风雪包围的教会，他们相遇了。"
+        },
+        "released": "2005-07-29",
+        "year": 2005,
+        "image": "https://t.vndb.org/cv/63/88963.jpg",
+        "lengthMinutes": 1200,
+        "genres": [
+          "瀬戸口廉也",
+          "人性",
+          "灾难"
+        ],
+        "platforms": [
+          "win",
+          "and"
+        ]
+      },
+      "vndbScore": 76.2,
+      "vndbVotes": 3685,
+      "bangumiScore": 81,
+      "bangumiVotes": 2327,
+      "egsScore": 84.41,
+      "egsVotes": 2258,
       "egsMedian": 85
     },
     {
@@ -4589,8 +4627,8 @@
           "swi"
         ]
       },
-      "vndbScore": 85.4,
-      "vndbVotes": 348,
+      "vndbScore": 85.3,
+      "vndbVotes": 349,
       "bangumiScore": 70,
       "bangumiVotes": 28,
       "egsScore": 71.07,
@@ -4598,41 +4636,41 @@
       "egsMedian": 75
     },
     {
-      "name": "SWAN SONG",
-      "vndbId": "v914",
-      "bangumiId": "2722",
-      "egsId": "5924",
+      "name": "神咒神威神楽",
+      "vndbId": "v5844",
+      "bangumiId": "14895",
+      "egsId": "14822",
       "metadata": {
         "titles": {
-          "en": "SWAN SONG",
-          "zh": "天鹅之歌",
-          "ja": "SWAN SONG"
+          "en": "Kajiri Kamui Kagura",
+          "zh": "神咒神威神乐",
+          "ja": "神咒神威神楽"
         },
         "descriptions": {
-          "en": "It is a snowing Christmas Eve… Everything seems so peaceful when a huge earthquake occurs. The earthquake causes the city to be in ruin, and the surviving people need to find ways to stay alive. Some go crazy and rob others, some cling onto God, some gather to live together. The six main characters meet at a church while they were trying to find shelter from the snow. What will they see and experience in this extreme situation…? [From Yandere Translations]",
-          "zh": "——那时候，人们经历了绝望的试炼。 那个夜晚。 到那时为止还毫无瓜葛的我们，突然被投进一只名为命运的沸腾大锅。 标志着一年即将结束的12月24日，降诞祭前夕。 飞舞的雪花覆盖了这座深山包围下的都市，白色圣诞节—— 祝福喜庆气氛洋溢的街道。 渐渐地，日落西山，夜深人静，不久连餐厅和车站装饰的彩灯也开始沉睡。 本应沉浸在幸福之中进入梦乡的大地，却突如其来地剧烈呻吟，于是平和的世界一改其貌。 地面开裂，建筑物倒塌，黑暗中无数痛苦的悲鸣响彻云际。 平稳的住宅街瞬间成为地狱绘景。 一直以来过着单身生活的大学生尼子司，在这场混乱中奇迹般地生还。 彷徨在化作废墟的街道中时与患有自闭症的少女八坂あろえ相遇，为寻找避难所两人结伴而行。 行走在狂风肆虐，暴雪纷飞的街道，伴随踏足瓦砾的声响前进。 司二人终于找到一处能抵挡风雪的建筑物。 那是一所古旧的教会，司决定在这里暂时休息。 和司同样在地震中失去家园的年轻人们，也因为同样的理由，集聚此地。 于是，在这所风雪包围的教会，他们相遇了。"
+          "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
+          "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
         },
-        "released": "2005-07-29",
-        "year": 2005,
-        "image": "https://t.vndb.org/cv/63/88963.jpg",
-        "lengthMinutes": 1200,
+        "released": "2011-09-30",
+        "year": 2011,
+        "image": "https://t.vndb.org/cv/92/79692.jpg",
+        "lengthMinutes": 3645,
         "genres": [
-          "瀬戸口廉也",
-          "人性",
-          "灾难"
+          "LIGHT",
+          "正田崇",
+          "中二"
         ],
         "platforms": [
           "win",
-          "and"
+          "psv"
         ]
       },
-      "vndbScore": 76.2,
-      "vndbVotes": 3682,
-      "bangumiScore": 81,
-      "bangumiVotes": 2327,
-      "egsScore": 84.41,
-      "egsVotes": 2258,
-      "egsMedian": 85
+      "vndbScore": 84.1,
+      "vndbVotes": 428,
+      "bangumiScore": 75,
+      "bangumiVotes": 124,
+      "egsScore": 79.1,
+      "egsVotes": 543,
+      "egsMedian": 80
     },
     {
       "name": "アマガミ",
@@ -4673,43 +4711,6 @@
       "egsMedian": 80
     },
     {
-      "name": "神咒神威神楽",
-      "vndbId": "v5844",
-      "bangumiId": "14895",
-      "egsId": "14822",
-      "metadata": {
-        "titles": {
-          "en": "Kajiri Kamui Kagura",
-          "zh": "神咒神威神乐",
-          "ja": "神咒神威神楽"
-        },
-        "descriptions": {
-          "en": "In ancient Ashihara no Nakatsukuni, generals fought each other to gain the favour of the emperor. They attempted to invade the uncharted eastern lands, but suffered total defeat at the hands of demons more intelligent than humans. Three hundred years later, the land of the gods, Shinshuu, has locked itself away from all foreign countries, but an air of gloom begins to drift in from the east. They are forced to head east again to drive away the demons. [From Hau~ Omochikaeri!]",
-          "zh": "神州の东には妖异が栖む。 土蜘蛛、鬼神、まつろわぬ化外の国―― 建国の起源を遡れば、异形讨伐の戦に行き着く神州・苇原中津国。 诸将が天子の奉戴を竞い合い、数多の血が流れた动乱の时代は、 国土の东半に未开の领域が広がっている事実が明るみに出たことで、急転直下を迎える。 东征戦争。 建国の英雄惮になぞらえて、东地を制した者こそが天下を握れる。 そうした野望に取り凭かれ、侵攻した诸将たちは、しかし东の军势によって败れ去った。 それは常轨を逸したものであり、人知を超えた魔であったという。 そして三百年。 败北の事実と国家の疲弊を诸外国に悟られぬよう、锁国体制に入っていた神州だったが、 东から流入する阴気の汚染と开国を迫る外异を前に、今や存亡の危机にあった。 ゆえに阴気を払うべく、そして列强と渡り合うべく、ここに再度の东征が幕を开ける。 负けられぬ戦い。湖に塩は不要。 それが混ざれば必然として戦が生じる。これは纷れもない生存竞争。 征夷の将となった久雅竜胆は、汚染によって半异形となった者らを率いて空前の戦に身を投じる。 その果てに、彼らはいったい何を见るのか。"
-        },
-        "released": "2011-09-30",
-        "year": 2011,
-        "image": "https://t.vndb.org/cv/92/79692.jpg",
-        "lengthMinutes": 3645,
-        "genres": [
-          "LIGHT",
-          "正田崇",
-          "中二"
-        ],
-        "platforms": [
-          "win",
-          "psv"
-        ]
-      },
-      "vndbScore": 84,
-      "vndbVotes": 427,
-      "bangumiScore": 75,
-      "bangumiVotes": 124,
-      "egsScore": 79.1,
-      "egsVotes": 543,
-      "egsMedian": 80
-    },
-    {
       "name": "STEINS;GATE 0",
       "vndbId": "v17102",
       "bangumiId": "129820",
@@ -4743,9 +4744,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 7865,
+      "vndbVotes": 7869,
       "bangumiScore": 79,
-      "bangumiVotes": 3373,
+      "bangumiVotes": 3374,
       "egsScore": 79.67,
       "egsVotes": 138,
       "egsMedian": 80
@@ -4768,7 +4769,7 @@
         "released": "2009-07-24",
         "year": 2009,
         "image": "https://t.vndb.org/cv/16/79716.jpg",
-        "lengthMinutes": 4894,
+        "lengthMinutes": 4950,
         "genres": [
           "正田崇",
           "LIGHT",
@@ -4783,9 +4784,9 @@
         ]
       },
       "vndbScore": 81.3,
-      "vndbVotes": 4035,
+      "vndbVotes": 4039,
       "bangumiScore": 78,
-      "bangumiVotes": 256,
+      "bangumiVotes": 257,
       "egsScore": 70.15,
       "egsVotes": 244,
       "egsMedian": 80
@@ -4819,7 +4820,7 @@
         ]
       },
       "vndbScore": 80.2,
-      "vndbVotes": 934,
+      "vndbVotes": 935,
       "bangumiScore": 78,
       "bangumiVotes": 280,
       "egsScore": 81.93,
@@ -4888,9 +4889,9 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 443,
+      "vndbVotes": 444,
       "bangumiScore": 79,
-      "bangumiVotes": 1395,
+      "bangumiVotes": 1397,
       "egsScore": 83.95,
       "egsVotes": 326,
       "egsMedian": 85
@@ -4961,7 +4962,7 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 2328,
+      "vndbVotes": 2329,
       "bangumiScore": 74,
       "bangumiVotes": 1908,
       "egsScore": 84.51,
@@ -5002,12 +5003,48 @@
         ]
       },
       "vndbScore": 81.5,
-      "vndbVotes": 3927,
+      "vndbVotes": 3931,
       "bangumiScore": 76,
       "bangumiVotes": 3409,
       "egsScore": 82.69,
       "egsVotes": 1954,
       "egsMedian": 84
+    },
+    {
+      "name": "ウウウルトラC",
+      "vndbId": "v23393",
+      "bangumiId": "277373",
+      "egsId": "30070",
+      "metadata": {
+        "titles": {
+          "en": "UuultraC",
+          "zh": "ウウウルトラC",
+          "ja": "ウウウルトラC"
+        },
+        "descriptions": {
+          "en": "A golden era of artists, actors, and heroes is shaken to its core when kaiju straight out of black & white cinema attack Japan! One couple falls victim to the attacks and must face the reality of the kaiju's infectious nature turning others into more kaiju and join the fight for acceptance. One couple must deal with the strain and stress of fighting the kaiju and defending the people as the superhero team, Icarus Rangers. And one couple must struggle with their complex relationships with both sides of the kaiju versus hero battles. With kaiju, heroes, robots, and more abound, you won't want to miss this homage to classic tokusatsu and its deep exploration of identity and one's place in the world! [From Official Website]",
+          "zh": "昭和45年3月。 東京は祖師谷に住む正太郎は恋人・狐塚君と二人暮らし。 世間では人の怪獣化が感染症として認知され、 受け入れを促す一方で不穏な空気が漂っていた。 正太郎は正義に憧れるその一人。 しかし、感染者の血を浴びたことにより日常は変容する。 怪獣、 ヒーロー、 巨大ロボット、 3人の主人公たち。 昭和の遺物を巡るアバンギャルドな特撮ドラマ。 どなたもどうかお入りください。"
+        },
+        "released": "2020-09-18",
+        "year": 2020,
+        "image": "https://t.vndb.org/cv/88/77788.jpg",
+        "lengthMinutes": 840,
+        "genres": [
+          "BL",
+          "くろさわ凛子",
+          "ADELTA"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 80.5,
+      "vndbVotes": 547,
+      "bangumiScore": 75,
+      "bangumiVotes": 96,
+      "egsScore": 81.95,
+      "egsVotes": 42,
+      "egsMedian": 80
     },
     {
       "name": "星織ユメミライ",
@@ -5039,48 +5076,12 @@
           "psv"
         ]
       },
-      "vndbScore": 80.5,
-      "vndbVotes": 2776,
+      "vndbScore": 80.4,
+      "vndbVotes": 2778,
       "bangumiScore": 74,
-      "bangumiVotes": 327,
+      "bangumiVotes": 328,
       "egsScore": 80.2,
       "egsVotes": 766,
-      "egsMedian": 80
-    },
-    {
-      "name": "ウウウルトラC",
-      "vndbId": "v23393",
-      "bangumiId": "277373",
-      "egsId": "30070",
-      "metadata": {
-        "titles": {
-          "en": "UuultraC",
-          "zh": "ウウウルトラC",
-          "ja": "ウウウルトラC"
-        },
-        "descriptions": {
-          "en": "A golden era of artists, actors, and heroes is shaken to its core when kaiju straight out of black & white cinema attack Japan! One couple falls victim to the attacks and must face the reality of the kaiju's infectious nature turning others into more kaiju and join the fight for acceptance. One couple must deal with the strain and stress of fighting the kaiju and defending the people as the superhero team, Icarus Rangers. And one couple must struggle with their complex relationships with both sides of the kaiju versus hero battles. With kaiju, heroes, robots, and more abound, you won't want to miss this homage to classic tokusatsu and its deep exploration of identity and one's place in the world! [From Official Website]",
-          "zh": "昭和45年3月。 東京は祖師谷に住む正太郎は恋人・狐塚君と二人暮らし。 世間では人の怪獣化が感染症として認知され、 受け入れを促す一方で不穏な空気が漂っていた。 正太郎は正義に憧れるその一人。 しかし、感染者の血を浴びたことにより日常は変容する。 怪獣、 ヒーロー、 巨大ロボット、 3人の主人公たち。 昭和の遺物を巡るアバンギャルドな特撮ドラマ。 どなたもどうかお入りください。"
-        },
-        "released": "2020-09-18",
-        "year": 2020,
-        "image": "https://t.vndb.org/cv/88/77788.jpg",
-        "lengthMinutes": 840,
-        "genres": [
-          "BL",
-          "くろさわ凛子",
-          "ADELTA"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 80.5,
-      "vndbVotes": 546,
-      "bangumiScore": 75,
-      "bangumiVotes": 96,
-      "egsScore": 81.95,
-      "egsVotes": 42,
       "egsMedian": 80
     },
     {
@@ -5112,7 +5113,7 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 803,
+      "vndbVotes": 804,
       "bangumiScore": 79,
       "bangumiVotes": 3035,
       "egsScore": 81.48,
@@ -5147,7 +5148,7 @@
         ]
       },
       "vndbScore": 79.4,
-      "vndbVotes": 483,
+      "vndbVotes": 484,
       "bangumiScore": 81,
       "bangumiVotes": 97
     },
@@ -5194,7 +5195,7 @@
       "vndbScore": 78.9,
       "vndbVotes": 239,
       "bangumiScore": 80,
-      "bangumiVotes": 1959,
+      "bangumiVotes": 1960,
       "egsScore": 77,
       "egsVotes": 119,
       "egsMedian": 78
@@ -5235,7 +5236,7 @@
       "vndbScore": 80,
       "vndbVotes": 3503,
       "bangumiScore": 75,
-      "bangumiVotes": 394,
+      "bangumiVotes": 395,
       "egsScore": 81.12,
       "egsVotes": 208,
       "egsMedian": 81
@@ -5277,9 +5278,9 @@
         ]
       },
       "vndbScore": 75.5,
-      "vndbVotes": 2910,
+      "vndbVotes": 2912,
       "bangumiScore": 82,
-      "bangumiVotes": 3679,
+      "bangumiVotes": 3680,
       "egsScore": 81.76,
       "egsVotes": 935,
       "egsMedian": 82
@@ -5316,7 +5317,7 @@
         ]
       },
       "vndbScore": 79.6,
-      "vndbVotes": 5190,
+      "vndbVotes": 5191,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 75.68,
@@ -5356,7 +5357,7 @@
         ]
       },
       "vndbScore": 81.9,
-      "vndbVotes": 1526,
+      "vndbVotes": 1527,
       "bangumiScore": 72,
       "bangumiVotes": 464,
       "egsScore": 76.2,
@@ -5444,9 +5445,9 @@
         ]
       },
       "vndbScore": 75.1,
-      "vndbVotes": 7232,
+      "vndbVotes": 7233,
       "bangumiScore": 84,
-      "bangumiVotes": 6742,
+      "bangumiVotes": 6744,
       "egsScore": 79.79,
       "egsVotes": 1420,
       "egsMedian": 80
@@ -5480,9 +5481,9 @@
         ]
       },
       "vndbScore": 82.6,
-      "vndbVotes": 829,
+      "vndbVotes": 832,
       "bangumiScore": 76,
-      "bangumiVotes": 1123,
+      "bangumiVotes": 1125,
       "egsScore": 81.68,
       "egsVotes": 360,
       "egsMedian": 81
@@ -5520,52 +5521,12 @@
         ]
       },
       "vndbScore": 79.6,
-      "vndbVotes": 666,
+      "vndbVotes": 668,
       "bangumiScore": 75,
       "bangumiVotes": 1011,
       "egsScore": 81.93,
       "egsVotes": 1150,
       "egsMedian": 82
-    },
-    {
-      "name": "月に寄りそう乙女の作法",
-      "vndbId": "v10680",
-      "bangumiId": "44123",
-      "egsId": "17334",
-      "metadata": {
-        "titles": {
-          "en": "Tsuki ni Yorisou Otome no Sahou",
-          "zh": "近月少女的礼仪",
-          "ja": "月に寄りそう乙女の作法"
-        },
-        "descriptions": {
-          "en": "Navel tenth anniversary project. The art is done by Nishimata Aoi and Suzuhira Hiro is back. Multiple writers including Ou Jackson. Born into a prestigious family as an illegitimate son, Yuusei had been strictly home-schooled and hidden from the public for all his life. Even though he excelled at everything, it was his dream to live a life of a commoner. One day his chance came and he changed his identity to Asahi and entered Filia Girls' School, which specializes in female fashion for the rich. As part of his plan, he became the maid of his classmate Luna and worked at her home Sakura-yashiki. Also living there were a proud exchange student from Switzerland, Ursule; a Yamato Nadeshiko, Mizuho; and his childhood friend, Minato; who had a crush on him when they were young. With these four unique young ladies and their maids living under the same roof, will Yuusei be able to hide his identity and live his school life in peace? [Based on Hau~ Omochikaeri!]",
-          "zh": "主人公身为“大藏游星”是代表日本财经界的“华丽一族”大藏家的庶出子嗣，在无人期望之中降生于世。在优秀的亲族和家庭教师的严厉教育下，游星被家族培养成了一个多才多艺的有能之人，但他生活中处处受限，有如家族驯养的笼中之鸟，过着与普通人的梦想和希望无缘的生活。 而这样的游星，第一次逃离了族人的监视，获得了独自来到外面世界的机会。他隐姓埋名，化身平民出身的少女“小仓朝日”，潜入上流阶级的子女云集的服饰专修学校“菲莉亚女子学院”。 为了在学院上学，游星（＝朝日）成为与他同年的、学院首屈一指的优秀学生“樱小路露娜”的女仆，来到露娜居住的“樱公馆”工作。 而除了露娜之外，樱公馆里还住着几位与露娜有着不浅机缘的同学。一位是来自瑞士的尊贵留学生，尤希尔。一位是旧华族旁系家族的大和抚子，花之宫瑞穗。还有一位是曾喜欢上少年时代的主人公的少女，平民出身的社长千金，柳之濑凑。 大小姐们每人都个性十足，陪伴她们的随从也都非同寻常，与他们的相处中，游星（＝朝日）的生活总是一波三折。在这样复杂的环境下，游星究竟能不能隐瞒身份（主要是性别），顺利度过公馆和学院的两重生活呢？"
-        },
-        "released": "2012-10-26",
-        "year": 2012,
-        "image": "https://t.vndb.org/cv/94/79894.jpg",
-        "lengthMinutes": 2422,
-        "genres": [
-          "Navel",
-          "伪娘",
-          "女装"
-        ],
-        "platforms": [
-          "win",
-          "ios",
-          "and",
-          "ps4",
-          "psv"
-        ]
-      },
-      "vndbScore": 79.6,
-      "vndbVotes": 1173,
-      "bangumiScore": 76,
-      "bangumiVotes": 5404,
-      "egsScore": 84.13,
-      "egsVotes": 2560,
-      "egsMedian": 85
     },
     {
       "name": "相州戦神館學園 八命陣",
@@ -5605,6 +5566,46 @@
       "egsMedian": 80
     },
     {
+      "name": "月に寄りそう乙女の作法",
+      "vndbId": "v10680",
+      "bangumiId": "44123",
+      "egsId": "17334",
+      "metadata": {
+        "titles": {
+          "en": "Tsuki ni Yorisou Otome no Sahou",
+          "zh": "近月少女的礼仪",
+          "ja": "月に寄りそう乙女の作法"
+        },
+        "descriptions": {
+          "en": "Navel tenth anniversary project. The art is done by Nishimata Aoi and Suzuhira Hiro is back. Multiple writers including Ou Jackson. Born into a prestigious family as an illegitimate son, Yuusei had been strictly home-schooled and hidden from the public for all his life. Even though he excelled at everything, it was his dream to live a life of a commoner. One day his chance came and he changed his identity to Asahi and entered Filia Girls' School, which specializes in female fashion for the rich. As part of his plan, he became the maid of his classmate Luna and worked at her home Sakura-yashiki. Also living there were a proud exchange student from Switzerland, Ursule; a Yamato Nadeshiko, Mizuho; and his childhood friend, Minato; who had a crush on him when they were young. With these four unique young ladies and their maids living under the same roof, will Yuusei be able to hide his identity and live his school life in peace? [Based on Hau~ Omochikaeri!]",
+          "zh": "主人公身为“大藏游星”是代表日本财经界的“华丽一族”大藏家的庶出子嗣，在无人期望之中降生于世。在优秀的亲族和家庭教师的严厉教育下，游星被家族培养成了一个多才多艺的有能之人，但他生活中处处受限，有如家族驯养的笼中之鸟，过着与普通人的梦想和希望无缘的生活。 而这样的游星，第一次逃离了族人的监视，获得了独自来到外面世界的机会。他隐姓埋名，化身平民出身的少女“小仓朝日”，潜入上流阶级的子女云集的服饰专修学校“菲莉亚女子学院”。 为了在学院上学，游星（＝朝日）成为与他同年的、学院首屈一指的优秀学生“樱小路露娜”的女仆，来到露娜居住的“樱公馆”工作。 而除了露娜之外，樱公馆里还住着几位与露娜有着不浅机缘的同学。一位是来自瑞士的尊贵留学生，尤希尔。一位是旧华族旁系家族的大和抚子，花之宫瑞穗。还有一位是曾喜欢上少年时代的主人公的少女，平民出身的社长千金，柳之濑凑。 大小姐们每人都个性十足，陪伴她们的随从也都非同寻常，与他们的相处中，游星（＝朝日）的生活总是一波三折。在这样复杂的环境下，游星究竟能不能隐瞒身份（主要是性别），顺利度过公馆和学院的两重生活呢？"
+        },
+        "released": "2012-10-26",
+        "year": 2012,
+        "image": "https://t.vndb.org/cv/94/79894.jpg",
+        "lengthMinutes": 2422,
+        "genres": [
+          "Navel",
+          "伪娘",
+          "女装"
+        ],
+        "platforms": [
+          "win",
+          "ios",
+          "and",
+          "ps4",
+          "psv"
+        ]
+      },
+      "vndbScore": 79.5,
+      "vndbVotes": 1174,
+      "bangumiScore": 76,
+      "bangumiVotes": 5406,
+      "egsScore": 84.13,
+      "egsVotes": 2560,
+      "egsMedian": 85
+    },
+    {
       "name": "紙の上の魔法使い",
       "vndbId": "v15871",
       "bangumiId": "111552",
@@ -5635,9 +5636,9 @@
         ]
       },
       "vndbScore": 82,
-      "vndbVotes": 742,
+      "vndbVotes": 746,
       "bangumiScore": 78,
-      "bangumiVotes": 4589,
+      "bangumiVotes": 4591,
       "egsScore": 81.19,
       "egsVotes": 1181,
       "egsMedian": 83
@@ -5673,7 +5674,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 436,
+      "vndbVotes": 437,
       "bangumiScore": 77,
       "bangumiVotes": 476,
       "egsScore": 79.33,
@@ -5714,7 +5715,7 @@
       "vndbScore": 81.6,
       "vndbVotes": 388,
       "bangumiScore": 74,
-      "bangumiVotes": 535,
+      "bangumiVotes": 536,
       "egsScore": 79.86,
       "egsVotes": 1791,
       "egsMedian": 82
@@ -5748,7 +5749,7 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 1318,
+      "vndbVotes": 1319,
       "bangumiScore": 77,
       "bangumiVotes": 104
     },
@@ -5821,9 +5822,9 @@
         ]
       },
       "vndbScore": 81,
-      "vndbVotes": 1910,
+      "vndbVotes": 1914,
       "bangumiScore": 75,
-      "bangumiVotes": 3290,
+      "bangumiVotes": 3291,
       "egsScore": 85.17,
       "egsVotes": 1047,
       "egsMedian": 85
@@ -5860,9 +5861,9 @@
         ]
       },
       "vndbScore": 80.3,
-      "vndbVotes": 8123,
+      "vndbVotes": 8127,
       "bangumiScore": 75,
-      "bangumiVotes": 3795,
+      "bangumiVotes": 3796,
       "egsScore": 81.52,
       "egsVotes": 1329,
       "egsMedian": 83
@@ -5900,9 +5901,9 @@
         ]
       },
       "vndbScore": 78.6,
-      "vndbVotes": 760,
+      "vndbVotes": 762,
       "bangumiScore": 77,
-      "bangumiVotes": 2004,
+      "bangumiVotes": 2003,
       "egsScore": 81.42,
       "egsVotes": 1214,
       "egsMedian": 83
@@ -5946,7 +5947,7 @@
         ]
       },
       "vndbScore": 79.5,
-      "vndbVotes": 1398,
+      "vndbVotes": 1399,
       "bangumiScore": 73,
       "bangumiVotes": 85,
       "egsScore": 65.71,
@@ -5989,7 +5990,7 @@
       "vndbScore": 80.1,
       "vndbVotes": 1749,
       "bangumiScore": 74,
-      "bangumiVotes": 3258,
+      "bangumiVotes": 3259,
       "egsScore": 81.66,
       "egsVotes": 3152,
       "egsMedian": 83
@@ -6073,7 +6074,7 @@
         ]
       },
       "vndbScore": 78.8,
-      "vndbVotes": 18877,
+      "vndbVotes": 18880,
       "bangumiScore": 73,
       "bangumiVotes": 252,
       "egsScore": 72.74,
@@ -6148,7 +6149,7 @@
         ]
       },
       "vndbScore": 80.7,
-      "vndbVotes": 2923,
+      "vndbVotes": 2925,
       "bangumiScore": 81,
       "bangumiVotes": 503,
       "egsScore": 75.49,
@@ -6184,7 +6185,7 @@
         ]
       },
       "vndbScore": 81.7,
-      "vndbVotes": 1249,
+      "vndbVotes": 1250,
       "bangumiScore": 72,
       "bangumiVotes": 963,
       "egsScore": 81.06,
@@ -6223,7 +6224,7 @@
         ]
       },
       "vndbScore": 79.8,
-      "vndbVotes": 489,
+      "vndbVotes": 490,
       "bangumiScore": 75,
       "bangumiVotes": 2186,
       "egsScore": 81.13,
@@ -6284,7 +6285,7 @@
         "released": "2022-07-29",
         "year": 2022,
         "image": "https://t.vndb.org/cv/41/76841.jpg",
-        "lengthMinutes": 2385,
+        "lengthMinutes": 2342,
         "genres": [
           "冬茜トム",
           "しらたま",
@@ -6296,8 +6297,8 @@
           "swi"
         ]
       },
-      "vndbScore": 80.8,
-      "vndbVotes": 418,
+      "vndbScore": 80.7,
+      "vndbVotes": 419,
       "bangumiScore": 72,
       "bangumiVotes": 1060,
       "egsScore": 82.29,
@@ -6421,6 +6422,42 @@
       "egsMedian": 80
     },
     {
+      "name": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！",
+      "vndbId": "v38511",
+      "bangumiId": "403275",
+      "egsId": "33322",
+      "metadata": {
+        "titles": {
+          "en": "Motto! Haramase! Honoo no Oppai Isekai Oppai Maid Gakuen!",
+          "zh": "吹弹！丰盈！波涛汹涌！异世界女仆学园！",
+          "ja": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！"
+        },
+        "descriptions": {
+          "en": "The protagonist loves boobs and maids above all else. He visits a maid café everyday where his childhood friend, Mei, works and dreams about one day becoming a real master while playing a maid themed social game. Suddenly one day, the screen on his phone starts shining. Before they knew it, he, Mei and Mei's mother, Maasa, were transported to another world. They arrived at a bathhouse of a maid academy, where various races learn to become good maids! They encounter nine maids that shake their nice, plump breasts. Soon after, the chairwoman of the maid academy told him that the nine maids he had met at the bathhouse had been cursed by a certain curse and could not serve their masters. They are known as the \"Damned Maids\". However, the curse of this world does not apply to the protagonist, a visitor from another world, and it turns out that the cursed maids are people who can serve him. The protagonist is begged by the chairwoman to become the master of those girls. To become the master of maids at the maid academy in Fifrecia, the country of maids....this request did not need much thinking to answer. \"I'LL DO IT!!\" Thus, the protagonist finally became the master he has longed to be. For the cursed maids, as well, the appearance of a master to serve was a long-cherished accomplishment. The maids compete with each other to serve the protagonist with their erotic services. The mothers of the maids also provide support for their daughters, seducing the protagonist with the services of their voluptuous bodies. In addition, when the protagonist arrived in another world, he had acq",
+          "zh": "おっぱいとメイドが何より好きな主人公。 いつか本当のご主人様になる日を夢見て、幼馴染みの萌依がバイトしているメイド喫茶で 日課のメイドソシャゲの『ご主人様と一緒にナマ着替えご奉仕ガチャ』をプレイしていた。 すると突然スマホの画面が眩いほどに輝き出し、驚く主人公と萌依。 「おお！？ ついにガチャで神引きしたあ！」 しかしそれは神引きではなく、なんと萌依と母親の真亜紗と共に異世界に転移してしまったのだった。 そこは様々な種族が良きメイドになる為に学ぶメイド学園の大浴場！ たわわに実ったおっぱいを揺らすメイド達に歓迎され…る事はなく、不審者として連行される主人公。 そしてメイド学園の理事長から、浴場で出会った9人のメイド達がとある呪いによってご主人様に仕える事の出来ない、 『呪われしメイドたち』であることを知る。 しかし異世界からの訪問者である主人公にこの世界の呪いは通用せず、 呪われしメイドたちが唯一仕える事の出来るご主人様である事が判明する。 どうかあの子達のご主人様になって欲しい、と理事長に懇願される主人公。 このメイドの国・フィフレシアのメイド学園で、自分だけのメイドたちのご主人様になる……答えは考えるまでもなかった。 「やりましょう！！」 かくして、ついに念願のご主人様となった主人公。 呪われしメイドたちにとっても、仕えるべきご主人様が現れたことは悲願の達成だった。 競い合うようにエロいご奉仕で主人公に尽くしていくメイドたち。 更にはメイドたちの母親も娘の援護射撃とばかりに、豊満な身体を張ったご奉仕で主人公を誘惑していく。 そのうえ主人公は異世界に来た際、イレギュラーなスキルである『ドスケベご奉仕スキル』を会得していた。 このスキルによりメイドたちの真心と下心にブーストを掛け、親子ともどもドスケベご奉仕で主人公に尽くさせていく。 そうして目指すはこのフィフレシアで最も栄誉ある大会、『MAID－1グランプリ』の優勝。 呪われしメイドと忌みられていた彼女達が、異世界から現れたご主人様を得て、 後にグランプリで大波乱を巻き起こすとは誰が予想しただろうか。 萌依も加えた10人のメイドたち（＋その母親たち）を率いた主人公の性戦が、いま幕を開ける！ 「俺のおっぱいメイドたちを、最高の真心と下心を持ったドスケベメイドに育て上げるぞっ！」"
+        },
+        "released": "2022-12-23",
+        "year": 2022,
+        "image": "https://t.vndb.org/cv/77/79677.jpg",
+        "lengthMinutes": 2250,
+        "genres": [
+          "拔作",
+          "炎孕",
+          "动态CG"
+        ],
+        "platforms": [
+          "win"
+        ]
+      },
+      "vndbScore": 83.3,
+      "vndbVotes": 406,
+      "bangumiScore": 73,
+      "bangumiVotes": 475,
+      "egsScore": 80.72,
+      "egsVotes": 130,
+      "egsMedian": 80
+    },
+    {
       "name": "屋上の百合霊さん",
       "vndbId": "v8508",
       "bangumiId": "27499",
@@ -6454,7 +6491,7 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 1580,
+      "vndbVotes": 1581,
       "bangumiScore": 74,
       "bangumiVotes": 443,
       "egsScore": 78.82,
@@ -6490,48 +6527,12 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 2808,
+      "vndbVotes": 2813,
       "bangumiScore": 74,
-      "bangumiVotes": 3298,
+      "bangumiVotes": 3299,
       "egsScore": 83.99,
       "egsVotes": 902,
       "egsMedian": 85
-    },
-    {
-      "name": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！",
-      "vndbId": "v38511",
-      "bangumiId": "403275",
-      "egsId": "33322",
-      "metadata": {
-        "titles": {
-          "en": "Motto! Haramase! Honoo no Oppai Isekai Oppai Maid Gakuen!",
-          "zh": "吹弹！丰盈！波涛汹涌！异世界女仆学园！",
-          "ja": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！"
-        },
-        "descriptions": {
-          "en": "The protagonist loves boobs and maids above all else. He visits a maid café everyday where his childhood friend, Mei, works and dreams about one day becoming a real master while playing a maid themed social game. Suddenly one day, the screen on his phone starts shining. Before they knew it, he, Mei and Mei's mother, Maasa, were transported to another world. They arrived at a bathhouse of a maid academy, where various races learn to become good maids! They encounter nine maids that shake their nice, plump breasts. Soon after, the chairwoman of the maid academy told him that the nine maids he had met at the bathhouse had been cursed by a certain curse and could not serve their masters. They are known as the \"Damned Maids\". However, the curse of this world does not apply to the protagonist, a visitor from another world, and it turns out that the cursed maids are people who can serve him. The protagonist is begged by the chairwoman to become the master of those girls. To become the master of maids at the maid academy in Fifrecia, the country of maids....this request did not need much thinking to answer. \"I'LL DO IT!!\" Thus, the protagonist finally became the master he has longed to be. For the cursed maids, as well, the appearance of a master to serve was a long-cherished accomplishment. The maids compete with each other to serve the protagonist with their erotic services. The mothers of the maids also provide support for their daughters, seducing the protagonist with the services of their voluptuous bodies. In addition, when the protagonist arrived in another world, he had acq",
-          "zh": "おっぱいとメイドが何より好きな主人公。 いつか本当のご主人様になる日を夢見て、幼馴染みの萌依がバイトしているメイド喫茶で 日課のメイドソシャゲの『ご主人様と一緒にナマ着替えご奉仕ガチャ』をプレイしていた。 すると突然スマホの画面が眩いほどに輝き出し、驚く主人公と萌依。 「おお！？ ついにガチャで神引きしたあ！」 しかしそれは神引きではなく、なんと萌依と母親の真亜紗と共に異世界に転移してしまったのだった。 そこは様々な種族が良きメイドになる為に学ぶメイド学園の大浴場！ たわわに実ったおっぱいを揺らすメイド達に歓迎され…る事はなく、不審者として連行される主人公。 そしてメイド学園の理事長から、浴場で出会った9人のメイド達がとある呪いによってご主人様に仕える事の出来ない、 『呪われしメイドたち』であることを知る。 しかし異世界からの訪問者である主人公にこの世界の呪いは通用せず、 呪われしメイドたちが唯一仕える事の出来るご主人様である事が判明する。 どうかあの子達のご主人様になって欲しい、と理事長に懇願される主人公。 このメイドの国・フィフレシアのメイド学園で、自分だけのメイドたちのご主人様になる……答えは考えるまでもなかった。 「やりましょう！！」 かくして、ついに念願のご主人様となった主人公。 呪われしメイドたちにとっても、仕えるべきご主人様が現れたことは悲願の達成だった。 競い合うようにエロいご奉仕で主人公に尽くしていくメイドたち。 更にはメイドたちの母親も娘の援護射撃とばかりに、豊満な身体を張ったご奉仕で主人公を誘惑していく。 そのうえ主人公は異世界に来た際、イレギュラーなスキルである『ドスケベご奉仕スキル』を会得していた。 このスキルによりメイドたちの真心と下心にブーストを掛け、親子ともどもドスケベご奉仕で主人公に尽くさせていく。 そうして目指すはこのフィフレシアで最も栄誉ある大会、『MAID－1グランプリ』の優勝。 呪われしメイドと忌みられていた彼女達が、異世界から現れたご主人様を得て、 後にグランプリで大波乱を巻き起こすとは誰が予想しただろうか。 萌依も加えた10人のメイドたち（＋その母親たち）を率いた主人公の性戦が、いま幕を開ける！ 「俺のおっぱいメイドたちを、最高の真心と下心を持ったドスケベメイドに育て上げるぞっ！」"
-        },
-        "released": "2022-12-23",
-        "year": 2022,
-        "image": "https://t.vndb.org/cv/77/79677.jpg",
-        "lengthMinutes": 2250,
-        "genres": [
-          "拔作",
-          "炎孕",
-          "动态CG"
-        ],
-        "platforms": [
-          "win"
-        ]
-      },
-      "vndbScore": 83.2,
-      "vndbVotes": 405,
-      "bangumiScore": 73,
-      "bangumiVotes": 475,
-      "egsScore": 80.72,
-      "egsVotes": 130,
-      "egsMedian": 80
     },
     {
       "name": "金色ラブリッチェ-Golden Time-",
@@ -6564,7 +6565,7 @@
         ]
       },
       "vndbScore": 80.6,
-      "vndbVotes": 1993,
+      "vndbVotes": 1995,
       "bangumiScore": 74,
       "bangumiVotes": 2123,
       "egsScore": 80.76,
@@ -6601,7 +6602,7 @@
         ]
       },
       "vndbScore": 84.2,
-      "vndbVotes": 526,
+      "vndbVotes": 527,
       "bangumiScore": 71,
       "bangumiVotes": 414,
       "egsScore": 75.83,
@@ -6711,9 +6712,9 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 8662,
+      "vndbVotes": 8670,
       "bangumiScore": 74,
-      "bangumiVotes": 3916,
+      "bangumiVotes": 3919,
       "egsScore": 79.11,
       "egsVotes": 1130,
       "egsMedian": 80
@@ -6755,9 +6756,9 @@
         ]
       },
       "vndbScore": 79.7,
-      "vndbVotes": 1383,
+      "vndbVotes": 1389,
       "bangumiScore": 76,
-      "bangumiVotes": 1419,
+      "bangumiVotes": 1423,
       "egsScore": 76,
       "egsVotes": 25,
       "egsMedian": 75
@@ -6793,7 +6794,7 @@
         ]
       },
       "vndbScore": 81,
-      "vndbVotes": 508,
+      "vndbVotes": 509,
       "bangumiScore": 73,
       "bangumiVotes": 977,
       "egsScore": 80.91,
@@ -6832,7 +6833,7 @@
       "vndbScore": 81.5,
       "vndbVotes": 417,
       "bangumiScore": 75,
-      "bangumiVotes": 616,
+      "bangumiVotes": 617,
       "egsScore": 79.17,
       "egsVotes": 30,
       "egsMedian": 79
@@ -6867,7 +6868,7 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 1480,
+      "vndbVotes": 1486,
       "bangumiScore": 74,
       "bangumiVotes": 2558,
       "egsScore": 79.53,
@@ -6903,8 +6904,8 @@
           "bdp"
         ]
       },
-      "vndbScore": 83.4,
-      "vndbVotes": 599,
+      "vndbScore": 83.5,
+      "vndbVotes": 602,
       "bangumiScore": 75,
       "bangumiVotes": 1212,
       "egsScore": 77.51,
@@ -6940,8 +6941,8 @@
           "swi"
         ]
       },
-      "vndbScore": 81.3,
-      "vndbVotes": 624,
+      "vndbScore": 81.2,
+      "vndbVotes": 625,
       "bangumiScore": 63,
       "bangumiVotes": 154,
       "egsScore": 73.8,
@@ -7018,9 +7019,9 @@
         ]
       },
       "vndbScore": 79.2,
-      "vndbVotes": 2321,
+      "vndbVotes": 2322,
       "bangumiScore": 74,
-      "bangumiVotes": 2520,
+      "bangumiVotes": 2522,
       "egsScore": 78.91,
       "egsVotes": 1757,
       "egsMedian": 80
@@ -7056,7 +7057,7 @@
       "vndbScore": 79.3,
       "vndbVotes": 666,
       "bangumiScore": 75,
-      "bangumiVotes": 1562,
+      "bangumiVotes": 1563,
       "egsScore": 80.55,
       "egsVotes": 428,
       "egsMedian": 80
@@ -7168,7 +7169,7 @@
       "vndbScore": 82,
       "vndbVotes": 727,
       "bangumiScore": 73,
-      "bangumiVotes": 1901,
+      "bangumiVotes": 1903,
       "egsScore": 81.8,
       "egsVotes": 429,
       "egsMedian": 82
@@ -7244,7 +7245,7 @@
         ]
       },
       "vndbScore": 80.3,
-      "vndbVotes": 527,
+      "vndbVotes": 528,
       "bangumiScore": 74,
       "bangumiVotes": 1602,
       "egsScore": 78.45,
@@ -7280,7 +7281,7 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 1540,
+      "vndbVotes": 1541,
       "bangumiScore": 72,
       "bangumiVotes": 595,
       "egsScore": 74.19,
@@ -7317,7 +7318,7 @@
         ]
       },
       "vndbScore": 80,
-      "vndbVotes": 1756,
+      "vndbVotes": 1757,
       "bangumiScore": 74,
       "bangumiVotes": 1778,
       "egsScore": 75.03,
@@ -7390,7 +7391,7 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 551,
+      "vndbVotes": 552,
       "bangumiScore": 71,
       "bangumiVotes": 547,
       "egsScore": 77.68,
@@ -7655,9 +7656,9 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 760,
+      "vndbVotes": 763,
       "bangumiScore": 69,
-      "bangumiVotes": 1936,
+      "bangumiVotes": 1939,
       "egsScore": 83.17,
       "egsVotes": 829,
       "egsMedian": 84
@@ -7680,7 +7681,7 @@
         "released": "2014-07-25",
         "year": 2014,
         "image": "https://t.vndb.org/cv/31/101331.jpg",
-        "lengthMinutes": 3510,
+        "lengthMinutes": 3480,
         "genres": [
           "FAVORITE",
           "司田カズヒロ",
@@ -7692,7 +7693,7 @@
         ]
       },
       "vndbScore": 81,
-      "vndbVotes": 534,
+      "vndbVotes": 538,
       "bangumiScore": 71,
       "bangumiVotes": 1180,
       "egsScore": 77.87,
@@ -7728,8 +7729,8 @@
           "swi"
         ]
       },
-      "vndbScore": 80.4,
-      "vndbVotes": 524,
+      "vndbScore": 80.3,
+      "vndbVotes": 526,
       "bangumiScore": 74,
       "bangumiVotes": 3670,
       "egsScore": 82.21,
@@ -7803,7 +7804,7 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 437,
+      "vndbVotes": 438,
       "bangumiScore": 72,
       "bangumiVotes": 1157,
       "egsScore": 76,
@@ -7839,10 +7840,10 @@
           "and"
         ]
       },
-      "vndbScore": 82.1,
-      "vndbVotes": 385,
+      "vndbScore": 82.2,
+      "vndbVotes": 384,
       "bangumiScore": 70,
-      "bangumiVotes": 1020,
+      "bangumiVotes": 1021,
       "egsScore": 81.61,
       "egsVotes": 269,
       "egsMedian": 82
@@ -7901,7 +7902,7 @@
         "released": "2025-07-18",
         "year": 2025,
         "image": "https://t.vndb.org/cv/34/100334.jpg",
-        "lengthMinutes": 1912,
+        "lengthMinutes": 1920,
         "genres": [
           "百合",
           "推理",
@@ -7914,9 +7915,9 @@
         ]
       },
       "vndbScore": 79.8,
-      "vndbVotes": 1476,
+      "vndbVotes": 1481,
       "bangumiScore": 72,
-      "bangumiVotes": 4850,
+      "bangumiVotes": 4856,
       "egsScore": 83.79,
       "egsVotes": 522,
       "egsMedian": 85
@@ -7989,10 +7990,10 @@
           "swi"
         ]
       },
-      "vndbScore": 80,
-      "vndbVotes": 682,
+      "vndbScore": 79.9,
+      "vndbVotes": 683,
       "bangumiScore": 66,
-      "bangumiVotes": 717,
+      "bangumiVotes": 718,
       "egsScore": 81.13,
       "egsVotes": 140,
       "egsMedian": 82
@@ -8026,8 +8027,8 @@
           "swi"
         ]
       },
-      "vndbScore": 78.8,
-      "vndbVotes": 1212,
+      "vndbScore": 78.9,
+      "vndbVotes": 1214,
       "bangumiScore": 64,
       "bangumiVotes": 626,
       "egsScore": 75.69,
@@ -8063,7 +8064,7 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 415,
+      "vndbVotes": 418,
       "bangumiScore": 69,
       "bangumiVotes": 1114,
       "egsScore": 77.62,
