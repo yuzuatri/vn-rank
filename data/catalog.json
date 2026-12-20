@@ -30,9 +30,9 @@
         ]
       },
       "vndbScore": 90.3,
-      "vndbVotes": 1258,
+      "vndbVotes": 1261,
       "bangumiScore": 93,
-      "bangumiVotes": 3727,
+      "bangumiVotes": 3729,
       "egsScore": 93.51,
       "egsVotes": 1171,
       "egsMedian": 99
@@ -65,13 +65,14 @@
           "win",
           "psp",
           "ps3",
-          "psv"
+          "psv",
+          "web"
         ]
       },
       "vndbScore": 90.1,
-      "vndbVotes": 4800,
+      "vndbVotes": 4802,
       "bangumiScore": 90,
-      "bangumiVotes": 7306,
+      "bangumiVotes": 7308,
       "egsScore": 89.57,
       "egsVotes": 2642,
       "egsMedian": 94
@@ -94,7 +95,7 @@
         "released": "2009-10-15",
         "year": 2009,
         "image": "https://t.vndb.org/cv/19/77819.jpg",
-        "lengthMinutes": 2624,
+        "lengthMinutes": 2623,
         "genres": [
           "命运石之门",
           "5pb",
@@ -117,9 +118,9 @@
         ]
       },
       "vndbScore": 90.2,
-      "vndbVotes": 17385,
+      "vndbVotes": 17390,
       "bangumiScore": 89,
-      "bangumiVotes": 8772,
+      "bangumiVotes": 8775,
       "egsScore": 90.59,
       "egsVotes": 506,
       "egsMedian": 93
@@ -159,9 +160,9 @@
         ]
       },
       "vndbScore": 89.9,
-      "vndbVotes": 11582,
+      "vndbVotes": 11584,
       "bangumiScore": 88,
-      "bangumiVotes": 4186,
+      "bangumiVotes": 4191,
       "egsScore": 89.45,
       "egsVotes": 3721,
       "egsMedian": 94
@@ -184,7 +185,7 @@
         "released": "2009-08-15",
         "year": 2009,
         "image": "https://t.vndb.org/cv/64/86264.jpg",
-        "lengthMinutes": 4277,
+        "lengthMinutes": 4276,
         "genres": [
           "竜騎士07",
           "悬疑",
@@ -204,9 +205,9 @@
         ]
       },
       "vndbScore": 90,
-      "vndbVotes": 11330,
+      "vndbVotes": 11334,
       "bangumiScore": 86,
-      "bangumiVotes": 1559,
+      "bangumiVotes": 1560,
       "egsScore": 73.48,
       "egsVotes": 205,
       "egsMedian": 75
@@ -241,10 +242,10 @@
           "swi"
         ]
       },
-      "vndbScore": 90,
-      "vndbVotes": 6478,
+      "vndbScore": 90.1,
+      "vndbVotes": 6482,
       "bangumiScore": 86,
-      "bangumiVotes": 4630,
+      "bangumiVotes": 4632,
       "egsScore": 88.88,
       "egsVotes": 3047,
       "egsMedian": 90
@@ -278,7 +279,7 @@
         ]
       },
       "vndbScore": 86.7,
-      "vndbVotes": 2770,
+      "vndbVotes": 2771,
       "bangumiScore": 88,
       "bangumiVotes": 3301,
       "egsScore": 88.94,
@@ -314,9 +315,9 @@
         ]
       },
       "vndbScore": 88.5,
-      "vndbVotes": 202,
+      "vndbVotes": 203,
       "bangumiScore": 88,
-      "bangumiVotes": 1131,
+      "bangumiVotes": 1133,
       "egsScore": 84.46,
       "egsVotes": 57,
       "egsMedian": 88
@@ -361,9 +362,9 @@
         ]
       },
       "vndbScore": 88.4,
-      "vndbVotes": 8252,
+      "vndbVotes": 8254,
       "bangumiScore": 84,
-      "bangumiVotes": 917,
+      "bangumiVotes": 918,
       "egsScore": 83.41,
       "egsVotes": 386,
       "egsMedian": 85
@@ -411,9 +412,9 @@
         ]
       },
       "vndbScore": 88.7,
-      "vndbVotes": 14318,
+      "vndbVotes": 14325,
       "bangumiScore": 84,
-      "bangumiVotes": 2617,
+      "bangumiVotes": 2619,
       "egsScore": 76.06,
       "egsVotes": 362,
       "egsMedian": 78
@@ -444,11 +445,12 @@
         ],
         "platforms": [
           "win",
-          "and"
+          "and",
+          "web"
         ]
       },
       "vndbScore": 87.4,
-      "vndbVotes": 2748,
+      "vndbVotes": 2753,
       "bangumiScore": 87,
       "bangumiVotes": 6842,
       "egsScore": 88.56,
@@ -494,9 +496,9 @@
         ]
       },
       "vndbScore": 84.5,
-      "vndbVotes": 8888,
+      "vndbVotes": 8891,
       "bangumiScore": 90,
-      "bangumiVotes": 10173,
+      "bangumiVotes": 10176,
       "egsScore": 89.35,
       "egsVotes": 480,
       "egsMedian": 91
@@ -541,9 +543,9 @@
         ]
       },
       "vndbScore": 87.3,
-      "vndbVotes": 11699,
+      "vndbVotes": 11703,
       "bangumiScore": 88,
-      "bangumiVotes": 6589,
+      "bangumiVotes": 6590,
       "egsScore": 87.25,
       "egsVotes": 3303,
       "egsMedian": 90
@@ -649,7 +651,7 @@
         "released": "2010-03-26",
         "year": 2010,
         "image": "https://t.vndb.org/cv/17/90017.jpg",
-        "lengthMinutes": 3105,
+        "lengthMinutes": 3104,
         "genres": [
           "电波",
           "哲学",
@@ -667,9 +669,9 @@
         ]
       },
       "vndbScore": 86.8,
-      "vndbVotes": 12633,
+      "vndbVotes": 12648,
       "bangumiScore": 87,
-      "bangumiVotes": 8701,
+      "bangumiVotes": 8703,
       "egsScore": 86.58,
       "egsVotes": 3312,
       "egsMedian": 90
@@ -709,9 +711,9 @@
         ]
       },
       "vndbScore": 87.8,
-      "vndbVotes": 7977,
+      "vndbVotes": 7985,
       "bangumiScore": 84,
-      "bangumiVotes": 3188,
+      "bangumiVotes": 3190,
       "egsScore": 86.5,
       "egsVotes": 474,
       "egsMedian": 89
@@ -746,9 +748,9 @@
         ]
       },
       "vndbScore": 86.5,
-      "vndbVotes": 2038,
+      "vndbVotes": 2039,
       "bangumiScore": 86,
-      "bangumiVotes": 4009,
+      "bangumiVotes": 4011,
       "egsScore": 88.63,
       "egsVotes": 1050,
       "egsMedian": 90
@@ -792,7 +794,7 @@
         ]
       },
       "vndbScore": 85.6,
-      "vndbVotes": 6695,
+      "vndbVotes": 6696,
       "bangumiScore": 88,
       "bangumiVotes": 4392,
       "egsScore": 84.47,
@@ -831,13 +833,53 @@
           "ps2"
         ]
       },
-      "vndbScore": 82.6,
-      "vndbVotes": 3354,
+      "vndbScore": 82.7,
+      "vndbVotes": 3356,
       "bangumiScore": 89,
-      "bangumiVotes": 4846,
+      "bangumiVotes": 4849,
       "egsScore": 79.98,
       "egsVotes": 255,
       "egsMedian": 80
+    },
+    {
+      "name": "鬼畜王ランス",
+      "vndbId": "v2045",
+      "bangumiId": "11158",
+      "egsId": "204",
+      "metadata": {
+        "titles": {
+          "en": "Kichikuou Rance",
+          "zh": "鬼畜王兰斯",
+          "ja": "鬼畜王ランス"
+        },
+        "descriptions": {
+          "en": "This game is not considered part of the official Rance universe timeline, forking off after the events of Rance 4.2, as a \"What if\" episode. However, many characters and ideas featured in later Rance games originated in Kichikuou Rance. The game begins at the start of LP0003. The warrior Rance, accompanied as always by his faithful slave Sill Plain, has been living as the leader of a group of bandits in northern Helman after killing their previous leader as part of a job given to him by the Keith Guild. While Rance greatly enjoys the raping and pillaging that comes with being a bandit leader, the guilt-ridden Sill believes that he is in danger of losing what remains of his conscience and genuinely becoming a villain. After attacking the city of Golak, Rance's group alerts the attention of Ruberan Tser, commander of the Helman volunteer army, who launches a counterstrike on them during their second attempt at pillaging the city. Unable to fight against a genuine army, the bandits are quickly destroyed, Sill is captured by the Helman Army and Rance is forced to flee for his life. Rance evades the Helman army for several days, with both his equipment and health steadily declining all the while, before he finally passes out from fatigue along the Leazas/Helman border. He is found on the verge of death by Kentou Kanami, the personal ninja of Leazas' queen and Rance's longtime admirer Lia Parapara Leazas, who brings him to Leazas castle. After three days of recovery, Rance finally regains consciousness and, completely humiliated by his defeat at Helman's hands and desperate to re",
+          "zh": "兰斯系列的外传性质作品，剧情上与5D之后的作品互为平行世界。 兰斯和希露在冒险旅途中加入了赫尔曼东北部山区的一个盗贼团，并成为头领，带领属下侵袭周边城镇，掠夺财富和美女。不料赫尔曼派出了数千人的警备团围剿山贼，盗贼团全灭，混乱中希露被抓，兰斯侥幸逃生。为了利用利萨斯军的力量征服赫尔曼（“顺便”救出奴隶希露），兰斯选择接受莉亚求婚，成为了利萨斯新任国王。 ALICESOFT地域压制型SLG的开山作"
+        },
+        "released": "1996-12-19",
+        "year": 1996,
+        "image": "https://t.vndb.org/cv/51/91051.jpg",
+        "lengthMinutes": 2269,
+        "genres": [
+          "兰斯",
+          "alicesoft",
+          "SLG"
+        ],
+        "platforms": [
+          "win",
+          "lin",
+          "gba",
+          "drc",
+          "web"
+        ]
+      },
+      "vndbScore": 83.8,
+      "vndbVotes": 1132,
+      "bangumiScore": 84,
+      "bangumiVotes": 498,
+      "egsScore": 87.3,
+      "egsVotes": 1567,
+      "egsMedian": 90
     },
     {
       "name": "月姫 -A piece of blue glass moon-",
@@ -875,52 +917,12 @@
         ]
       },
       "vndbScore": 88.2,
-      "vndbVotes": 3174,
+      "vndbVotes": 3175,
       "bangumiScore": 82,
-      "bangumiVotes": 2050,
+      "bangumiVotes": 2052,
       "egsScore": 87.04,
       "egsVotes": 334,
       "egsMedian": 87
-    },
-    {
-      "name": "鬼畜王ランス",
-      "vndbId": "v2045",
-      "bangumiId": "11158",
-      "egsId": "204",
-      "metadata": {
-        "titles": {
-          "en": "Kichikuou Rance",
-          "zh": "鬼畜王兰斯",
-          "ja": "鬼畜王ランス"
-        },
-        "descriptions": {
-          "en": "This game is not considered part of the official Rance universe timeline, forking off after the events of Rance 4.2, as a \"What if\" episode. However, many characters and ideas featured in later Rance games originated in Kichikuou Rance. The game begins at the start of LP0003. The warrior Rance, accompanied as always by his faithful slave Sill Plain, has been living as the leader of a group of bandits in northern Helman after killing their previous leader as part of a job given to him by the Keith Guild. While Rance greatly enjoys the raping and pillaging that comes with being a bandit leader, the guilt-ridden Sill believes that he is in danger of losing what remains of his conscience and genuinely becoming a villain. After attacking the city of Golak, Rance's group alerts the attention of Ruberan Tser, commander of the Helman volunteer army, who launches a counterstrike on them during their second attempt at pillaging the city. Unable to fight against a genuine army, the bandits are quickly destroyed, Sill is captured by the Helman Army and Rance is forced to flee for his life. Rance evades the Helman army for several days, with both his equipment and health steadily declining all the while, before he finally passes out from fatigue along the Leazas/Helman border. He is found on the verge of death by Kentou Kanami, the personal ninja of Leazas' queen and Rance's longtime admirer Lia Parapara Leazas, who brings him to Leazas castle. After three days of recovery, Rance finally regains consciousness and, completely humiliated by his defeat at Helman's hands and desperate to re",
-          "zh": "兰斯系列的外传性质作品，剧情上与5D之后的作品互为平行世界。 兰斯和希露在冒险旅途中加入了赫尔曼东北部山区的一个盗贼团，并成为头领，带领属下侵袭周边城镇，掠夺财富和美女。不料赫尔曼派出了数千人的警备团围剿山贼，盗贼团全灭，混乱中希露被抓，兰斯侥幸逃生。为了利用利萨斯军的力量征服赫尔曼（“顺便”救出奴隶希露），兰斯选择接受莉亚求婚，成为了利萨斯新任国王。 ALICESOFT地域压制型SLG的开山作"
-        },
-        "released": "1996-12-19",
-        "year": 1996,
-        "image": "https://t.vndb.org/cv/51/91051.jpg",
-        "lengthMinutes": 2269,
-        "genres": [
-          "兰斯",
-          "alicesoft",
-          "SLG"
-        ],
-        "platforms": [
-          "win",
-          "lin",
-          "gba",
-          "drc",
-          "web"
-        ]
-      },
-      "vndbScore": 83.7,
-      "vndbVotes": 1131,
-      "bangumiScore": 84,
-      "bangumiVotes": 498,
-      "egsScore": 87.3,
-      "egsVotes": 1567,
-      "egsMedian": 90
     },
     {
       "name": "Fate/stay night",
@@ -962,9 +964,9 @@
         ]
       },
       "vndbScore": 86.3,
-      "vndbVotes": 19651,
+      "vndbVotes": 19662,
       "bangumiScore": 83,
-      "bangumiVotes": 5638,
+      "bangumiVotes": 5639,
       "egsScore": 86.88,
       "egsVotes": 4885,
       "egsMedian": 90
@@ -1002,9 +1004,9 @@
         ]
       },
       "vndbScore": 86.2,
-      "vndbVotes": 5924,
+      "vndbVotes": 5931,
       "bangumiScore": 86,
-      "bangumiVotes": 7361,
+      "bangumiVotes": 7363,
       "egsScore": 82.11,
       "egsVotes": 1099,
       "egsMedian": 85
@@ -1051,7 +1053,7 @@
         ]
       },
       "vndbScore": 86.2,
-      "vndbVotes": 11665,
+      "vndbVotes": 11668,
       "bangumiScore": 83,
       "bangumiVotes": 1331,
       "egsScore": 83.96,
@@ -1093,9 +1095,9 @@
         ]
       },
       "vndbScore": 86.4,
-      "vndbVotes": 9456,
+      "vndbVotes": 9460,
       "bangumiScore": 85,
-      "bangumiVotes": 2904,
+      "bangumiVotes": 2903,
       "egsScore": 83.02,
       "egsVotes": 1778,
       "egsMedian": 85
@@ -1118,7 +1120,7 @@
         "released": "2011-03-30",
         "year": 2011,
         "image": "https://t.vndb.org/cv/73/129173.jpg",
-        "lengthMinutes": 3554,
+        "lengthMinutes": 3600,
         "genres": [
           "BL",
           "PILSLASH",
@@ -1168,9 +1170,47 @@
         ]
       },
       "vndbScore": 87.1,
-      "vndbVotes": 758,
+      "vndbVotes": 760,
       "bangumiScore": 83,
       "bangumiVotes": 544
+    },
+    {
+      "name": "もんむす・くえすと！　ぱらどっくすRPG中章",
+      "vndbId": "v21267",
+      "bangumiId": "222896",
+      "egsId": "25414",
+      "metadata": {
+        "titles": {
+          "en": "Monmusu Quest! Paradox RPG Chuushou",
+          "zh": "勇者大战魔物娘RPG 中章",
+          "ja": "もんむす・くえすと！　ぱらどっくすRPG中章"
+        },
+        "descriptions": {
+          "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... Monmusu Quest! Is! Back! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 200 enemy monsters in Part Two alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [From English DLsite]",
+          "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 勇者ルカの冒険は、ついに佳境を迎える! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・中章の総モンスター数は200体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※前章のセーブデータを引き継ぎ可能 また、中章のみでもプレイ可能です"
+        },
+        "released": "2017-06-23",
+        "year": 2017,
+        "image": "https://t.vndb.org/cv/73/79673.jpg",
+        "lengthMinutes": 2742,
+        "genres": [
+          "RPG",
+          "魔物娘",
+          "同人"
+        ],
+        "platforms": [
+          "win",
+          "and",
+          "web"
+        ]
+      },
+      "vndbScore": 86,
+      "vndbVotes": 432,
+      "bangumiScore": 80,
+      "bangumiVotes": 101,
+      "egsScore": 86.78,
+      "egsVotes": 93,
+      "egsMedian": 88
     },
     {
       "name": "ファタモルガーナの館 -Another Episodes-",
@@ -1205,50 +1245,12 @@
         ]
       },
       "vndbScore": 85.5,
-      "vndbVotes": 2814,
+      "vndbVotes": 2815,
       "bangumiScore": 85,
-      "bangumiVotes": 1493,
+      "bangumiVotes": 1494,
       "egsScore": 82.85,
       "egsVotes": 147,
       "egsMedian": 85
-    },
-    {
-      "name": "もんむす・くえすと！　ぱらどっくすRPG中章",
-      "vndbId": "v21267",
-      "bangumiId": "222896",
-      "egsId": "25414",
-      "metadata": {
-        "titles": {
-          "en": "Monmusu Quest! Paradox RPG Chuushou",
-          "zh": "勇者大战魔物娘RPG 中章",
-          "ja": "もんむす・くえすと！　ぱらどっくすRPG中章"
-        },
-        "descriptions": {
-          "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... Monmusu Quest! Is! Back! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 200 enemy monsters in Part Two alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [From English DLsite]",
-          "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 勇者ルカの冒険は、ついに佳境を迎える! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・中章の総モンスター数は200体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※前章のセーブデータを引き継ぎ可能 また、中章のみでもプレイ可能です"
-        },
-        "released": "2017-06-23",
-        "year": 2017,
-        "image": "https://t.vndb.org/cv/73/79673.jpg",
-        "lengthMinutes": 2742,
-        "genres": [
-          "RPG",
-          "魔物娘",
-          "同人"
-        ],
-        "platforms": [
-          "win",
-          "and",
-          "web"
-        ]
-      },
-      "vndbScore": 85.9,
-      "vndbVotes": 432,
-      "bangumiScore": 80,
-      "bangumiVotes": 101,
-      "egsScore": 86.78,
-      "egsVotes": 93,
-      "egsMedian": 88
     },
     {
       "name": "BLACK SHEEP TOWN",
@@ -1281,7 +1283,7 @@
       "vndbScore": 86.3,
       "vndbVotes": 244,
       "bangumiScore": 83,
-      "bangumiVotes": 506,
+      "bangumiVotes": 507,
       "egsScore": 87.43,
       "egsVotes": 244,
       "egsMedian": 88
@@ -1357,9 +1359,9 @@
         ]
       },
       "vndbScore": 88.5,
-      "vndbVotes": 448,
+      "vndbVotes": 449,
       "bangumiScore": 63,
-      "bangumiVotes": 76,
+      "bangumiVotes": 77,
       "egsScore": 86.24,
       "egsVotes": 66,
       "egsMedian": 88
@@ -1433,9 +1435,9 @@
         ]
       },
       "vndbScore": 83.6,
-      "vndbVotes": 6141,
+      "vndbVotes": 6144,
       "bangumiScore": 82,
-      "bangumiVotes": 2920,
+      "bangumiVotes": 2922,
       "egsScore": 88.2,
       "egsVotes": 3194,
       "egsMedian": 90
@@ -1458,7 +1460,7 @@
         "released": "2011-06-24",
         "year": 2011,
         "image": "https://t.vndb.org/cv/05/75905.jpg",
-        "lengthMinutes": 4663,
+        "lengthMinutes": 4666,
         "genres": [
           "key",
           "田中ロミオ",
@@ -1474,7 +1476,7 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 8573,
+      "vndbVotes": 8574,
       "bangumiScore": 86,
       "bangumiVotes": 5450,
       "egsScore": 80.24,
@@ -1510,7 +1512,7 @@
         ]
       },
       "vndbScore": 85.8,
-      "vndbVotes": 1591,
+      "vndbVotes": 1594,
       "bangumiScore": 65,
       "bangumiVotes": 87,
       "egsScore": 82.61,
@@ -1546,7 +1548,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 3244,
+      "vndbVotes": 3245,
       "bangumiScore": 84,
       "bangumiVotes": 3227,
       "egsScore": 87.56,
@@ -1584,9 +1586,9 @@
         ]
       },
       "vndbScore": 87,
-      "vndbVotes": 1183,
+      "vndbVotes": 1185,
       "bangumiScore": 81,
-      "bangumiVotes": 3613,
+      "bangumiVotes": 3614,
       "egsScore": 89.27,
       "egsVotes": 1419,
       "egsMedian": 92
@@ -1626,9 +1628,9 @@
         ]
       },
       "vndbScore": 83.7,
-      "vndbVotes": 1759,
+      "vndbVotes": 1760,
       "bangumiScore": 85,
-      "bangumiVotes": 3264,
+      "bangumiVotes": 3266,
       "egsScore": 84.04,
       "egsVotes": 23,
       "egsMedian": 85
@@ -1708,9 +1710,9 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 3218,
+      "vndbVotes": 3220,
       "bangumiScore": 83,
-      "bangumiVotes": 8317,
+      "bangumiVotes": 8319,
       "egsScore": 86.42,
       "egsVotes": 3673,
       "egsMedian": 88
@@ -1749,7 +1751,7 @@
       "vndbScore": 85.7,
       "vndbVotes": 706,
       "bangumiScore": 83,
-      "bangumiVotes": 1167,
+      "bangumiVotes": 1168,
       "egsScore": 84.27,
       "egsVotes": 2909,
       "egsMedian": 86
@@ -1779,13 +1781,14 @@
           "悬疑"
         ],
         "platforms": [
-          "win"
+          "win",
+          "and"
         ]
       },
       "vndbScore": 84.5,
-      "vndbVotes": 1738,
+      "vndbVotes": 1742,
       "bangumiScore": 81,
-      "bangumiVotes": 1924,
+      "bangumiVotes": 1925,
       "egsScore": 88.95,
       "egsVotes": 698,
       "egsMedian": 90
@@ -1823,7 +1826,7 @@
         ]
       },
       "vndbScore": 85.6,
-      "vndbVotes": 922,
+      "vndbVotes": 923,
       "bangumiScore": 82,
       "bangumiVotes": 2811,
       "egsScore": 86.4,
@@ -1867,7 +1870,7 @@
       "vndbScore": 85,
       "vndbVotes": 1987,
       "bangumiScore": 82,
-      "bangumiVotes": 1034,
+      "bangumiVotes": 1036,
       "egsScore": 85.07,
       "egsVotes": 29,
       "egsMedian": 85
@@ -1905,7 +1908,7 @@
       "vndbScore": 81.4,
       "vndbVotes": 2468,
       "bangumiScore": 85,
-      "bangumiVotes": 3120,
+      "bangumiVotes": 3121,
       "egsScore": 86.62,
       "egsVotes": 671,
       "egsMedian": 88
@@ -1949,7 +1952,7 @@
       "vndbScore": 83.6,
       "vndbVotes": 5327,
       "bangumiScore": 84,
-      "bangumiVotes": 4773,
+      "bangumiVotes": 4774,
       "egsScore": 85.21,
       "egsVotes": 28,
       "egsMedian": 90
@@ -1984,9 +1987,9 @@
         ]
       },
       "vndbScore": 83.5,
-      "vndbVotes": 1697,
+      "vndbVotes": 1698,
       "bangumiScore": 81,
-      "bangumiVotes": 2868,
+      "bangumiVotes": 2869,
       "egsScore": 87.66,
       "egsVotes": 1448,
       "egsMedian": 89
@@ -2046,7 +2049,7 @@
         },
         "released": "2018-06-29",
         "year": 2018,
-        "image": "https://t.vndb.org/cv/30/85430.jpg",
+        "image": "https://t.vndb.org/cv/08/75908.jpg",
         "lengthMinutes": 3268,
         "genres": [
           "key",
@@ -2062,9 +2065,9 @@
         ]
       },
       "vndbScore": 84.6,
-      "vndbVotes": 4905,
+      "vndbVotes": 4910,
       "bangumiScore": 82,
-      "bangumiVotes": 5982,
+      "bangumiVotes": 5983,
       "egsScore": 85.84,
       "egsVotes": 1275,
       "egsMedian": 86
@@ -2136,7 +2139,7 @@
         ]
       },
       "vndbScore": 84.5,
-      "vndbVotes": 1194,
+      "vndbVotes": 1195,
       "bangumiScore": 79,
       "bangumiVotes": 226,
       "egsScore": 79.6,
@@ -2176,7 +2179,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 6943,
+      "vndbVotes": 6945,
       "bangumiScore": 81,
       "bangumiVotes": 3419,
       "egsScore": 85.93,
@@ -2225,9 +2228,9 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 4950,
+      "vndbVotes": 4952,
       "bangumiScore": 85,
-      "bangumiVotes": 4406,
+      "bangumiVotes": 4410,
       "egsScore": 85.5,
       "egsVotes": 4624,
       "egsMedian": 90
@@ -2264,7 +2267,7 @@
       "vndbScore": 84.9,
       "vndbVotes": 2000,
       "bangumiScore": 82,
-      "bangumiVotes": 3191,
+      "bangumiVotes": 3194,
       "egsScore": 83.54,
       "egsVotes": 1025,
       "egsMedian": 85
@@ -2301,7 +2304,7 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 964,
+      "vndbVotes": 965,
       "bangumiScore": 84,
       "bangumiVotes": 972,
       "egsScore": 84.96,
@@ -2375,7 +2378,7 @@
       "vndbScore": 83.4,
       "vndbVotes": 1540,
       "bangumiScore": 82,
-      "bangumiVotes": 2316,
+      "bangumiVotes": 2318,
       "egsScore": 83.83,
       "egsVotes": 1157,
       "egsMedian": 85
@@ -2413,7 +2416,7 @@
         ]
       },
       "vndbScore": 83.4,
-      "vndbVotes": 13064,
+      "vndbVotes": 13069,
       "bangumiScore": 77,
       "bangumiVotes": 1556,
       "egsScore": 83.22,
@@ -2450,7 +2453,7 @@
         ]
       },
       "vndbScore": 83.4,
-      "vndbVotes": 9585,
+      "vndbVotes": 9586,
       "bangumiScore": 79,
       "bangumiVotes": 668,
       "egsScore": 81.73,
@@ -2487,9 +2490,9 @@
         ]
       },
       "vndbScore": 84.7,
-      "vndbVotes": 2345,
+      "vndbVotes": 2347,
       "bangumiScore": 74,
-      "bangumiVotes": 1908,
+      "bangumiVotes": 1909,
       "egsScore": 87.97,
       "egsVotes": 1503,
       "egsMedian": 90
@@ -2526,7 +2529,7 @@
       "vndbScore": 81.1,
       "vndbVotes": 1031,
       "bangumiScore": 84,
-      "bangumiVotes": 1438,
+      "bangumiVotes": 1439,
       "egsScore": 79.57,
       "egsVotes": 95,
       "egsMedian": 80
@@ -2566,7 +2569,7 @@
         ]
       },
       "vndbScore": 79,
-      "vndbVotes": 949,
+      "vndbVotes": 950,
       "bangumiScore": 81,
       "bangumiVotes": 1219,
       "egsScore": 85.17,
@@ -2605,7 +2608,7 @@
         ]
       },
       "vndbScore": 83.1,
-      "vndbVotes": 653,
+      "vndbVotes": 654,
       "bangumiScore": 78,
       "bangumiVotes": 131,
       "egsScore": 82.44,
@@ -2648,9 +2651,9 @@
         ]
       },
       "vndbScore": 82.8,
-      "vndbVotes": 9232,
+      "vndbVotes": 9235,
       "bangumiScore": 80,
-      "bangumiVotes": 2491,
+      "bangumiVotes": 2493,
       "egsScore": 80.38,
       "egsVotes": 124,
       "egsMedian": 80
@@ -2769,12 +2772,49 @@
         ]
       },
       "vndbScore": 81.7,
-      "vndbVotes": 11840,
+      "vndbVotes": 11846,
       "bangumiScore": 82,
       "bangumiVotes": 2631,
       "egsScore": 83.75,
       "egsVotes": 2384,
       "egsMedian": 85
+    },
+    {
+      "name": "最果てのイマ",
+      "vndbId": "v1278",
+      "bangumiId": "7978",
+      "egsId": "4883",
+      "metadata": {
+        "titles": {
+          "en": "Saihate no Ima",
+          "zh": "最尽头的现在",
+          "ja": "最果てのイマ"
+        },
+        "descriptions": {
+          "en": "This game tells the story of seven long-time friends. How they grew closer or further apart as they got older. The story is presented using a blog-like interface. The protagonist, Atemiya Shinobu, who was raised at a certain facility since a young age, had no one around him that could be called a \"friend\". Being that way, the first thing he started doing after leaving the facility with his sister - Chidori - was to find and make friends. Benio Azusa, a tomboyish girl who lived nearby. Hondou Sayaka, a quiet yet sharp-tongued girl who was in charge of raising the pets at school just like him. Tsukamoto Youko and Itsuki, a pair of siblings who belonged to a prestigious family around the area. Higuchi Shouji, a boy he knew by being attracted to the similarities they both share. Izuki Fueko, a girl he met by chance. Together with Shinobu, they were a group of seven. Just like that, each and every one of them, who had never experienced the joy of having friends, was able to meet each other and become companions. The story begins in a quiet town colored by dusk. Around the seven friends, there were understanding, empathy, conflict, and what's more, the fleeting love of adolescence. It was a friendship that could last forever. Such a simple happiness should have... lasted forever. That was until the \"enemy\" appeared. The \"enemy\" had disturbed the peaceful relationship of the seven people. Shinobu could not forgive that. He could not forgive the one that injures his companions, nor could he forgive the one that hurts another one's hearts. And when he realized all that, the world th",
+          "zh": "他们，向来是七个人—— 主角「贵宫忍」自幼在孤儿院长大，不曾有过朋友。因此，当他与姐姐「千鸟」一同离开那里时，最先想做的便是结交伙伴。 于是，他的身边聚齐了这样一群人： 有些男孩子气的邻家少女「红绪梓」； 同为饲养委员、寡言少语但言辞犀利的「本堂沙也加」； 当地名门「塚本」家的兄妹，「塚本斋」与「塚本叶子」； 因志同道合而相识的「樋口章二」； 以及，因一次偶然的邂逅而走近的「伊月笛子」。 连同忍在内，一共七人。 这群同样缺少朋友的人，从相识到成为伙伴，不知不觉已过数年。 故事的序幕，就在这座染上暮色的静谧小城中缓缓拉开。 七人之间，有理解与共鸣，亦有排斥与冲突。其间交织着青春期朦胧的爱恋，以及仿佛能持续到永远的友情。他们本以为，能永远沉浸在这微醺般的幸福之中。 ——直到「敌人」现身的那一刻。 「敌人」的出现，搅乱了七人的羁绊。 忍，绝不容忍。他绝不容忍伤害伙伴之物，更不愿容忍践踏心灵之物。 当这份决心萌生之时，环绕着忍他们的世界亦随之改变。一个本应存在于此的崭新世界……「圣域」……就此开启。 这，便是这样一个描绘“心”的故事。 一个描绘“心”之尽头究竟为何物的，故事—— 彼らはいつも七人だった――― 幼い頃、とある施設で育った主人公「貴宮忍」には、友達と呼べるものはいなかった。そんな忍が、姉の「千鳥」と共に施設を出て最初にしたことは、友達を作ること。近所に住むボーイッシュな少女「紅緒あずさ」。同じ飼育委員となった、寡黙であり辛辣でもある「本堂沙也加」。地域でも有名な一族に属している兄妹「塚本斎」と「葉子」。似た者同士といった感じで惹かれ合った「樋口章二」。そして、偶然の出会いから近付いた「伊月笛子」。 彼らと忍、合わせて７人。 共に友人に恵まれなかった面々が、知り合い、仲間となり、早数年。 物語は、黄昏に彩られた静かな街で幕を開けた。７人の間で繰り広げられる理解と共感、反発と衝突。そして、思春期の淡い恋愛感情。永遠に続く友情。そんなまどろみのような幸せの中に、ずっといられる―――はずだった。 ―――『敵』がその姿を現すまでは。 ７人の輪を掻き乱す『敵』。忍は、それを許さない。仲間を傷つけるものを許さない。心を傷つけるモノを許したくない。それに気付いたとき、忍たちを取り巻く世界が変わる。そこにあるべき新たな世界……聖域……に辿り着く。これは、そんな。心を描く物語。心の果てにあるものを描く、物語―――"
+        },
+        "released": "2005-08-12",
+        "year": 2005,
+        "image": "https://t.vndb.org/cv/16/95716.jpg",
+        "lengthMinutes": 2720,
+        "genres": [
+          "田中ロミオ",
+          "哲学",
+          "科幻"
+        ],
+        "platforms": [
+          "win",
+          "psp"
+        ]
+      },
+      "vndbScore": 85.9,
+      "vndbVotes": 359,
+      "bangumiScore": 83,
+      "bangumiVotes": 673,
+      "egsScore": 80.41,
+      "egsVotes": 757,
+      "egsMedian": 82
     },
     {
       "name": "G線上の魔王",
@@ -2808,49 +2848,12 @@
         ]
       },
       "vndbScore": 82,
-      "vndbVotes": 12230,
+      "vndbVotes": 12232,
       "bangumiScore": 78,
-      "bangumiVotes": 4663,
+      "bangumiVotes": 4664,
       "egsScore": 84.69,
       "egsVotes": 5325,
       "egsMedian": 86
-    },
-    {
-      "name": "最果てのイマ",
-      "vndbId": "v1278",
-      "bangumiId": "7978",
-      "egsId": "4883",
-      "metadata": {
-        "titles": {
-          "en": "Saihate no Ima",
-          "zh": "最尽头的现在",
-          "ja": "最果てのイマ"
-        },
-        "descriptions": {
-          "en": "This game tells the story of seven long-time friends. How they grew closer or further apart as they got older. The story is presented using a blog-like interface. The protagonist, Atemiya Shinobu, who was raised at a certain facility since a young age, had no one around him that could be called a \"friend\". Being that way, the first thing he started doing after leaving the facility with his sister - Chidori - was to find and make friends. Benio Azusa, a tomboyish girl who lived nearby. Hondou Sayaka, a quiet yet sharp-tongued girl who was in charge of raising the pets at school just like him. Tsukamoto Youko and Itsuki, a pair of siblings who belonged to a prestigious family around the area. Higuchi Shouji, a boy he knew by being attracted to the similarities they both share. Izuki Fueko, a girl he met by chance. Together with Shinobu, they were a group of seven. Just like that, each and every one of them, who had never experienced the joy of having friends, was able to meet each other and become companions. The story begins in a quiet town colored by dusk. Around the seven friends, there were understanding, empathy, conflict, and what's more, the fleeting love of adolescence. It was a friendship that could last forever. Such a simple happiness should have... lasted forever. That was until the \"enemy\" appeared. The \"enemy\" had disturbed the peaceful relationship of the seven people. Shinobu could not forgive that. He could not forgive the one that injures his companions, nor could he forgive the one that hurts another one's hearts. And when he realized all that, the world th",
-          "zh": "他们，向来是七个人—— 主角「贵宫忍」自幼在孤儿院长大，不曾有过朋友。因此，当他与姐姐「千鸟」一同离开那里时，最先想做的便是结交伙伴。 于是，他的身边聚齐了这样一群人： 有些男孩子气的邻家少女「红绪梓」； 同为饲养委员、寡言少语但言辞犀利的「本堂沙也加」； 当地名门「塚本」家的兄妹，「塚本斋」与「塚本叶子」； 因志同道合而相识的「樋口章二」； 以及，因一次偶然的邂逅而走近的「伊月笛子」。 连同忍在内，一共七人。 这群同样缺少朋友的人，从相识到成为伙伴，不知不觉已过数年。 故事的序幕，就在这座染上暮色的静谧小城中缓缓拉开。 七人之间，有理解与共鸣，亦有排斥与冲突。其间交织着青春期朦胧的爱恋，以及仿佛能持续到永远的友情。他们本以为，能永远沉浸在这微醺般的幸福之中。 ——直到「敌人」现身的那一刻。 「敌人」的出现，搅乱了七人的羁绊。 忍，绝不容忍。他绝不容忍伤害伙伴之物，更不愿容忍践踏心灵之物。 当这份决心萌生之时，环绕着忍他们的世界亦随之改变。一个本应存在于此的崭新世界……「圣域」……就此开启。 这，便是这样一个描绘“心”的故事。 一个描绘“心”之尽头究竟为何物的，故事—— 彼らはいつも七人だった――― 幼い頃、とある施設で育った主人公「貴宮忍」には、友達と呼べるものはいなかった。そんな忍が、姉の「千鳥」と共に施設を出て最初にしたことは、友達を作ること。近所に住むボーイッシュな少女「紅緒あずさ」。同じ飼育委員となった、寡黙であり辛辣でもある「本堂沙也加」。地域でも有名な一族に属している兄妹「塚本斎」と「葉子」。似た者同士といった感じで惹かれ合った「樋口章二」。そして、偶然の出会いから近付いた「伊月笛子」。 彼らと忍、合わせて７人。 共に友人に恵まれなかった面々が、知り合い、仲間となり、早数年。 物語は、黄昏に彩られた静かな街で幕を開けた。７人の間で繰り広げられる理解と共感、反発と衝突。そして、思春期の淡い恋愛感情。永遠に続く友情。そんなまどろみのような幸せの中に、ずっといられる―――はずだった。 ―――『敵』がその姿を現すまでは。 ７人の輪を掻き乱す『敵』。忍は、それを許さない。仲間を傷つけるものを許さない。心を傷つけるモノを許したくない。それに気付いたとき、忍たちを取り巻く世界が変わる。そこにあるべき新たな世界……聖域……に辿り着く。これは、そんな。心を描く物語。心の果てにあるものを描く、物語―――"
-        },
-        "released": "2005-08-12",
-        "year": 2005,
-        "image": "https://t.vndb.org/cv/16/95716.jpg",
-        "lengthMinutes": 2720,
-        "genres": [
-          "田中ロミオ",
-          "哲学",
-          "科幻"
-        ],
-        "platforms": [
-          "win",
-          "psp"
-        ]
-      },
-      "vndbScore": 85.8,
-      "vndbVotes": 359,
-      "bangumiScore": 83,
-      "bangumiVotes": 671,
-      "egsScore": 80.41,
-      "egsVotes": 757,
-      "egsMedian": 82
     },
     {
       "name": "ときめきメモリアル Girl's Side 3rd Story",
@@ -2921,7 +2924,7 @@
       "vndbScore": 78.8,
       "vndbVotes": 192,
       "bangumiScore": 87,
-      "bangumiVotes": 1813,
+      "bangumiVotes": 1817,
       "egsScore": 76.67,
       "egsVotes": 1027,
       "egsMedian": 80
@@ -2958,7 +2961,7 @@
         ]
       },
       "vndbScore": 85.3,
-      "vndbVotes": 3740,
+      "vndbVotes": 3741,
       "bangumiScore": 77,
       "bangumiVotes": 4417,
       "egsScore": 85.72,
@@ -3083,9 +3086,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 13601,
+      "vndbVotes": 13610,
       "bangumiScore": 85,
-      "bangumiVotes": 5204,
+      "bangumiVotes": 5206,
       "egsScore": 83.47,
       "egsVotes": 291,
       "egsMedian": 85
@@ -3127,7 +3130,7 @@
       "vndbScore": 74.4,
       "vndbVotes": 1744,
       "bangumiScore": 83,
-      "bangumiVotes": 2362,
+      "bangumiVotes": 2365,
       "egsScore": 85.71,
       "egsVotes": 1877,
       "egsMedian": 88
@@ -3165,7 +3168,7 @@
       "vndbScore": 86.7,
       "vndbVotes": 416,
       "bangumiScore": 79,
-      "bangumiVotes": 1352,
+      "bangumiVotes": 1351,
       "egsScore": 85.77,
       "egsVotes": 319,
       "egsMedian": 87
@@ -3244,7 +3247,7 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 867,
+      "vndbVotes": 868,
       "bangumiScore": 81,
       "bangumiVotes": 1053,
       "egsScore": 82.22,
@@ -3285,9 +3288,9 @@
         ]
       },
       "vndbScore": 82.1,
-      "vndbVotes": 6094,
+      "vndbVotes": 6096,
       "bangumiScore": 80,
-      "bangumiVotes": 1249,
+      "bangumiVotes": 1250,
       "egsScore": 82.59,
       "egsVotes": 54,
       "egsMedian": 84
@@ -3365,7 +3368,7 @@
       "vndbScore": 81.6,
       "vndbVotes": 658,
       "bangumiScore": 79,
-      "bangumiVotes": 3202,
+      "bangumiVotes": 3203,
       "egsScore": 84.78,
       "egsVotes": 1762,
       "egsMedian": 85
@@ -3398,11 +3401,12 @@
           "win",
           "lin",
           "mac",
+          "and",
           "psv"
         ]
       },
       "vndbScore": 84.9,
-      "vndbVotes": 3919,
+      "vndbVotes": 3924,
       "bangumiScore": 74,
       "bangumiVotes": 2281,
       "egsScore": 85.32,
@@ -3449,9 +3453,9 @@
         ]
       },
       "vndbScore": 78.1,
-      "vndbVotes": 3068,
+      "vndbVotes": 3072,
       "bangumiScore": 83,
-      "bangumiVotes": 2745,
+      "bangumiVotes": 2744,
       "egsScore": 82.98,
       "egsVotes": 3240,
       "egsMedian": 85
@@ -3487,9 +3491,9 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 586,
+      "vndbVotes": 587,
       "bangumiScore": 78,
-      "bangumiVotes": 2118,
+      "bangumiVotes": 2120,
       "egsScore": 86.99,
       "egsVotes": 848,
       "egsMedian": 88
@@ -3530,47 +3534,12 @@
         ]
       },
       "vndbScore": 81.9,
-      "vndbVotes": 361,
+      "vndbVotes": 362,
       "bangumiScore": 81,
       "bangumiVotes": 373,
       "egsScore": 82.32,
       "egsVotes": 78,
       "egsMedian": 83
-    },
-    {
-      "name": "ものべの -happy end-",
-      "vndbId": "v12392",
-      "egsId": "18799",
-      "metadata": {
-        "titles": {
-          "en": "Monobeno -Happy End-",
-          "zh": "茂伸奇谈-Happy End-",
-          "ja": "ものべの -happy end-"
-        },
-        "descriptions": {
-          "en": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's",
-          "zh": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's"
-        },
-        "released": "2013-10-25",
-        "year": 2013,
-        "image": "https://t.vndb.org/cv/19/111619.jpg",
-        "lengthMinutes": 4303,
-        "genres": [
-          "Visual novel"
-        ],
-        "platforms": [
-          "win",
-          "psv",
-          "web"
-        ]
-      },
-      "vndbScore": 83.6,
-      "vndbVotes": 421,
-      "bangumiScore": null,
-      "bangumiVotes": null,
-      "egsScore": 79.72,
-      "egsVotes": 352,
-      "egsMedian": 80
     },
     {
       "name": "逆転裁判",
@@ -3612,7 +3581,7 @@
         ]
       },
       "vndbScore": 80.7,
-      "vndbVotes": 9677,
+      "vndbVotes": 9679,
       "bangumiScore": 83,
       "bangumiVotes": 4612,
       "egsScore": 80.61,
@@ -3620,42 +3589,39 @@
       "egsMedian": 81
     },
     {
-      "name": "冥契のルペルカリア",
-      "vndbId": "v29383",
-      "bangumiId": "508259",
-      "egsId": "30122",
+      "name": "ものべの -happy end-",
+      "vndbId": "v12392",
+      "egsId": "18799",
       "metadata": {
         "titles": {
-          "en": "Lupercalia of the Silent Accord",
-          "zh": "冥契的牧神节",
-          "ja": "冥契のルペルカリア"
+          "en": "Monobeno -Happy End-",
+          "zh": "茂伸奇谈-Happy End-",
+          "ja": "ものべの -happy end-"
         },
         "descriptions": {
-          "en": "\"There is only one method to equal gods. It's to become cruel like gods.\" Salvador Dali A prodigious young actress passed away. At the end of the magnificent play, the highly esteemed girl found a kernel of truth. Years pass and spring arrives. In a freshman welcoming party, a certain program will catch the protagonist Sewa Tamaki's eye. \"Welcome to the Lampyris Troupe!\" A guerilla public performance that would be held by a student theatre group. The protagonist, once debuted as a child prodigy but now left the path of the theatre arts, indulged in nostalgic memories. \"Let's peek in for a bit\" An irrational story born out of curiosity. Once the curtain for the tale unfolds, it probably won't stop until the very end. An airhead girl who loves to act, Kakehashi Kohaku. Theatre arts' poster child, Nionomiya Meguri. A net idol currently rising in popularity, Amatsuka Nanana. The girl working behind-the-scenes who gave up acting, Hakadori Rize. \"Let's make it the best play!\" They would perform a public play based on Norse mythology entitled \"Philia\". While bathed under the dazzling spotlight, they who dance the tale are beautiful. The white hair with red eyes leads the way. To a convenient conclusion for you. [From official summary]",
-          "zh": "奥深いシナリオで好評を博した「冥契のルぺルカリア」がPlayStation®4 / Nintendo Switch™で登場！ 今作で追加されたイベントで、ヒロイン達の新たな一面に触れて頂けます。"
+          "en": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's",
+          "zh": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's"
         },
-        "released": "2021-02-26",
-        "year": 2021,
-        "image": "https://t.vndb.org/cv/94/90194.jpg",
-        "lengthMinutes": 1578,
+        "released": "2013-10-25",
+        "year": 2013,
+        "image": "https://t.vndb.org/cv/19/111619.jpg",
+        "lengthMinutes": 4303,
         "genres": [
-          "桐葉",
-          "rkr",
-          "妹"
+          "Visual novel"
         ],
         "platforms": [
           "win",
-          "ps4",
-          "swi"
+          "psv",
+          "web"
         ]
       },
-      "vndbScore": 81.6,
-      "vndbVotes": 862,
-      "bangumiScore": 70,
-      "bangumiVotes": 41,
-      "egsScore": 81.67,
-      "egsVotes": 616,
-      "egsMedian": 83
+      "vndbScore": 83.5,
+      "vndbVotes": 422,
+      "bangumiScore": null,
+      "bangumiVotes": null,
+      "egsScore": 79.72,
+      "egsVotes": 352,
+      "egsMedian": 80
     },
     {
       "name": "時計仕掛けのレイライン －朝霧に散る花－",
@@ -3697,6 +3663,44 @@
       "egsMedian": 85
     },
     {
+      "name": "冥契のルペルカリア",
+      "vndbId": "v29383",
+      "bangumiId": "508259",
+      "egsId": "30122",
+      "metadata": {
+        "titles": {
+          "en": "Lupercalia of the Silent Accord",
+          "zh": "冥契的牧神节",
+          "ja": "冥契のルペルカリア"
+        },
+        "descriptions": {
+          "en": "\"There is only one method to equal gods. It's to become cruel like gods.\" Salvador Dali A prodigious young actress passed away. At the end of the magnificent play, the highly esteemed girl found a kernel of truth. Years pass and spring arrives. In a freshman welcoming party, a certain program will catch the protagonist Sewa Tamaki's eye. \"Welcome to the Lampyris Troupe!\" A guerilla public performance that would be held by a student theatre group. The protagonist, once debuted as a child prodigy but now left the path of the theatre arts, indulged in nostalgic memories. \"Let's peek in for a bit\" An irrational story born out of curiosity. Once the curtain for the tale unfolds, it probably won't stop until the very end. An airhead girl who loves to act, Kakehashi Kohaku. Theatre arts' poster child, Nionomiya Meguri. A net idol currently rising in popularity, Amatsuka Nanana. The girl working behind-the-scenes who gave up acting, Hakadori Rize. \"Let's make it the best play!\" They would perform a public play based on Norse mythology entitled \"Philia\". While bathed under the dazzling spotlight, they who dance the tale are beautiful. The white hair with red eyes leads the way. To a convenient conclusion for you. [From official summary]",
+          "zh": "奥深いシナリオで好評を博した「冥契のルぺルカリア」がPlayStation®4 / Nintendo Switch™で登場！ 今作で追加されたイベントで、ヒロイン達の新たな一面に触れて頂けます。"
+        },
+        "released": "2021-02-26",
+        "year": 2021,
+        "image": "https://t.vndb.org/cv/94/90194.jpg",
+        "lengthMinutes": 1578,
+        "genres": [
+          "桐葉",
+          "rkr",
+          "妹"
+        ],
+        "platforms": [
+          "win",
+          "ps4",
+          "swi"
+        ]
+      },
+      "vndbScore": 81.5,
+      "vndbVotes": 862,
+      "bangumiScore": 70,
+      "bangumiVotes": 41,
+      "egsScore": 81.67,
+      "egsVotes": 616,
+      "egsMedian": 83
+    },
+    {
       "name": "Fate/EXTRA CCC",
       "vndbId": "v12369",
       "bangumiId": "35862",
@@ -3725,9 +3729,9 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 836,
+      "vndbVotes": 837,
       "bangumiScore": 77,
-      "bangumiVotes": 306,
+      "bangumiVotes": 307,
       "egsScore": 82.55,
       "egsVotes": 95,
       "egsMedian": 85
@@ -3798,9 +3802,9 @@
         ]
       },
       "vndbScore": 75.1,
-      "vndbVotes": 771,
+      "vndbVotes": 772,
       "bangumiScore": 85,
-      "bangumiVotes": 1162,
+      "bangumiVotes": 1163,
       "egsScore": 81.56,
       "egsVotes": 939,
       "egsMedian": 85
@@ -3876,7 +3880,7 @@
         ]
       },
       "vndbScore": 82.6,
-      "vndbVotes": 6762,
+      "vndbVotes": 6764,
       "bangumiScore": 78,
       "bangumiVotes": 4559,
       "egsScore": 83.27,
@@ -3917,7 +3921,7 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 5985,
+      "vndbVotes": 5989,
       "bangumiScore": 78,
       "bangumiVotes": 1778,
       "egsScore": 82.36,
@@ -4000,9 +4004,9 @@
         ]
       },
       "vndbScore": 81.4,
-      "vndbVotes": 1042,
+      "vndbVotes": 1044,
       "bangumiScore": 79,
-      "bangumiVotes": 100
+      "bangumiVotes": 101
     },
     {
       "name": "ローズガンズデイズ",
@@ -4072,7 +4076,7 @@
         ]
       },
       "vndbScore": 80.9,
-      "vndbVotes": 591,
+      "vndbVotes": 589,
       "bangumiScore": 76,
       "bangumiVotes": 2399,
       "egsScore": 85.99,
@@ -4147,7 +4151,7 @@
       "vndbScore": 79,
       "vndbVotes": 589,
       "bangumiScore": 82,
-      "bangumiVotes": 2481,
+      "bangumiVotes": 2482,
       "egsScore": 80.29,
       "egsVotes": 1419,
       "egsMedian": 81
@@ -4218,9 +4222,9 @@
         ]
       },
       "vndbScore": 81.9,
-      "vndbVotes": 1571,
+      "vndbVotes": 1573,
       "bangumiScore": 77,
-      "bangumiVotes": 348,
+      "bangumiVotes": 349,
       "egsScore": 56,
       "egsVotes": 5,
       "egsMedian": 50
@@ -4291,7 +4295,7 @@
         ]
       },
       "vndbScore": 80.4,
-      "vndbVotes": 4853,
+      "vndbVotes": 4858,
       "bangumiScore": 76,
       "bangumiVotes": 1076,
       "egsScore": 82.98,
@@ -4400,7 +4404,7 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 3927,
+      "vndbVotes": 3931,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 80.64,
@@ -4486,7 +4490,7 @@
       "vndbScore": 78.9,
       "vndbVotes": 239,
       "bangumiScore": 81,
-      "bangumiVotes": 1962,
+      "bangumiVotes": 1963,
       "egsScore": 77,
       "egsVotes": 119,
       "egsMedian": 78
@@ -4520,7 +4524,7 @@
         ]
       },
       "vndbScore": 81.8,
-      "vndbVotes": 826,
+      "vndbVotes": 827,
       "bangumiScore": 74,
       "bangumiVotes": 64,
       "egsScore": 78.43,
@@ -4603,9 +4607,9 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 3736,
+      "vndbVotes": 3737,
       "bangumiScore": 81,
-      "bangumiVotes": 5856,
+      "bangumiVotes": 5860,
       "egsScore": 83.37,
       "egsVotes": 93,
       "egsMedian": 85
@@ -4640,9 +4644,9 @@
         ]
       },
       "vndbScore": 76.2,
-      "vndbVotes": 3685,
+      "vndbVotes": 3688,
       "bangumiScore": 81,
-      "bangumiVotes": 2335,
+      "bangumiVotes": 2337,
       "egsScore": 84.41,
       "egsVotes": 2258,
       "egsMedian": 85
@@ -4678,9 +4682,9 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 816,
+      "vndbVotes": 815,
       "bangumiScore": 79,
-      "bangumiVotes": 694,
+      "bangumiVotes": 695,
       "egsScore": 80.9,
       "egsVotes": 212,
       "egsMedian": 80
@@ -4756,9 +4760,9 @@
         ]
       },
       "vndbScore": 80.8,
-      "vndbVotes": 7880,
+      "vndbVotes": 7882,
       "bangumiScore": 79,
-      "bangumiVotes": 3378,
+      "bangumiVotes": 3380,
       "egsScore": 79.67,
       "egsVotes": 138,
       "egsMedian": 80
@@ -4835,7 +4839,7 @@
         ]
       },
       "vndbScore": 81.2,
-      "vndbVotes": 4031,
+      "vndbVotes": 4033,
       "bangumiScore": 78,
       "bangumiVotes": 259,
       "egsScore": 70.15,
@@ -4871,7 +4875,7 @@
         ]
       },
       "vndbScore": 80.2,
-      "vndbVotes": 935,
+      "vndbVotes": 936,
       "bangumiScore": 78,
       "bangumiVotes": 281,
       "egsScore": 81.93,
@@ -4907,9 +4911,9 @@
         ]
       },
       "vndbScore": 79.3,
-      "vndbVotes": 439,
+      "vndbVotes": 441,
       "bangumiScore": 79,
-      "bangumiVotes": 1400,
+      "bangumiVotes": 1402,
       "egsScore": 83.95,
       "egsVotes": 326,
       "egsMedian": 85
@@ -5012,7 +5016,7 @@
         ]
       },
       "vndbScore": 80.5,
-      "vndbVotes": 551,
+      "vndbVotes": 552,
       "bangumiScore": 76,
       "bangumiVotes": 97,
       "egsScore": 81.95,
@@ -5055,7 +5059,7 @@
       "vndbScore": 81.5,
       "vndbVotes": 3935,
       "bangumiScore": 76,
-      "bangumiVotes": 3414,
+      "bangumiVotes": 3415,
       "egsScore": 82.69,
       "egsVotes": 1954,
       "egsMedian": 84
@@ -5090,9 +5094,9 @@
         ]
       },
       "vndbScore": 79.1,
-      "vndbVotes": 2308,
+      "vndbVotes": 2309,
       "bangumiScore": 74,
-      "bangumiVotes": 1910,
+      "bangumiVotes": 1911,
       "egsScore": 84.51,
       "egsVotes": 1976,
       "egsMedian": 85
@@ -5130,7 +5134,7 @@
       "vndbScore": 80.4,
       "vndbVotes": 2774,
       "bangumiScore": 74,
-      "bangumiVotes": 328,
+      "bangumiVotes": 331,
       "egsScore": 80.2,
       "egsVotes": 766,
       "egsMedian": 80
@@ -5163,10 +5167,10 @@
           "win"
         ]
       },
-      "vndbScore": 79.4,
+      "vndbScore": 79.3,
       "vndbVotes": 807,
       "bangumiScore": 79,
-      "bangumiVotes": 3039,
+      "bangumiVotes": 3040,
       "egsScore": 81.48,
       "egsVotes": 1004,
       "egsMedian": 82
@@ -5281,7 +5285,7 @@
         ]
       },
       "vndbScore": 75.5,
-      "vndbVotes": 2915,
+      "vndbVotes": 2916,
       "bangumiScore": 82,
       "bangumiVotes": 3683,
       "egsScore": 81.76,
@@ -5320,7 +5324,7 @@
         ]
       },
       "vndbScore": 79.6,
-      "vndbVotes": 5194,
+      "vndbVotes": 5196,
       "bangumiScore": null,
       "bangumiVotes": null,
       "egsScore": 75.68,
@@ -5438,7 +5442,7 @@
         ]
       },
       "vndbScore": 82.7,
-      "vndbVotes": 829,
+      "vndbVotes": 830,
       "bangumiScore": 76,
       "bangumiVotes": 1127,
       "egsScore": 81.68,
@@ -5463,7 +5467,7 @@
         "released": "2005-08-02",
         "year": 2005,
         "image": "https://t.vndb.org/cv/13/93313.jpg",
-        "lengthMinutes": 165,
+        "lengthMinutes": 164,
         "genres": [
           "水仙",
           "片岡とも",
@@ -5485,7 +5489,7 @@
         ]
       },
       "vndbScore": 75.1,
-      "vndbVotes": 7245,
+      "vndbVotes": 7247,
       "bangumiScore": 84,
       "bangumiVotes": 6747,
       "egsScore": 79.79,
@@ -5675,7 +5679,7 @@
       "vndbScore": 82,
       "vndbVotes": 744,
       "bangumiScore": 78,
-      "bangumiVotes": 4595,
+      "bangumiVotes": 4596,
       "egsScore": 81.19,
       "egsVotes": 1181,
       "egsMedian": 83
@@ -5826,7 +5830,7 @@
         ]
       },
       "vndbScore": 81,
-      "vndbVotes": 1920,
+      "vndbVotes": 1922,
       "bangumiScore": 75,
       "bangumiVotes": 3293,
       "egsScore": 85.17,
@@ -5866,9 +5870,9 @@
         ]
       },
       "vndbScore": 78.6,
-      "vndbVotes": 766,
+      "vndbVotes": 769,
       "bangumiScore": 77,
-      "bangumiVotes": 2005,
+      "bangumiVotes": 2006,
       "egsScore": 81.42,
       "egsVotes": 1214,
       "egsMedian": 83
@@ -5905,7 +5909,7 @@
         ]
       },
       "vndbScore": 80.2,
-      "vndbVotes": 8122,
+      "vndbVotes": 8127,
       "bangumiScore": 75,
       "bangumiVotes": 3799,
       "egsScore": 81.52,
@@ -5992,9 +5996,9 @@
         ]
       },
       "vndbScore": 80.1,
-      "vndbVotes": 1749,
+      "vndbVotes": 1752,
       "bangumiScore": 74,
-      "bangumiVotes": 3262,
+      "bangumiVotes": 3265,
       "egsScore": 81.66,
       "egsVotes": 3152,
       "egsMedian": 83
@@ -6021,7 +6025,7 @@
         "genres": [
           "乙女向",
           "R18",
-          "乙女"
+          "aromarie"
         ],
         "platforms": [
           "win",
@@ -6078,7 +6082,7 @@
         ]
       },
       "vndbScore": 78.8,
-      "vndbVotes": 18884,
+      "vndbVotes": 18887,
       "bangumiScore": 73,
       "bangumiVotes": 251,
       "egsScore": 72.74,
@@ -6117,7 +6121,7 @@
       "vndbScore": 76.1,
       "vndbVotes": 958,
       "bangumiScore": 81,
-      "bangumiVotes": 1072,
+      "bangumiVotes": 1073,
       "egsScore": 77.59,
       "egsVotes": 93,
       "egsMedian": 78
@@ -6155,7 +6159,7 @@
       "vndbScore": 80.7,
       "vndbVotes": 2925,
       "bangumiScore": 81,
-      "bangumiVotes": 505,
+      "bangumiVotes": 504,
       "egsScore": 75.49,
       "egsVotes": 1586,
       "egsMedian": 77
@@ -6228,7 +6232,7 @@
         ]
       },
       "vndbScore": 81.6,
-      "vndbVotes": 1246,
+      "vndbVotes": 1247,
       "bangumiScore": 72,
       "bangumiVotes": 964,
       "egsScore": 81.06,
@@ -6302,7 +6306,7 @@
         ]
       },
       "vndbScore": 80.7,
-      "vndbVotes": 419,
+      "vndbVotes": 420,
       "bangumiScore": 72,
       "bangumiVotes": 1061,
       "egsScore": 82.29,
@@ -6454,7 +6458,7 @@
         ]
       },
       "vndbScore": 83.2,
-      "vndbVotes": 405,
+      "vndbVotes": 406,
       "bangumiScore": 73,
       "bangumiVotes": 477,
       "egsScore": 80.72,
@@ -6533,9 +6537,9 @@
         ]
       },
       "vndbScore": 80.6,
-      "vndbVotes": 1993,
+      "vndbVotes": 1994,
       "bangumiScore": 74,
-      "bangumiVotes": 2128,
+      "bangumiVotes": 2129,
       "egsScore": 80.76,
       "egsVotes": 1040,
       "egsMedian": 80
@@ -6569,8 +6573,8 @@
           "dvd"
         ]
       },
-      "vndbScore": 84.4,
-      "vndbVotes": 525,
+      "vndbScore": 84.3,
+      "vndbVotes": 526,
       "bangumiScore": 71,
       "bangumiVotes": 414,
       "egsScore": 75.83,
@@ -6595,7 +6599,7 @@
         "released": "2020-11-27",
         "year": 2020,
         "image": "https://t.vndb.org/cv/82/95782.jpg",
-        "lengthMinutes": 2718,
+        "lengthMinutes": 2700,
         "genres": [
           "alicesoft",
           "魚介",
@@ -6606,9 +6610,9 @@
         ]
       },
       "vndbScore": 79.9,
-      "vndbVotes": 2738,
+      "vndbVotes": 2741,
       "bangumiScore": 74,
-      "bangumiVotes": 3303,
+      "bangumiVotes": 3304,
       "egsScore": 83.99,
       "egsVotes": 902,
       "egsMedian": 85
@@ -6719,10 +6723,10 @@
           "web"
         ]
       },
-      "vndbScore": 79.7,
-      "vndbVotes": 1399,
+      "vndbScore": 79.8,
+      "vndbVotes": 1403,
       "bangumiScore": 76,
-      "bangumiVotes": 1426,
+      "bangumiVotes": 1429,
       "egsScore": 76,
       "egsVotes": 25,
       "egsMedian": 75
@@ -6760,9 +6764,9 @@
         ]
       },
       "vndbScore": 79.2,
-      "vndbVotes": 8672,
+      "vndbVotes": 8677,
       "bangumiScore": 74,
-      "bangumiVotes": 3921,
+      "bangumiVotes": 3922,
       "egsScore": 79.11,
       "egsVotes": 1130,
       "egsMedian": 80
@@ -6799,7 +6803,7 @@
       "vndbScore": 81.5,
       "vndbVotes": 418,
       "bangumiScore": 75,
-      "bangumiVotes": 615,
+      "bangumiVotes": 616,
       "egsScore": 79.17,
       "egsVotes": 30,
       "egsMedian": 79
@@ -7025,7 +7029,7 @@
       "vndbScore": 79.1,
       "vndbVotes": 2325,
       "bangumiScore": 74,
-      "bangumiVotes": 2527,
+      "bangumiVotes": 2529,
       "egsScore": 78.91,
       "egsVotes": 1757,
       "egsMedian": 80
@@ -7059,9 +7063,9 @@
         ]
       },
       "vndbScore": 79.2,
-      "vndbVotes": 671,
+      "vndbVotes": 672,
       "bangumiScore": 75,
-      "bangumiVotes": 1569,
+      "bangumiVotes": 1570,
       "egsScore": 80.55,
       "egsVotes": 428,
       "egsMedian": 80
@@ -7173,7 +7177,7 @@
       "vndbScore": 82,
       "vndbVotes": 728,
       "bangumiScore": 73,
-      "bangumiVotes": 1910,
+      "bangumiVotes": 1911,
       "egsScore": 81.8,
       "egsVotes": 429,
       "egsMedian": 82
@@ -7213,7 +7217,7 @@
       "vndbScore": 79.8,
       "vndbVotes": 514,
       "bangumiScore": 72,
-      "bangumiVotes": 402,
+      "bangumiVotes": 404,
       "egsScore": 76.94,
       "egsVotes": 511,
       "egsMedian": 78
@@ -7285,7 +7289,7 @@
         ]
       },
       "vndbScore": 78.9,
-      "vndbVotes": 1542,
+      "vndbVotes": 1544,
       "bangumiScore": 72,
       "bangumiVotes": 594,
       "egsScore": 74.19,
@@ -7358,7 +7362,7 @@
         ]
       },
       "vndbScore": 81.1,
-      "vndbVotes": 551,
+      "vndbVotes": 552,
       "bangumiScore": 71,
       "bangumiVotes": 549,
       "egsScore": 77.68,
@@ -7395,9 +7399,9 @@
         ]
       },
       "vndbScore": 79.8,
-      "vndbVotes": 1736,
+      "vndbVotes": 1737,
       "bangumiScore": 74,
-      "bangumiVotes": 1779,
+      "bangumiVotes": 1780,
       "egsScore": 75.03,
       "egsVotes": 1062,
       "egsMedian": 78
@@ -7476,6 +7480,45 @@
       "egsMedian": 80
     },
     {
+      "name": "終遠のヴィルシュ -ErroR:salvation-",
+      "vndbId": "v29661",
+      "bangumiId": "320129",
+      "egsId": "30590",
+      "metadata": {
+        "titles": {
+          "en": "Virche Evermore: -ErroR:salvation-",
+          "zh": "终远的威尔修 -ErroR:salvation-",
+          "ja": "終遠のヴィルシュ -ErroR:salvation-"
+        },
+        "descriptions": {
+          "en": "Arpéchéle is a small island country surrounded by the sea and black flowers of misfortune called Lycoris Noirges. The people of this country are born with a curse that leads to death at the age of 23. The people of the country lament and oppose their short-lived fates. After many years of research, a system was created—a “memory download” system. Once the body dies, the memories may live on in a clone known as a “Reliver”. These Relivers continue to resist their fate for another 23 years. The story follows a girl known as “Death,” as everyone she is involved with dies before the curse can consume them. Just as she is about to end her own life in regret, a mysterious man who calls himself the “Watchman of Death” appears before her. Under the watchman’s guidance, the girl will approach the truth of the various mysteries of death that haunts this country, whether she likes it or not… Without knowing that despair is the fate that awaits those who are loved by Death. [From Aksys Games]",
+          "zh": "西ヨーロッパの小国・アルペシェール。 四方を海と黒き災いの花――リコリス・ノワージュに囲まれたこの国の人間は 23歳までに死に至る《死の呪い》を抱いて生まれてくる。 万人に等しく死が降り注ぐアルペシェールは、いつしかこう呼ばれるようになった。 ――死神に魅入られた国、と。 国民は短命である自分たちの運命を嘆き、抗う。 そして長年にわたる研究の末、あるシステムを創り出した。 23歳までに死を迎える肉体を捨て、記憶だけを生き永らえさせる――“記憶のダウンロード”。 “記憶のダウンロード”によって永続的に生き続ける人々は“リライバー”と呼ばれ、 短命に抗い続けている。 時を同じくして、関わる者全てが不幸になることから《死神》と呼ばれる少女がいた。 人生を嘆いた少女が自ら生を終わらせようとした瞬間、 目の前に《死の番人》だと名乗る謎の男が現れる。 番人の導きにより、少女は否応なしにこの国に巣食う《様々な死の謎》に近づくこととなる。 死神に魅入られた者の運命が行きつく先は――絶望だと知らずに。"
+        },
+        "released": "2021-10-07",
+        "year": 2021,
+        "image": "https://t.vndb.org/cv/55/88055.jpg",
+        "lengthMinutes": 3300,
+        "genres": [
+          "乙女向",
+          "中山智美",
+          "乙女ゲーム"
+        ],
+        "platforms": [
+          "win",
+          "ios",
+          "and",
+          "swi"
+        ]
+      },
+      "vndbScore": 82,
+      "vndbVotes": 702,
+      "bangumiScore": 53,
+      "bangumiVotes": 201,
+      "egsScore": 84.71,
+      "egsVotes": 38,
+      "egsMedian": 83
+    },
+    {
       "name": "大逆転裁判 ‐成歩堂龍ノ介の冒険‐",
       "vndbId": "v15125",
       "bangumiId": "102690",
@@ -7515,45 +7558,6 @@
       "egsScore": 77.29,
       "egsVotes": 38,
       "egsMedian": 78
-    },
-    {
-      "name": "終遠のヴィルシュ -ErroR:salvation-",
-      "vndbId": "v29661",
-      "bangumiId": "320129",
-      "egsId": "30590",
-      "metadata": {
-        "titles": {
-          "en": "Virche Evermore: -ErroR:salvation-",
-          "zh": "终远的威尔修 -ErroR:salvation-",
-          "ja": "終遠のヴィルシュ -ErroR:salvation-"
-        },
-        "descriptions": {
-          "en": "Arpéchéle is a small island country surrounded by the sea and black flowers of misfortune called Lycoris Noirges. The people of this country are born with a curse that leads to death at the age of 23. The people of the country lament and oppose their short-lived fates. After many years of research, a system was created—a “memory download” system. Once the body dies, the memories may live on in a clone known as a “Reliver”. These Relivers continue to resist their fate for another 23 years. The story follows a girl known as “Death,” as everyone she is involved with dies before the curse can consume them. Just as she is about to end her own life in regret, a mysterious man who calls himself the “Watchman of Death” appears before her. Under the watchman’s guidance, the girl will approach the truth of the various mysteries of death that haunts this country, whether she likes it or not… Without knowing that despair is the fate that awaits those who are loved by Death. [From Aksys Games]",
-          "zh": "西ヨーロッパの小国・アルペシェール。 四方を海と黒き災いの花――リコリス・ノワージュに囲まれたこの国の人間は 23歳までに死に至る《死の呪い》を抱いて生まれてくる。 万人に等しく死が降り注ぐアルペシェールは、いつしかこう呼ばれるようになった。 ――死神に魅入られた国、と。 国民は短命である自分たちの運命を嘆き、抗う。 そして長年にわたる研究の末、あるシステムを創り出した。 23歳までに死を迎える肉体を捨て、記憶だけを生き永らえさせる――“記憶のダウンロード”。 “記憶のダウンロード”によって永続的に生き続ける人々は“リライバー”と呼ばれ、 短命に抗い続けている。 時を同じくして、関わる者全てが不幸になることから《死神》と呼ばれる少女がいた。 人生を嘆いた少女が自ら生を終わらせようとした瞬間、 目の前に《死の番人》だと名乗る謎の男が現れる。 番人の導きにより、少女は否応なしにこの国に巣食う《様々な死の謎》に近づくこととなる。 死神に魅入られた者の運命が行きつく先は――絶望だと知らずに。"
-        },
-        "released": "2021-10-07",
-        "year": 2021,
-        "image": "https://t.vndb.org/cv/55/88055.jpg",
-        "lengthMinutes": 3300,
-        "genres": [
-          "乙女向",
-          "中山智美",
-          "乙女ゲーム"
-        ],
-        "platforms": [
-          "win",
-          "ios",
-          "and",
-          "swi"
-        ]
-      },
-      "vndbScore": 82,
-      "vndbVotes": 701,
-      "bangumiScore": 53,
-      "bangumiVotes": 201,
-      "egsScore": 84.71,
-      "egsVotes": 38,
-      "egsMedian": 83
     },
     {
       "name": "暁の護衛 ～罪深き終末論～",
@@ -7660,7 +7664,7 @@
         ]
       },
       "vndbScore": 81,
-      "vndbVotes": 772,
+      "vndbVotes": 773,
       "bangumiScore": 69,
       "bangumiVotes": 1945,
       "egsScore": 83.17,
@@ -7698,9 +7702,9 @@
         ]
       },
       "vndbScore": 83.6,
-      "vndbVotes": 1390,
+      "vndbVotes": 1393,
       "bangumiScore": 72,
-      "bangumiVotes": 4874,
+      "bangumiVotes": 4878,
       "egsScore": 83.79,
       "egsVotes": 522,
       "egsMedian": 85
@@ -7810,7 +7814,7 @@
       "vndbScore": 80.2,
       "vndbVotes": 527,
       "bangumiScore": 74,
-      "bangumiVotes": 3672,
+      "bangumiVotes": 3671,
       "egsScore": 82.21,
       "egsVotes": 319,
       "egsMedian": 82
@@ -7848,7 +7852,7 @@
       "vndbScore": 84,
       "vndbVotes": 417,
       "bangumiScore": 72,
-      "bangumiVotes": 1159,
+      "bangumiVotes": 1160,
       "egsScore": 76,
       "egsVotes": 4,
       "egsMedian": 78
@@ -7921,7 +7925,7 @@
       "vndbScore": 82.1,
       "vndbVotes": 383,
       "bangumiScore": 70,
-      "bangumiVotes": 1025,
+      "bangumiVotes": 1026,
       "egsScore": 81.61,
       "egsVotes": 269,
       "egsMedian": 82
