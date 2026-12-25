@@ -24,11 +24,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 92.60425973833988,
+      "overallScore": 92.5657981692342,
       "sources": {
         "vndb": {
-          "score": 90.2,
-          "votes": 1276,
+          "score": 89.9,
+          "votes": 1230,
           "href": "https://vndb.org/v20802"
         },
         "bangumi": {
@@ -71,11 +71,11 @@
         "psv",
         "web"
       ],
-      "overallScore": 89.9241451903372,
+      "overallScore": 89.89402425373135,
       "sources": {
         "vndb": {
-          "score": 90.1,
-          "votes": 4826,
+          "score": 90,
+          "votes": 4803,
           "href": "https://vndb.org/v7771"
         },
         "bangumi": {
@@ -105,7 +105,7 @@
       "year": 2009,
       "released": "2009-10-15",
       "image": "https://t.vndb.org/cv/19/77819.jpg",
-      "lengthMinutes": 2623,
+      "lengthMinutes": 2619,
       "genres": [
         "命运石之门",
         "5pb",
@@ -126,11 +126,11 @@
         "xb3",
         "xxs"
       ],
-      "overallScore": 89.82018800756481,
+      "overallScore": 89.82025841613526,
       "sources": {
         "vndb": {
           "score": 90.2,
-          "votes": 17426,
+          "votes": 17431,
           "href": "https://vndb.org/v2002"
         },
         "bangumi": {
@@ -175,11 +175,11 @@
         "swi",
         "xb3"
       ],
-      "overallScore": 89.40910398877062,
+      "overallScore": 89.40855212309998,
       "sources": {
         "vndb": {
           "score": 89.9,
-          "votes": 11591,
+          "votes": 11567,
           "href": "https://vndb.org/v92"
         },
         "bangumi": {
@@ -209,7 +209,7 @@
       "year": 2009,
       "released": "2009-08-15",
       "image": "https://t.vndb.org/cv/64/86264.jpg",
-      "lengthMinutes": 4276,
+      "lengthMinutes": 4275,
       "genres": [
         "竜騎士07",
         "悬疑",
@@ -227,11 +227,11 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 89.14291873085504,
+      "overallScore": 89.14382531827283,
       "sources": {
         "vndb": {
           "score": 90,
-          "votes": 11351,
+          "votes": 11365,
           "href": "https://vndb.org/v2153"
         },
         "bangumi": {
@@ -272,16 +272,16 @@
         "and",
         "swi"
       ],
-      "overallScore": 88.53551023005696,
+      "overallScore": 88.44596413846006,
       "sources": {
         "vndb": {
-          "score": 90.1,
-          "votes": 6507,
+          "score": 89.9,
+          "votes": 6436,
           "href": "https://vndb.org/v2016"
         },
         "bangumi": {
           "score": 86,
-          "votes": 4636,
+          "votes": 4637,
           "href": "https://bgm.tv/subject/3243"
         },
         "egs": {
@@ -315,11 +315,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.97495676487341,
+      "overallScore": 87.97667548089387,
       "sources": {
         "vndb": {
           "score": 86.7,
-          "votes": 2775,
+          "votes": 2762,
           "href": "https://vndb.org/v1913"
         },
         "bangumi": {
@@ -349,7 +349,7 @@
       "year": 2017,
       "released": "2017-03-03",
       "image": "https://t.vndb.org/cv/79/129779.jpg",
-      "lengthMinutes": 6000,
+      "lengthMinutes": 6010,
       "genres": [
         "悬疑",
         "同人",
@@ -358,11 +358,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.81721775602936,
+      "overallScore": 87.81748515543136,
       "sources": {
         "vndb": {
           "score": 88.2,
-          "votes": 206,
+          "votes": 207,
           "href": "https://vndb.org/v27916"
         },
         "bangumi": {
@@ -412,11 +412,11 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 87.68994779938589,
+      "overallScore": 87.69052873798323,
       "sources": {
         "vndb": {
           "score": 88.4,
-          "votes": 8271,
+          "votes": 8279,
           "href": "https://vndb.org/v68"
         },
         "bangumi": {
@@ -469,11 +469,11 @@
         "xxs",
         "web"
       ],
-      "overallScore": 87.60427519269199,
+      "overallScore": 87.6050253893992,
       "sources": {
         "vndb": {
           "score": 88.7,
-          "votes": 14349,
+          "votes": 14361,
           "href": "https://vndb.org/v24"
         },
         "bangumi": {
@@ -514,11 +514,11 @@
         "and",
         "web"
       ],
-      "overallScore": 87.54564566756699,
+      "overallScore": 87.52527360280169,
       "sources": {
         "vndb": {
-          "score": 87.4,
-          "votes": 2775,
+          "score": 87.3,
+          "votes": 2782,
           "href": "https://vndb.org/v562"
         },
         "bangumi": {
@@ -567,11 +567,11 @@
         "web",
         "mob"
       ],
-      "overallScore": 87.50563046003131,
+      "overallScore": 87.50532693764201,
       "sources": {
         "vndb": {
           "score": 84.5,
-          "votes": 8896,
+          "votes": 8898,
           "href": "https://vndb.org/v17"
         },
         "bangumi": {
@@ -601,7 +601,7 @@
       "year": 2004,
       "released": "2004-04-28",
       "image": "https://t.vndb.org/cv/95/75895.jpg",
-      "lengthMinutes": 4692,
+      "lengthMinutes": 4694,
       "genres": [
         "key",
         "CLANNAD",
@@ -621,16 +621,16 @@
         "xb3",
         "mob"
       ],
-      "overallScore": 87.48767860596034,
+      "overallScore": 87.48768231124475,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 11723,
+          "votes": 11728,
           "href": "https://vndb.org/v4"
         },
         "bangumi": {
           "score": 88,
-          "votes": 6593,
+          "votes": 6595,
           "href": "https://bgm.tv/subject/13"
         },
         "egs": {
@@ -693,7 +693,7 @@
       "id": "v18717",
       "titles": {
         "en": "Utawarerumono: Mask of Truth",
-        "zh": "传颂之物-二人之白皇-",
+        "zh": "传颂之物3：二人的白皇",
         "ja": "うたわれるもの 二人の白皇"
       },
       "descriptions": {
@@ -752,7 +752,7 @@
       "year": 2010,
       "released": "2010-03-26",
       "image": "https://t.vndb.org/cv/17/90017.jpg",
-      "lengthMinutes": 3105,
+      "lengthMinutes": 3108,
       "genres": [
         "电波",
         "哲学",
@@ -768,11 +768,11 @@
         "web",
         "oth"
       ],
-      "overallScore": 86.82459099700405,
+      "overallScore": 86.77649755246082,
       "sources": {
         "vndb": {
-          "score": 86.8,
-          "votes": 12694,
+          "score": 86.7,
+          "votes": 12678,
           "href": "https://vndb.org/v3144"
         },
         "bangumi": {
@@ -817,11 +817,11 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 86.70349433011341,
+      "overallScore": 86.70404667953993,
       "sources": {
         "vndb": {
           "score": 87.8,
-          "votes": 8002,
+          "votes": 8008,
           "href": "https://vndb.org/v12402"
         },
         "bangumi": {
@@ -861,11 +861,11 @@
         "win",
         "and"
       ],
-      "overallScore": 86.67634542359565,
+      "overallScore": 86.62463453180561,
       "sources": {
         "vndb": {
-          "score": 86.5,
-          "votes": 2046,
+          "score": 86.3,
+          "votes": 2002,
           "href": "https://vndb.org/v31055"
         },
         "bangumi": {
@@ -915,11 +915,11 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 86.53268292682927,
+      "overallScore": 86.53259960693228,
       "sources": {
         "vndb": {
           "score": 85.6,
-          "votes": 6702,
+          "votes": 6703,
           "href": "https://vndb.org/v716"
         },
         "bangumi": {
@@ -939,7 +939,7 @@
       "id": "v13",
       "titles": {
         "en": "Remember11 -the age of infinity-",
-        "zh": "Remember11：无限轮回的时光",
+        "zh": "无限轮回的时光",
         "ja": "Remember11 -the age of infinity-"
       },
       "descriptions": {
@@ -962,11 +962,11 @@
         "psp",
         "ps2"
       ],
-      "overallScore": 86.13925396548719,
+      "overallScore": 86.13845483589893,
       "sources": {
         "vndb": {
           "score": 82.7,
-          "votes": 3360,
+          "votes": 3362,
           "href": "https://vndb.org/v13"
         },
         "bangumi": {
@@ -983,53 +983,6 @@
     },
     {
       "rank": 21,
-      "id": "v2045",
-      "titles": {
-        "en": "Kichikuou Rance",
-        "zh": "鬼畜王蘭斯",
-        "ja": "鬼畜王ランス"
-      },
-      "descriptions": {
-        "en": "This game is not considered part of the official Rance universe timeline, forking off after the events of Rance 4.2, as a \"What if\" episode. However, many characters and ideas featured in later Rance games originated in Kichikuou Rance. The game begins at the start of LP0003. The warrior Rance, accompanied as always by his faithful slave Sill Plain, has been living as the leader of a group of bandits in northern Helman after killing their previous leader as part of a job given to him by the Keith Guild. While Rance greatly enjoys the raping and pillaging that comes with being a bandit leader, the guilt-ridden Sill believes that he is in danger of losing what remains of his conscience and genuinely becoming a villain. After attacking the city of Golak, Rance's group alerts the attention of Ruberan Tser, commander of the Helman volunteer army, who launches a counterstrike on them during their second attempt at pillaging the city. Unable to fight against a genuine army, the bandits are quickly destroyed, Sill is captured by the Helman Army and Rance is forced to flee for his life. Rance evades the Helman army for several days, with both his equipment and health steadily declining all the while, before he finally passes out from fatigue along the Leazas/Helman border. He is found on the verge of death by Kentou Kanami, the personal ninja of Leazas' queen and Rance's longtime admirer Lia Parapara Leazas, who brings him to Leazas castle. After three days of recovery, Rance finally regains consciousness and, completely humiliated by his defeat at Helman's hands and desperate to re",
-        "zh": "兰斯系列的外传性质作品，剧情上与5D之后的作品互为平行世界。 兰斯和希露在冒险旅途中加入了赫尔曼东北部山区的一个盗贼团，并成为头领，带领属下侵袭周边城镇，掠夺财富和美女。不料赫尔曼派出了数千人的警备团围剿山贼，盗贼团全灭，混乱中希露被抓，兰斯侥幸逃生。为了利用利萨斯军的力量征服赫尔曼（“顺便”救出奴隶希露），兰斯选择接受莉亚求婚，成为了利萨斯新任国王。 ALICESOFT地域压制型SLG的开山作"
-      },
-      "year": 1996,
-      "released": "1996-12-19",
-      "image": "https://t.vndb.org/cv/51/91051.jpg",
-      "lengthMinutes": 2269,
-      "genres": [
-        "兰斯",
-        "alicesoft",
-        "SLG"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "gba",
-        "drc",
-        "web"
-      ],
-      "overallScore": 85.89125957553685,
-      "sources": {
-        "vndb": {
-          "score": 83.8,
-          "votes": 1133,
-          "href": "https://vndb.org/v2045"
-        },
-        "bangumi": {
-          "score": 84,
-          "votes": 498,
-          "href": "https://bgm.tv/subject/11158"
-        },
-        "egs": {
-          "score": 87.3,
-          "votes": 1567,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=204"
-        }
-      }
-    },
-    {
-      "rank": 22,
       "id": "v17909",
       "titles": {
         "en": "TSUKIHIME -A piece of blue glass moon-",
@@ -1059,11 +1012,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 85.87852367688022,
+      "overallScore": 85.88013917884481,
       "sources": {
         "vndb": {
           "score": 88.2,
-          "votes": 3186,
+          "votes": 3190,
           "href": "https://vndb.org/v17909"
         },
         "bangumi": {
@@ -1079,7 +1032,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": "v11",
       "titles": {
         "en": "Fate/stay night",
@@ -1093,7 +1046,7 @@
       "year": 2004,
       "released": "2004-01-30",
       "image": "https://t.vndb.org/cv/71/89071.jpg",
-      "lengthMinutes": 5385,
+      "lengthMinutes": 5392,
       "genres": [
         "Type-Moon",
         "Fate",
@@ -1113,11 +1066,11 @@
         "vnd",
         "web"
       ],
-      "overallScore": 85.8597302386821,
+      "overallScore": 85.85975719906308,
       "sources": {
         "vndb": {
           "score": 86.3,
-          "votes": 19686,
+          "votes": 19688,
           "href": "https://vndb.org/v11"
         },
         "bangumi": {
@@ -1129,6 +1082,53 @@
           "score": 86.88,
           "votes": 4885,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=3254"
+        }
+      }
+    },
+    {
+      "rank": 23,
+      "id": "v2045",
+      "titles": {
+        "en": "Kichikuou Rance",
+        "zh": "鬼畜王蘭斯",
+        "ja": "鬼畜王ランス"
+      },
+      "descriptions": {
+        "en": "This game is not considered part of the official Rance universe timeline, forking off after the events of Rance 4.2, as a \"What if\" episode. However, many characters and ideas featured in later Rance games originated in Kichikuou Rance. The game begins at the start of LP0003. The warrior Rance, accompanied as always by his faithful slave Sill Plain, has been living as the leader of a group of bandits in northern Helman after killing their previous leader as part of a job given to him by the Keith Guild. While Rance greatly enjoys the raping and pillaging that comes with being a bandit leader, the guilt-ridden Sill believes that he is in danger of losing what remains of his conscience and genuinely becoming a villain. After attacking the city of Golak, Rance's group alerts the attention of Ruberan Tser, commander of the Helman volunteer army, who launches a counterstrike on them during their second attempt at pillaging the city. Unable to fight against a genuine army, the bandits are quickly destroyed, Sill is captured by the Helman Army and Rance is forced to flee for his life. Rance evades the Helman army for several days, with both his equipment and health steadily declining all the while, before he finally passes out from fatigue along the Leazas/Helman border. He is found on the verge of death by Kentou Kanami, the personal ninja of Leazas' queen and Rance's longtime admirer Lia Parapara Leazas, who brings him to Leazas castle. After three days of recovery, Rance finally regains consciousness and, completely humiliated by his defeat at Helman's hands and desperate to re",
+        "zh": "兰斯系列的外传性质作品，剧情上与5D之后的作品互为平行世界。 兰斯和希露在冒险旅途中加入了赫尔曼东北部山区的一个盗贼团，并成为头领，带领属下侵袭周边城镇，掠夺财富和美女。不料赫尔曼派出了数千人的警备团围剿山贼，盗贼团全灭，混乱中希露被抓，兰斯侥幸逃生。为了利用利萨斯军的力量征服赫尔曼（“顺便”救出奴隶希露），兰斯选择接受莉亚求婚，成为了利萨斯新任国王。 ALICESOFT地域压制型SLG的开山作"
+      },
+      "year": 1996,
+      "released": "1996-12-19",
+      "image": "https://t.vndb.org/cv/51/91051.jpg",
+      "lengthMinutes": 2269,
+      "genres": [
+        "兰斯",
+        "alicesoft",
+        "SLG"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "gba",
+        "drc",
+        "web"
+      ],
+      "overallScore": 85.81987365761213,
+      "sources": {
+        "vndb": {
+          "score": 83.5,
+          "votes": 1109,
+          "href": "https://vndb.org/v2045"
+        },
+        "bangumi": {
+          "score": 84,
+          "votes": 498,
+          "href": "https://bgm.tv/subject/11158"
+        },
+        "egs": {
+          "score": 87.3,
+          "votes": 1567,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=204"
         }
       }
     },
@@ -1163,11 +1163,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.65135648689264,
+      "overallScore": 85.65150302140019,
       "sources": {
         "vndb": {
           "score": 86.2,
-          "votes": 5963,
+          "votes": 5967,
           "href": "https://vndb.org/v777"
         },
         "bangumi": {
@@ -1187,7 +1187,7 @@
       "id": "v67",
       "titles": {
         "en": "Higurashi When They Cry - Question Arcs",
-        "zh": "寒蝉鸣泣之时",
+        "zh": "寒蝉鸣泣之时 出题篇",
         "ja": "ひぐらしのなく頃に"
       },
       "descriptions": {
@@ -1219,11 +1219,11 @@
         "vnd",
         "mob"
       ],
-      "overallScore": 85.64791542423421,
+      "overallScore": 85.6482893132873,
       "sources": {
         "vndb": {
           "score": 86.2,
-          "votes": 11690,
+          "votes": 11700,
           "href": "https://vndb.org/v67"
         },
         "bangumi": {
@@ -1243,7 +1243,7 @@
       "id": "v5",
       "titles": {
         "en": "Little Busters!",
-        "zh": "Little Busters! EX",
+        "zh": "Little Busters!",
         "ja": "リトルバスターズ！"
       },
       "descriptions": {
@@ -1268,11 +1268,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.53054639723477,
+      "overallScore": 85.53071974479964,
       "sources": {
         "vndb": {
           "score": 86.4,
-          "votes": 9473,
+          "votes": 9476,
           "href": "https://vndb.org/v5"
         },
         "bangumi": {
@@ -1345,7 +1345,7 @@
       },
       "year": 2026,
       "released": "2026-01-21",
-      "image": "https://t.vndb.org/cv/83/85883.jpg",
+      "image": "https://t.vndb.org/cv/81/85881.jpg",
       "lengthMinutes": null,
       "genres": [
         "欧美",
@@ -1358,11 +1358,11 @@
         "mac",
         "and"
       ],
-      "overallScore": 85.3903596021423,
+      "overallScore": 85.33333333333334,
       "sources": {
         "vndb": {
-          "score": 87.1,
-          "votes": 762,
+          "score": 87,
+          "votes": 763,
           "href": "https://vndb.org/v31929"
         },
         "bangumi": {
@@ -1403,11 +1403,11 @@
         "and",
         "web"
       ],
-      "overallScore": 85.26396743153221,
+      "overallScore": 85.26614022140222,
       "sources": {
         "vndb": {
           "score": 86,
-          "votes": 435,
+          "votes": 437,
           "href": "https://vndb.org/v21267"
         },
         "bangumi": {
@@ -1427,7 +1427,7 @@
       "id": "v30925",
       "titles": {
         "en": "Ooe",
-        "zh": "大秽-完全版-",
+        "zh": "大秽",
         "ja": "大穢"
       },
       "descriptions": {
@@ -1448,11 +1448,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 85.23305732484076,
+      "overallScore": 85.23872813990461,
       "sources": {
         "vndb": {
           "score": 88.8,
-          "votes": 452,
+          "votes": 453,
           "href": "https://vndb.org/v30925"
         },
         "bangumi": {
@@ -1472,7 +1472,7 @@
       "id": "v18397",
       "titles": {
         "en": "The House in Fata Morgana: A Requiem for Innocence",
-        "zh": "海市蜃楼之馆 -A Requiem for Innocence-",
+        "zh": "海市蜃楼之馆：纯真挽歌",
         "ja": "ファタモルガーナの館 -Another Episodes-"
       },
       "descriptions": {
@@ -1495,11 +1495,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.20619288781239,
+      "overallScore": 85.20638684123666,
       "sources": {
         "vndb": {
           "score": 85.5,
-          "votes": 2821,
+          "votes": 2824,
           "href": "https://vndb.org/v18397"
         },
         "bangumi": {
@@ -1538,11 +1538,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 85.1655764075067,
+      "overallScore": 85.16456171735241,
       "sources": {
         "vndb": {
           "score": 86.3,
-          "votes": 243,
+          "votes": 242,
           "href": "https://vndb.org/v21069"
         },
         "bangumi": {
@@ -1585,11 +1585,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 85.03296582786643,
+      "overallScore": 85.02444509977391,
       "sources": {
         "vndb": {
           "score": 87.2,
-          "votes": 1993,
+          "votes": 1973,
           "href": "https://vndb.org/v21438"
         },
         "bangumi": {
@@ -1631,11 +1631,11 @@
         "mac",
         "psv"
       ],
-      "overallScore": 84.8556474541225,
+      "overallScore": 84.86183937823834,
       "sources": {
         "vndb": {
           "score": 82.2,
-          "votes": 705,
+          "votes": 696,
           "href": "https://vndb.org/v12260"
         },
         "bangumi": {
@@ -1675,11 +1675,11 @@
         "win",
         "web"
       ],
-      "overallScore": 84.8517017594462,
+      "overallScore": 84.85714078794902,
       "sources": {
         "vndb": {
           "score": 83.6,
-          "votes": 6152,
+          "votes": 6092,
           "href": "https://vndb.org/v487"
         },
         "bangumi": {
@@ -1709,7 +1709,7 @@
       "year": 2011,
       "released": "2011-06-24",
       "image": "https://t.vndb.org/cv/05/75905.jpg",
-      "lengthMinutes": 4668,
+      "lengthMinutes": 4666,
       "genres": [
         "key",
         "田中ロミオ",
@@ -1723,11 +1723,11 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 84.6834086522759,
+      "overallScore": 84.6834818751299,
       "sources": {
         "vndb": {
           "score": 85.3,
-          "votes": 8579,
+          "votes": 8581,
           "href": "https://vndb.org/v751"
         },
         "bangumi": {
@@ -1766,11 +1766,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 84.64478656801367,
+      "overallScore": 84.64544368600681,
       "sources": {
         "vndb": {
           "score": 85.8,
-          "votes": 1601,
+          "votes": 1602,
           "href": "https://vndb.org/v19035"
         },
         "bangumi": {
@@ -1787,51 +1787,6 @@
     },
     {
       "rank": 38,
-      "id": "v20431",
-      "titles": {
-        "en": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
-        "zh": "樱之刻 - 于樱花之森下漫步",
-        "ja": "サクラノ刻－櫻の森の下を歩む－"
-      },
-      "descriptions": {
-        "en": "Geniuses, the talented, and the ordinary. Weak gods and strong gods. A story that goes beyond happiness, and even further still. This, indeed, is the second act of the Sakura story. A genius chosen by the gods, a talented person abandoned by the gods, and an ordinary person who defies the gods. What is the charis that dwells in beauty? Why is its fruit given only to the chosen? “Where did we come from? Who are we? Where are we going?” A world bound by the light of causal exchange. Can artists, through beauty, answer that question? The story centers on Naoya Kusanagi after the events of Sakura no Uta, following the final landscape Naoya and Ai saw while descending from the slope overlooking the city of Yumihari. Until then, many untold stories remained. Two geniuses. The true story behind Kei Natsume and Naoya Kusanagi. Why do they continue to captivate people as artists, even after death or after putting down the brush? Rin Misakura, a painter who is the very embodiment of beauty. Why does she try to go beyond the point where they stopped? What about Rina Hikawa, Yuumi Kawachino, Makoto Toritani, and Ai Natsume? The thoughts of all humans intersect. [From Moe Game Awards]",
-        "zh": "そして無尽の世界に消えていく。 それでも音は重なり合い、響いていく。 刻は流れて――いつか詩となる。 天才と才人と凡人。弱き神と強き神。 幸福の先のさらに先の物語。 それこそが、桜の物語の第二幕。 神に選ばれた天才と、神に見放された才人、神に抗う凡人。 美に宿るカリスとは何か？ なぜその果実は選ばれた者にしか与えられないのか？ 「我々はどこから来たのか 我々は何者か 我々はどこへ行くのか」 因果交流の光が結ばれた世界。 芸術家は美によって、その問いに答える事が出来るのだろうか？ サクラノ詩のその後の草薙直哉を中心に語られる物語。 あの坂から、直哉と藍が弓張の街を見ながら下った最後の風景。 そこに至るまでに、多くの語られなかった物語があった。 二人の天才。 夏目圭と草薙直哉の本当の物語。 何故、彼らは死後あるいは筆を折っても、未だに人々を魅了し続ける芸術家であり続けるのか？ 美の具現化そのものである画家、御桜稟。 彼女は何故、彼らが止まったその先を進もうとするのか？ 氷川里奈は？ 川内野優美は？ 鳥谷真琴は？ そして夏目藍は？ あらゆる人間の思いが交差する。"
-      },
-      "year": 2023,
-      "released": "2023-02-24",
-      "image": "https://t.vndb.org/cv/71/78671.jpg",
-      "lengthMinutes": 2948,
-      "genres": [
-        "SCA-自",
-        "枕",
-        "樱之刻"
-      ],
-      "platforms": [
-        "win",
-        "and",
-        "psv"
-      ],
-      "overallScore": 84.58470117511355,
-      "sources": {
-        "vndb": {
-          "score": 87.1,
-          "votes": 1190,
-          "href": "https://vndb.org/v20431"
-        },
-        "bangumi": {
-          "score": 81,
-          "votes": 3617,
-          "href": "https://bgm.tv/subject/220921"
-        },
-        "egs": {
-          "score": 89.27,
-          "votes": 1419,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25169"
-        }
-      }
-    },
-    {
-      "rank": 39,
       "id": "v1306",
       "titles": {
         "en": "BALDR SKY Dive1 \"Lost Memory\"",
@@ -1854,11 +1809,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 84.57155294229219,
+      "overallScore": 84.57516638974603,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 3250,
+          "votes": 3238,
           "href": "https://vndb.org/v1306"
         },
         "bangumi": {
@@ -1870,6 +1825,51 @@
           "score": 87.56,
           "votes": 2711,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=9979"
+        }
+      }
+    },
+    {
+      "rank": 39,
+      "id": "v20431",
+      "titles": {
+        "en": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
+        "zh": "樱之刻－漫步于樱花之森下－",
+        "ja": "サクラノ刻－櫻の森の下を歩む－"
+      },
+      "descriptions": {
+        "en": "Geniuses, the talented, and the ordinary. Weak gods and strong gods. A story that goes beyond happiness, and even further still. This, indeed, is the second act of the Sakura story. A genius chosen by the gods, a talented person abandoned by the gods, and an ordinary person who defies the gods. What is the charis that dwells in beauty? Why is its fruit given only to the chosen? “Where did we come from? Who are we? Where are we going?” A world bound by the light of causal exchange. Can artists, through beauty, answer that question? The story centers on Naoya Kusanagi after the events of Sakura no Uta, following the final landscape Naoya and Ai saw while descending from the slope overlooking the city of Yumihari. Until then, many untold stories remained. Two geniuses. The true story behind Kei Natsume and Naoya Kusanagi. Why do they continue to captivate people as artists, even after death or after putting down the brush? Rin Misakura, a painter who is the very embodiment of beauty. Why does she try to go beyond the point where they stopped? What about Rina Hikawa, Yuumi Kawachino, Makoto Toritani, and Ai Natsume? The thoughts of all humans intersect. [From Moe Game Awards]",
+        "zh": "そして無尽の世界に消えていく。 それでも音は重なり合い、響いていく。 刻は流れて――いつか詩となる。 天才と才人と凡人。弱き神と強き神。 幸福の先のさらに先の物語。 それこそが、桜の物語の第二幕。 神に選ばれた天才と、神に見放された才人、神に抗う凡人。 美に宿るカリスとは何か？ なぜその果実は選ばれた者にしか与えられないのか？ 「我々はどこから来たのか 我々は何者か 我々はどこへ行くのか」 因果交流の光が結ばれた世界。 芸術家は美によって、その問いに答える事が出来るのだろうか？ サクラノ詩のその後の草薙直哉を中心に語られる物語。 あの坂から、直哉と藍が弓張の街を見ながら下った最後の風景。 そこに至るまでに、多くの語られなかった物語があった。 二人の天才。 夏目圭と草薙直哉の本当の物語。 何故、彼らは死後あるいは筆を折っても、未だに人々を魅了し続ける芸術家であり続けるのか？ 美の具現化そのものである画家、御桜稟。 彼女は何故、彼らが止まったその先を進もうとするのか？ 氷川里奈は？ 川内野優美は？ 鳥谷真琴は？ そして夏目藍は？ あらゆる人間の思いが交差する。"
+      },
+      "year": 2023,
+      "released": "2023-02-24",
+      "image": "https://t.vndb.org/cv/71/78671.jpg",
+      "lengthMinutes": 2948,
+      "genres": [
+        "SCA-自",
+        "枕",
+        "樱之刻"
+      ],
+      "platforms": [
+        "win",
+        "and",
+        "psv"
+      ],
+      "overallScore": 84.56824432432433,
+      "sources": {
+        "vndb": {
+          "score": 87,
+          "votes": 1192,
+          "href": "https://vndb.org/v20431"
+        },
+        "bangumi": {
+          "score": 81,
+          "votes": 3617,
+          "href": "https://bgm.tv/subject/220921"
+        },
+        "egs": {
+          "score": 89.27,
+          "votes": 1419,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25169"
         }
       }
     },
@@ -1903,11 +1903,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 84.54223738437585,
+      "overallScore": 84.54155205567255,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 2291,
+          "votes": 2292,
           "href": "https://vndb.org/v1377"
         },
         "bangumi": {
@@ -1952,11 +1952,11 @@
         "ps4",
         "wii"
       ],
-      "overallScore": 84.54075214687592,
+      "overallScore": 84.54058620349353,
       "sources": {
         "vndb": {
           "score": 83.7,
-          "votes": 1764,
+          "votes": 1765,
           "href": "https://vndb.org/v1299"
         },
         "bangumi": {
@@ -1999,11 +1999,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 84.40670535478766,
+      "overallScore": 84.40664868509776,
       "sources": {
         "vndb": {
           "score": 84.6,
-          "votes": 3222,
+          "votes": 3217,
           "href": "https://vndb.org/v3770"
         },
         "bangumi": {
@@ -2045,11 +2045,11 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 84.18147475394095,
+      "overallScore": 84.18124769907962,
       "sources": {
         "vndb": {
           "score": 85.6,
-          "votes": 708,
+          "votes": 707,
           "href": "https://vndb.org/v1141"
         },
         "bangumi": {
@@ -2079,7 +2079,7 @@
       "year": 2020,
       "released": "2020-12-25",
       "image": "https://t.vndb.org/cv/72/101372.jpg",
-      "lengthMinutes": 1734,
+      "lengthMinutes": 1728,
       "genres": [
         "InnocentGrey",
         "杉菜水姫",
@@ -2089,11 +2089,11 @@
         "win",
         "and"
       ],
-      "overallScore": 84.05652771900127,
+      "overallScore": 84.09342857142857,
       "sources": {
         "vndb": {
-          "score": 84.5,
-          "votes": 1749,
+          "score": 84.6,
+          "votes": 1748,
           "href": "https://vndb.org/v17012"
         },
         "bangumi": {
@@ -2113,7 +2113,7 @@
       "id": "v22313",
       "titles": {
         "en": "Sakura, Moyu -as the Night's, Reincarnation-",
-        "zh": "樱花、萌放。-as the Night's, Reincarnation-",
+        "zh": "樱花，萌放。-as the Night's, Reincarnation-",
         "ja": "さくら、もゆ。-as the Night's, Reincarnation-"
       },
       "descriptions": {
@@ -2136,11 +2136,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 84.01583008078424,
+      "overallScore": 84.01554244212437,
       "sources": {
         "vndb": {
           "score": 85.6,
-          "votes": 923,
+          "votes": 922,
           "href": "https://vndb.org/v22313"
         },
         "bangumi": {
@@ -2160,7 +2160,7 @@
       "id": "v6639",
       "titles": {
         "en": "Ace Attorney Investigations 2: Prosecutor's Gambit",
-        "zh": "逆转检事2",
+        "zh": "逆转检察官2",
         "ja": "逆転検事2"
       },
       "descriptions": {
@@ -2230,11 +2230,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 83.89981524948891,
+      "overallScore": 83.9009514430725,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 2471,
+          "votes": 2468,
           "href": "https://vndb.org/v38"
         },
         "bangumi": {
@@ -2254,7 +2254,7 @@
       "id": "v14018",
       "titles": {
         "en": "CHAOS;CHILD",
-        "zh": "混沌子",
+        "zh": "混沌之子",
         "ja": "CHAOS;CHILD"
       },
       "descriptions": {
@@ -2302,50 +2302,6 @@
     },
     {
       "rank": 49,
-      "id": "v23741",
-      "titles": {
-        "en": "NUKITASHI 2",
-        "zh": "NUKITASHI 2",
-        "ja": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2"
-      },
-      "descriptions": {
-        "en": "After Junnosuke was victorious in the Pervert War, saving Seiran Island and establishing a new set of laws, he was celebrated as a hero along with his comrades. He enjoyed peaceful days with his NLNS friends while reminiscing about their past fierce battles and thought that it would continue forever. That was until one day he heard about a certain onahole from a friend on Onatter, a social network site where gentlemanly perverts gathered. This onahole’s sensation was so amazing that he stroked faster than the speed of light, causing him to be enveloped in a bright light and brought into another world, along with the SS Big Three, who just happened to be there at that time. This parallel world was a dream paradise where he had absolute authority as the feared SS deputy leader known as the ‘Sex Emperor’. The pervert laws were still the ones from before the war. Will he be able to safely return to his world? A new battle begins with the SS Big Three… [From Hau~Omochikaeri!]",
-        "zh": "今度は並行世界で大暴れ！？ SS副会長としての新たな闘いがはじまる！ それは、あったかもしれないグランドストーリーの後―― 青藍島を救い、真ドスケベ条例を生み出した主人公……橘淳之介。 彼はかの“ドスケベ戦役”以降、“鋼鉄の6人”のひとりとして、島の英雄となっていた。 激しい闘いの日々を懐かしく思いながら、NLNSの仲間たちと穏やかに過ごす毎日。 真の共存を勝ち得え、こんな毎日がこの先もずっと続ていく。 ――……そう、信じていた。 そんなある日のこと。 変態紳士の集うSNS“Onatter”で知り合った友人と、オナホールのデータを交換した淳之介。 しかしそのオナホの快感はあまりに凄まじく、シゴく手が光の速さを突破してしまう。 そしてたまたま居合わせたSSビッグスリーと共に、激しい光に呑みこまれ、別世界へと転移してしまった。 その並行世界とは、淳之介が“性帝”と呼ばれ畏怖され、SS副会長として絶対的な地位を築いている幻の桃源郷であった。 古きドスケベ条例の残る青藍島で、彼らは……。 淳之介は無事に元の世界へと帰還することができるのか？ SSビッグスリーと共に、新たな戦いが始まる――"
-      },
-      "year": 2019,
-      "released": "2019-07-26",
-      "image": "https://t.vndb.org/cv/80/78380.jpg",
-      "lengthMinutes": 2588,
-      "genres": [
-        "Qruppo",
-        "拔作岛",
-        "剧情作"
-      ],
-      "platforms": [
-        "win",
-        "and"
-      ],
-      "overallScore": 83.77378074074073,
-      "sources": {
-        "vndb": {
-          "score": 83.5,
-          "votes": 1703,
-          "href": "https://vndb.org/v23741"
-        },
-        "bangumi": {
-          "score": 81,
-          "votes": 2875,
-          "href": "https://bgm.tv/subject/273493"
-        },
-        "egs": {
-          "score": 87.66,
-          "votes": 1448,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=27720"
-        }
-      }
-    },
-    {
-      "rank": 50,
       "id": "v26154",
       "titles": {
         "en": "Jack Jeanne",
@@ -2370,11 +2326,11 @@
         "and",
         "swi"
       ],
-      "overallScore": 83.74230598669622,
+      "overallScore": 83.74591362126246,
       "sources": {
         "vndb": {
           "score": 87,
-          "votes": 539,
+          "votes": 540,
           "href": "https://vndb.org/v26154"
         },
         "bangumi": {
@@ -2390,11 +2346,55 @@
       }
     },
     {
+      "rank": 50,
+      "id": "v23741",
+      "titles": {
+        "en": "NUKITASHI 2",
+        "zh": "NUKITASHI 2",
+        "ja": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2"
+      },
+      "descriptions": {
+        "en": "After Junnosuke was victorious in the Pervert War, saving Seiran Island and establishing a new set of laws, he was celebrated as a hero along with his comrades. He enjoyed peaceful days with his NLNS friends while reminiscing about their past fierce battles and thought that it would continue forever. That was until one day he heard about a certain onahole from a friend on Onatter, a social network site where gentlemanly perverts gathered. This onahole’s sensation was so amazing that he stroked faster than the speed of light, causing him to be enveloped in a bright light and brought into another world, along with the SS Big Three, who just happened to be there at that time. This parallel world was a dream paradise where he had absolute authority as the feared SS deputy leader known as the ‘Sex Emperor’. The pervert laws were still the ones from before the war. Will he be able to safely return to his world? A new battle begins with the SS Big Three… [From Hau~Omochikaeri!]",
+        "zh": "今度は並行世界で大暴れ！？ SS副会長としての新たな闘いがはじまる！ それは、あったかもしれないグランドストーリーの後―― 青藍島を救い、真ドスケベ条例を生み出した主人公……橘淳之介。 彼はかの“ドスケベ戦役”以降、“鋼鉄の6人”のひとりとして、島の英雄となっていた。 激しい闘いの日々を懐かしく思いながら、NLNSの仲間たちと穏やかに過ごす毎日。 真の共存を勝ち得え、こんな毎日がこの先もずっと続ていく。 ――……そう、信じていた。 そんなある日のこと。 変態紳士の集うSNS“Onatter”で知り合った友人と、オナホールのデータを交換した淳之介。 しかしそのオナホの快感はあまりに凄まじく、シゴく手が光の速さを突破してしまう。 そしてたまたま居合わせたSSビッグスリーと共に、激しい光に呑みこまれ、別世界へと転移してしまった。 その並行世界とは、淳之介が“性帝”と呼ばれ畏怖され、SS副会長として絶対的な地位を築いている幻の桃源郷であった。 古きドスケベ条例の残る青藍島で、彼らは……。 淳之介は無事に元の世界へと帰還することができるのか？ SSビッグスリーと共に、新たな戦いが始まる――"
+      },
+      "year": 2019,
+      "released": "2019-07-26",
+      "image": "https://t.vndb.org/cv/80/78380.jpg",
+      "lengthMinutes": 2588,
+      "genres": [
+        "Qruppo",
+        "拔作岛",
+        "剧情作"
+      ],
+      "platforms": [
+        "win",
+        "and"
+      ],
+      "overallScore": 83.67713731343284,
+      "sources": {
+        "vndb": {
+          "score": 83.1,
+          "votes": 1653,
+          "href": "https://vndb.org/v23741"
+        },
+        "bangumi": {
+          "score": 81,
+          "votes": 2875,
+          "href": "https://bgm.tv/subject/273493"
+        },
+        "egs": {
+          "score": 87.66,
+          "votes": 1448,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=27720"
+        }
+      }
+    },
+    {
       "rank": 51,
       "id": "v20424",
       "titles": {
         "en": "Summer Pockets",
-        "zh": "夏日口袋",
+        "zh": "Summer Pockets",
         "ja": "Summer Pockets"
       },
       "descriptions": {
@@ -2403,7 +2403,7 @@
       },
       "year": 2018,
       "released": "2018-06-29",
-      "image": "https://t.vndb.org/cv/08/75908.jpg",
+      "image": "https://t.vndb.org/cv/30/85430.jpg",
       "lengthMinutes": 3268,
       "genres": [
         "key",
@@ -2417,11 +2417,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 83.60881101962774,
+      "overallScore": 83.60906643779504,
       "sources": {
         "vndb": {
           "score": 84.7,
-          "votes": 4915,
+          "votes": 4918,
           "href": "https://vndb.org/v20424"
         },
         "bangumi": {
@@ -2460,11 +2460,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 83.51404472618418,
+      "overallScore": 83.5140849039986,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 584,
+          "votes": 583,
           "href": "https://vndb.org/v768"
         },
         "bangumi": {
@@ -2529,7 +2529,7 @@
       "id": "v57",
       "titles": {
         "en": "Sharin no Kuni: The Girl Among the Sunflowers",
-        "zh": "车轮之国、向日葵的少女",
+        "zh": "车轮之国，向日葵的少女",
         "ja": "車輪の国、向日葵の少女"
       },
       "descriptions": {
@@ -2552,11 +2552,11 @@
         "ps3",
         "xb3"
       ],
-      "overallScore": 83.39498596942121,
+      "overallScore": 83.39540461138944,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 6945,
+          "votes": 6941,
           "href": "https://vndb.org/v57"
         },
         "bangumi": {
@@ -2576,7 +2576,7 @@
       "id": "v66",
       "titles": {
         "en": "CROSS†CHANNEL",
-        "zh": "交错†频道",
+        "zh": "CROSS†CHANNEL",
         "ja": "CROSS†CHANNEL"
       },
       "descriptions": {
@@ -2608,11 +2608,11 @@
         "xb3",
         "web"
       ],
-      "overallScore": 83.35849276428746,
+      "overallScore": 83.32837431777764,
       "sources": {
         "vndb": {
-          "score": 78.9,
-          "votes": 4957,
+          "score": 78.8,
+          "votes": 4956,
           "href": "https://vndb.org/v66"
         },
         "bangumi": {
@@ -2629,50 +2629,6 @@
     },
     {
       "rank": 56,
-      "id": "v17642",
-      "titles": {
-        "en": "Rance 03 - The Fall of Leazas",
-        "zh": "兰斯03 利萨斯陷落",
-        "ja": "ランス03 リーザス陥落"
-      },
-      "descriptions": {
-        "en": "On a certain day in April, LP 2, the great eastern country of Leazas fell after being invaded by an elite force from the militaristic northern country of Helman led by Imperial Prince Patton. With Patton's forces are supreme beings of great power, who are unable to be wounded by any of Leazas's strongest warriors—fiends. The castle was occupied in a matter of moments and Leazas's ruling monarch, Princess Lia was taken captive. Is this the end of Leazas? As the mighty nation becomes a thing of the past in but a single night, one ninja flees the castle, taking with her one of the country's national treasures and a simple message from the princess. With the nation's last shred of hope, she heads to the Free City of Ice in the west. She heads to the brutal warrior, who has nothing in his head but thoughts of beautiful women. [From MangaGamer] The gameplay has been completely revamped featuring a unique dungeon system with cards with several playable characters unlockable over the course of the game and the story changed in some ways to better adapt to the current plot of the ongoing games. While the plot has overall remained unchanged, several characters have been added and their backgrounds given more depth. It's also the first Rance game to include voice acting.",
-        "zh": "LP2年、4月。 その日、東の大国リーザスの王都が陥落した。 侵攻軍は、皇子パットン率いる北の軍事大国ヘルマンの精鋭たち。 そして何人にも傷つけられぬ、 他を冠絶する力を持つ存在――魔人。 城は瞬く間に制圧され、 指揮を執るべき王女リアは囚われの身となった。 ――リーザス、滅亡。 一夜にして過去の存在と成り果てたリーザスから、 ひとりの忍者が落ち延びていた。 手にするのはリーザスの国宝。 そして、王女からの最後の伝言。 一握りの最後の希望を抱えて向かう先は… 西の自由都市、アイス。 美女の事しか頭にない、あの鬼畜戦士の許だった。"
-      },
-      "year": 2015,
-      "released": "2015-08-28",
-      "image": "https://t.vndb.org/cv/15/95815.jpg",
-      "lengthMinutes": 2462,
-      "genres": [
-        "兰斯",
-        "alicesoft",
-        "RPG"
-      ],
-      "platforms": [
-        "win",
-        "web"
-      ],
-      "overallScore": 83.2440842667458,
-      "sources": {
-        "vndb": {
-          "score": 85,
-          "votes": 2006,
-          "href": "https://vndb.org/v17642"
-        },
-        "bangumi": {
-          "score": 82,
-          "votes": 3197,
-          "href": "https://bgm.tv/subject/134929"
-        },
-        "egs": {
-          "score": 83.54,
-          "votes": 1025,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22060"
-        }
-      }
-    },
-    {
-      "rank": 57,
       "id": "v22783",
       "titles": {
         "en": "MUSICUS!",
@@ -2698,11 +2654,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 83.13892577785504,
+      "overallScore": 83.11012362876545,
       "sources": {
         "vndb": {
-          "score": 80.5,
-          "votes": 964,
+          "score": 80.4,
+          "votes": 959,
           "href": "https://vndb.org/v22783"
         },
         "bangumi": {
@@ -2714,6 +2670,50 @@
           "score": 84.96,
           "votes": 623,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28634"
+        }
+      }
+    },
+    {
+      "rank": 57,
+      "id": "v17642",
+      "titles": {
+        "en": "Rance 03 - The Fall of Leazas",
+        "zh": "兰斯03 利萨斯陷落",
+        "ja": "ランス03 リーザス陥落"
+      },
+      "descriptions": {
+        "en": "On a certain day in April, LP 2, the great eastern country of Leazas fell after being invaded by an elite force from the militaristic northern country of Helman led by Imperial Prince Patton. With Patton's forces are supreme beings of great power, who are unable to be wounded by any of Leazas's strongest warriors—fiends. The castle was occupied in a matter of moments and Leazas's ruling monarch, Princess Lia was taken captive. Is this the end of Leazas? As the mighty nation becomes a thing of the past in but a single night, one ninja flees the castle, taking with her one of the country's national treasures and a simple message from the princess. With the nation's last shred of hope, she heads to the Free City of Ice in the west. She heads to the brutal warrior, who has nothing in his head but thoughts of beautiful women. [From MangaGamer] The gameplay has been completely revamped featuring a unique dungeon system with cards with several playable characters unlockable over the course of the game and the story changed in some ways to better adapt to the current plot of the ongoing games. While the plot has overall remained unchanged, several characters have been added and their backgrounds given more depth. It's also the first Rance game to include voice acting.",
+        "zh": "LP2年、4月。 その日、東の大国リーザスの王都が陥落した。 侵攻軍は、皇子パットン率いる北の軍事大国ヘルマンの精鋭たち。 そして何人にも傷つけられぬ、 他を冠絶する力を持つ存在――魔人。 城は瞬く間に制圧され、 指揮を執るべき王女リアは囚われの身となった。 ――リーザス、滅亡。 一夜にして過去の存在と成り果てたリーザスから、 ひとりの忍者が落ち延びていた。 手にするのはリーザスの国宝。 そして、王女からの最後の伝言。 一握りの最後の希望を抱えて向かう先は… 西の自由都市、アイス。 美女の事しか頭にない、あの鬼畜戦士の許だった。"
+      },
+      "year": 2015,
+      "released": "2015-08-28",
+      "image": "https://t.vndb.org/cv/15/95815.jpg",
+      "lengthMinutes": 2462,
+      "genres": [
+        "兰斯",
+        "alicesoft",
+        "RPG"
+      ],
+      "platforms": [
+        "win",
+        "web"
+      ],
+      "overallScore": 83.04847870182556,
+      "sources": {
+        "vndb": {
+          "score": 84.4,
+          "votes": 1921,
+          "href": "https://vndb.org/v17642"
+        },
+        "bangumi": {
+          "score": 82,
+          "votes": 3197,
+          "href": "https://bgm.tv/subject/134929"
+        },
+        "egs": {
+          "score": 83.54,
+          "votes": 1025,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22060"
         }
       }
     },
@@ -2741,11 +2741,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.98634995296331,
+      "overallScore": 82.96916705882353,
       "sources": {
         "vndb": {
-          "score": 82.2,
-          "votes": 374,
+          "score": 82.1,
+          "votes": 373,
           "href": "https://vndb.org/v2836"
         },
         "bangumi": {
@@ -2784,11 +2784,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.95380144629944,
+      "overallScore": 82.92260748084723,
       "sources": {
         "vndb": {
-          "score": 83.4,
-          "votes": 1547,
+          "score": 83.3,
+          "votes": 1494,
           "href": "https://vndb.org/v13802"
         },
         "bangumi": {
@@ -2808,7 +2808,7 @@
       "id": "v5154",
       "titles": {
         "en": "The Fruit of Grisaia",
-        "zh": "灰色的果实",
+        "zh": "灰色的果实 -LE FRUIT DE LA GRISAIA-",
         "ja": "グリザイアの果実 -LE FRUIT DE LA GRISAIA-"
       },
       "descriptions": {
@@ -2831,11 +2831,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 82.84523589363712,
+      "overallScore": 82.84461168648511,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 13083,
+          "votes": 13061,
           "href": "https://vndb.org/v5154"
         },
         "bangumi": {
@@ -2875,11 +2875,11 @@
         "win",
         "ps3"
       ],
-      "overallScore": 82.7043326700062,
+      "overallScore": 82.70385497493649,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 9596,
+          "votes": 9586,
           "href": "https://vndb.org/v1143"
         },
         "bangumi": {
@@ -2919,11 +2919,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 82.69409603436372,
+      "overallScore": 82.69224798464492,
       "sources": {
         "vndb": {
           "score": 84.7,
-          "votes": 2353,
+          "votes": 2347,
           "href": "https://vndb.org/v26987"
         },
         "bangumi": {
@@ -3012,11 +3012,11 @@
         "xb3",
         "web"
       ],
-      "overallScore": 82.46187592684133,
+      "overallScore": 82.46273176761434,
       "sources": {
         "vndb": {
           "score": 79,
-          "votes": 952,
+          "votes": 951,
           "href": "https://vndb.org/v45"
         },
         "bangumi": {
@@ -3108,11 +3108,11 @@
         "xxs",
         "web"
       ],
-      "overallScore": 82.1767653223778,
+      "overallScore": 82.17697426871175,
       "sources": {
         "vndb": {
           "score": 82.8,
-          "votes": 9247,
+          "votes": 9251,
           "href": "https://vndb.org/v3112"
         },
         "bangumi": {
@@ -3142,7 +3142,7 @@
       "year": 2006,
       "released": "2006-10-27",
       "image": "https://t.vndb.org/cv/64/93364.jpg",
-      "lengthMinutes": 2431,
+      "lengthMinutes": 2400,
       "genres": [
         "Nitro+CHiRAL",
         "BL",
@@ -3151,11 +3151,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.15964095744681,
+      "overallScore": 82.1602657807309,
       "sources": {
         "vndb": {
           "score": 83.1,
-          "votes": 911,
+          "votes": 912,
           "href": "https://vndb.org/v432"
         },
         "bangumi": {
@@ -3205,11 +3205,11 @@
         "xb3",
         "web"
       ],
-      "overallScore": 82.14920345170925,
+      "overallScore": 82.14910408140693,
       "sources": {
         "vndb": {
           "score": 81.7,
-          "votes": 11869,
+          "votes": 11873,
           "href": "https://vndb.org/v7"
         },
         "bangumi": {
@@ -3226,50 +3226,6 @@
     },
     {
       "rank": 69,
-      "id": "v1278",
-      "titles": {
-        "en": "Saihate no Ima",
-        "zh": "最尽头的现在",
-        "ja": "最果てのイマ"
-      },
-      "descriptions": {
-        "en": "This game tells the story of seven long-time friends. How they grew closer or further apart as they got older. The story is presented using a blog-like interface. The protagonist, Atemiya Shinobu, who was raised at a certain facility since a young age, had no one around him that could be called a \"friend\". Being that way, the first thing he started doing after leaving the facility with his sister - Chidori - was to find and make friends. Benio Azusa, a tomboyish girl who lived nearby. Hondou Sayaka, a quiet yet sharp-tongued girl who was in charge of raising the pets at school just like him. Tsukamoto Youko and Itsuki, a pair of siblings who belonged to a prestigious family around the area. Higuchi Shouji, a boy he knew by being attracted to the similarities they both share. Izuki Fueko, a girl he met by chance. Together with Shinobu, they were a group of seven. Just like that, each and every one of them, who had never experienced the joy of having friends, was able to meet each other and become companions. The story begins in a quiet town colored by dusk. Around the seven friends, there were understanding, empathy, conflict, and what's more, the fleeting love of adolescence. It was a friendship that could last forever. Such a simple happiness should have... lasted forever. That was until the \"enemy\" appeared. The \"enemy\" had disturbed the peaceful relationship of the seven people. Shinobu could not forgive that. He could not forgive the one that injures his companions, nor could he forgive the one that hurts another one's hearts. And when he realized all that, the world th",
-        "zh": "他们，向来是七个人—— 主角「贵宫忍」自幼在孤儿院长大，不曾有过朋友。因此，当他与姐姐「千鸟」一同离开那里时，最先想做的便是结交伙伴。 于是，他的身边聚齐了这样一群人： 有些男孩子气的邻家少女「红绪梓」； 同为饲养委员、寡言少语但言辞犀利的「本堂沙也加」； 当地名门「塚本」家的兄妹，「塚本斋」与「塚本叶子」； 因志同道合而相识的「樋口章二」； 以及，因一次偶然的邂逅而走近的「伊月笛子」。 连同忍在内，一共七人。 这群同样缺少朋友的人，从相识到成为伙伴，不知不觉已过数年。 故事的序幕，就在这座染上暮色的静谧小城中缓缓拉开。 七人之间，有理解与共鸣，亦有排斥与冲突。其间交织着青春期朦胧的爱恋，以及仿佛能持续到永远的友情。他们本以为，能永远沉浸在这微醺般的幸福之中。 ——直到「敌人」现身的那一刻。 「敌人」的出现，搅乱了七人的羁绊。 忍，绝不容忍。他绝不容忍伤害伙伴之物，更不愿容忍践踏心灵之物。 当这份决心萌生之时，环绕着忍他们的世界亦随之改变。一个本应存在于此的崭新世界……「圣域」……就此开启。 这，便是这样一个描绘“心”的故事。 一个描绘“心”之尽头究竟为何物的，故事—— 彼らはいつも七人だった――― 幼い頃、とある施設で育った主人公「貴宮忍」には、友達と呼べるものはいなかった。そんな忍が、姉の「千鳥」と共に施設を出て最初にしたことは、友達を作ること。近所に住むボーイッシュな少女「紅緒あずさ」。同じ飼育委員となった、寡黙であり辛辣でもある「本堂沙也加」。地域でも有名な一族に属している兄妹「塚本斎」と「葉子」。似た者同士といった感じで惹かれ合った「樋口章二」。そして、偶然の出会いから近付いた「伊月笛子」。 彼らと忍、合わせて７人。 共に友人に恵まれなかった面々が、知り合い、仲間となり、早数年。 物語は、黄昏に彩られた静かな街で幕を開けた。７人の間で繰り広げられる理解と共感、反発と衝突。そして、思春期の淡い恋愛感情。永遠に続く友情。そんなまどろみのような幸せの中に、ずっといられる―――はずだった。 ―――『敵』がその姿を現すまでは。 ７人の輪を掻き乱す『敵』。忍は、それを許さない。仲間を傷つけるものを許さない。心を傷つけるモノを許したくない。それに気付いたとき、忍たちを取り巻く世界が変わる。そこにあるべき新たな世界……聖域……に辿り着く。これは、そんな。心を描く物語。心の果てにあるものを描く、物語―――"
-      },
-      "year": 2005,
-      "released": "2005-08-12",
-      "image": "https://t.vndb.org/cv/16/95716.jpg",
-      "lengthMinutes": 2720,
-      "genres": [
-        "田中ロミオ",
-        "哲学",
-        "科幻"
-      ],
-      "platforms": [
-        "win",
-        "psp"
-      ],
-      "overallScore": 82.12683774453394,
-      "sources": {
-        "vndb": {
-          "score": 85.9,
-          "votes": 360,
-          "href": "https://vndb.org/v1278"
-        },
-        "bangumi": {
-          "score": 83,
-          "votes": 677,
-          "href": "https://bgm.tv/subject/7978"
-        },
-        "egs": {
-          "score": 80.41,
-          "votes": 757,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=4883"
-        }
-      }
-    },
-    {
-      "rank": 70,
       "id": "v211",
       "titles": {
         "en": "G-senjou no Maou - The Devil on G-String",
@@ -3295,11 +3251,11 @@
         "n3d",
         "vnd"
       ],
-      "overallScore": 82.11323550091404,
+      "overallScore": 82.11326280466976,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 12235,
+          "votes": 12229,
           "href": "https://vndb.org/v211"
         },
         "bangumi": {
@@ -3311,6 +3267,50 @@
           "score": 84.69,
           "votes": 5325,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7835"
+        }
+      }
+    },
+    {
+      "rank": 70,
+      "id": "v1278",
+      "titles": {
+        "en": "Saihate no Ima",
+        "zh": "最尽头的现在",
+        "ja": "最果てのイマ"
+      },
+      "descriptions": {
+        "en": "This game tells the story of seven long-time friends. How they grew closer or further apart as they got older. The story is presented using a blog-like interface. The protagonist, Atemiya Shinobu, who was raised at a certain facility since a young age, had no one around him that could be called a \"friend\". Being that way, the first thing he started doing after leaving the facility with his sister - Chidori - was to find and make friends. Benio Azusa, a tomboyish girl who lived nearby. Hondou Sayaka, a quiet yet sharp-tongued girl who was in charge of raising the pets at school just like him. Tsukamoto Youko and Itsuki, a pair of siblings who belonged to a prestigious family around the area. Higuchi Shouji, a boy he knew by being attracted to the similarities they both share. Izuki Fueko, a girl he met by chance. Together with Shinobu, they were a group of seven. Just like that, each and every one of them, who had never experienced the joy of having friends, was able to meet each other and become companions. The story begins in a quiet town colored by dusk. Around the seven friends, there were understanding, empathy, conflict, and what's more, the fleeting love of adolescence. It was a friendship that could last forever. Such a simple happiness should have... lasted forever. That was until the \"enemy\" appeared. The \"enemy\" had disturbed the peaceful relationship of the seven people. Shinobu could not forgive that. He could not forgive the one that injures his companions, nor could he forgive the one that hurts another one's hearts. And when he realized all that, the world th",
+        "zh": "他们，向来是七个人—— 主角「贵宫忍」自幼在孤儿院长大，不曾有过朋友。因此，当他与姐姐「千鸟」一同离开那里时，最先想做的便是结交伙伴。 于是，他的身边聚齐了这样一群人： 有些男孩子气的邻家少女「红绪梓」； 同为饲养委员、寡言少语但言辞犀利的「本堂沙也加」； 当地名门「塚本」家的兄妹，「塚本斋」与「塚本叶子」； 因志同道合而相识的「樋口章二」； 以及，因一次偶然的邂逅而走近的「伊月笛子」。 连同忍在内，一共七人。 这群同样缺少朋友的人，从相识到成为伙伴，不知不觉已过数年。 故事的序幕，就在这座染上暮色的静谧小城中缓缓拉开。 七人之间，有理解与共鸣，亦有排斥与冲突。其间交织着青春期朦胧的爱恋，以及仿佛能持续到永远的友情。他们本以为，能永远沉浸在这微醺般的幸福之中。 ——直到「敌人」现身的那一刻。 「敌人」的出现，搅乱了七人的羁绊。 忍，绝不容忍。他绝不容忍伤害伙伴之物，更不愿容忍践踏心灵之物。 当这份决心萌生之时，环绕着忍他们的世界亦随之改变。一个本应存在于此的崭新世界……「圣域」……就此开启。 这，便是这样一个描绘“心”的故事。 一个描绘“心”之尽头究竟为何物的，故事—— 彼らはいつも七人だった――― 幼い頃、とある施設で育った主人公「貴宮忍」には、友達と呼べるものはいなかった。そんな忍が、姉の「千鳥」と共に施設を出て最初にしたことは、友達を作ること。近所に住むボーイッシュな少女「紅緒あずさ」。同じ飼育委員となった、寡黙であり辛辣でもある「本堂沙也加」。地域でも有名な一族に属している兄妹「塚本斎」と「葉子」。似た者同士といった感じで惹かれ合った「樋口章二」。そして、偶然の出会いから近付いた「伊月笛子」。 彼らと忍、合わせて７人。 共に友人に恵まれなかった面々が、知り合い、仲間となり、早数年。 物語は、黄昏に彩られた静かな街で幕を開けた。７人の間で繰り広げられる理解と共感、反発と衝突。そして、思春期の淡い恋愛感情。永遠に続く友情。そんなまどろみのような幸せの中に、ずっといられる―――はずだった。 ―――『敵』がその姿を現すまでは。 ７人の輪を掻き乱す『敵』。忍は、それを許さない。仲間を傷つけるものを許さない。心を傷つけるモノを許したくない。それに気付いたとき、忍たちを取り巻く世界が変わる。そこにあるべき新たな世界……聖域……に辿り着く。これは、そんな。心を描く物語。心の果てにあるものを描く、物語―――"
+      },
+      "year": 2005,
+      "released": "2005-08-12",
+      "image": "https://t.vndb.org/cv/16/95716.jpg",
+      "lengthMinutes": 2720,
+      "genres": [
+        "田中ロミオ",
+        "哲学",
+        "科幻"
+      ],
+      "platforms": [
+        "win",
+        "psp"
+      ],
+      "overallScore": 82.10856781026939,
+      "sources": {
+        "vndb": {
+          "score": 85.8,
+          "votes": 359,
+          "href": "https://vndb.org/v1278"
+        },
+        "bangumi": {
+          "score": 83,
+          "votes": 677,
+          "href": "https://bgm.tv/subject/7978"
+        },
+        "egs": {
+          "score": 80.41,
+          "votes": 757,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=4883"
         }
       }
     },
@@ -3449,47 +3449,46 @@
     },
     {
       "rank": 74,
-      "id": "v26523",
+      "id": "v17046",
       "titles": {
-        "en": "9-nine-:Episode 4",
-        "zh": "9-nine-雪色雪花雪余痕",
-        "ja": "9-nine-ゆきいろゆきはなゆきのあと"
+        "en": "Monmusu Quest! Paradox RPG Zenshou",
+        "zh": "勇者大战魔物娘RPG前章",
+        "ja": "もんむす・くえすと！ ぱらどっくすRPG前章"
       },
       "descriptions": {
-        "en": "This is the fourth game in Palette’s 9-nine- series. 9-nine- takes place in the run-of-the-mill college town of Shiromitsugawa where an earthquake breaks a sacred artifact from the Shrine of the White Serpent, unleashing jewelry-like items that bestow their holder's special powers called \"Artifacts\" from a parallel world. When an incident involving a power that transcends human comprehension, Kakeru Niimi, our protagonist, investigates several branches (parallel worlds) in order to settle the matter. With the mastermind finally revealed, Sophitia, otherworldly entity set to reclaim the Artifacts, tells him to defeat this person pulling the strings. The first day, the day that the festival was cancelled due to the earthquake back at the shrine—Kakeru is now equipped with memories from every branch and is on the move to solve this conflict. Amidst this, a girl with a strong sense of justice from Kuho Girls Academy, Noa Yuuki, has an ability that seems to be the key to defeating the mastermind. Knowing this, Kakeru divulges about the events in other branches to her. All the while uncovering the secrets behind why the Artifacts come to this world, settling the scores with the Evil Eye's User, what will be the fate of these young men and women with otherworldly power at the fingertips? [Taken from Steam]",
-        "zh": "白巳津川市。学園都市であること以外になんの特色もない街。 大地震により、白蛇九十九神社に祀られていた神器が破損し、 並行世界から所有者に特殊能力を授ける装飾品「アーティファクト」が流入した。 その人知を超えた力を悪用した事件を主人公「新海翔」は、 様々な枝（並行世界）で調査、そして解決してきた。 そしてついに全ての黒幕が「イーリス」だと分かり、 イーリスを倒してくれと「ソフィーティア」にお願いされる。 始まりの日。白蛇九十九神社でフェスを行い大地震により中断されたあの日。 全ての枝の記憶を持った翔は、打倒イーリスのため動き始める。 そして玖方女学院の正義感あふれる少女「結城希亜」の能力、 「ジ・オーダー」がイーリス打倒のカギだと分かり、 翔は希亜に違う枝での出来事を打ち明ける。 アーティファクト流出の真相。魔眼のユーザーとの決着。 異能の力を手に入れた少年少女たちの運命は――。"
+        "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... This! Is! Monmusu Quest! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 150 enemy monsters in Part One alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [Based of English DLsite]",
+        "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 主人公は、勇者見習いの少年。 英雄だった父の背を追い、冒険の旅に! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・前章の総モンスター数は150体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※バグ修正アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※発売から約一週間後に、Hシーン全解放済セーブデータを公式サイトで配布予定。"
       },
-      "year": 2020,
-      "released": "2020-04-24",
-      "image": "https://t.vndb.org/cv/30/95130.jpg",
-      "lengthMinutes": 745,
+      "year": 2015,
+      "released": "2015-03-14",
+      "image": "https://t.vndb.org/cv/78/66378.jpg",
+      "lengthMinutes": 2400,
       "genres": [
-        "调色板",
-        "和泉つばす",
-        "分割商法"
+        "RPG",
+        "魔物娘",
+        "同人"
       ],
       "platforms": [
         "win",
         "and",
-        "ps4",
-        "swi"
+        "web"
       ],
-      "overallScore": 82.0073391948172,
+      "overallScore": 82.00279269602578,
       "sources": {
         "vndb": {
-          "score": 85.3,
-          "votes": 3745,
-          "href": "https://vndb.org/v26523"
+          "score": 82.8,
+          "votes": 595,
+          "href": "https://vndb.org/v17046"
         },
         "bangumi": {
-          "score": 77,
-          "votes": 4420,
-          "href": "https://bgm.tv/subject/290856"
+          "score": 75,
+          "votes": 150,
+          "href": "https://bgm.tv/subject/131500"
         },
         "egs": {
-          "score": 85.72,
-          "votes": 1760,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28639"
+          "score": 85.1,
+          "votes": 124,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20981"
         }
       }
     },
@@ -3521,11 +3520,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 82.00158184075191,
+      "overallScore": 82.00243133085237,
       "sources": {
         "vndb": {
           "score": 83.2,
-          "votes": 1182,
+          "votes": 1184,
           "href": "https://vndb.org/v15395"
         },
         "bangumi": {
@@ -3542,46 +3541,47 @@
     },
     {
       "rank": 76,
-      "id": "v17046",
+      "id": "v26523",
       "titles": {
-        "en": "Monmusu Quest! Paradox RPG Zenshou",
-        "zh": "勇者大战魔物娘RPG前章",
-        "ja": "もんむす・くえすと！ ぱらどっくすRPG前章"
+        "en": "9-nine-:Episode 4",
+        "zh": "9-nine-雪色雪花雪余痕",
+        "ja": "9-nine-ゆきいろゆきはなゆきのあと"
       },
       "descriptions": {
-        "en": "Lose and be ravished by the vamps! Battles sexy enchantresses, where failure ends in reverse rape! Party members are also monster girls who wildly fuck the hero! There's never a scene where the hero's in charge... This! Is! Monmusu Quest! An adventuring role-playing game in a fantasy world! The protagonist is a beginner hero. Following in the footsteps of his hero father, he sets off for glory! Where will the adventure take him? When at last his journey ends, will he have achieved his dream? Over 150 enemy monsters in Part One alone! All reverse-rape youjo (vixens)! Battle all kinds of reverse-rape youjo (vixens) and recruit them to your party! And, all it takes is a little pestering to get their libidos thrumming--- [Based of English DLsite]",
-        "zh": "負けたら妖女に犯される本格RPG! 戦闘で敗北すれば、魅惑的な妖女モンスターに逆レイプ! 仲間にしたモンスター娘にも、おねだりすれば逆レイプ! 男性側が女性側を性的に責めるシーンは一切なし! ・ファンタジー世界を冒険する本格ロールプレイングゲーム! 主人公は、勇者見習いの少年。 英雄だった父の背を追い、冒険の旅に! 果たして彼の運命は? 長い旅の果てに、目的を叶えることはできるのか? ・前章の総モンスター数は150体以上! 全員に敗北後逆レイプシーンが存在! 敵モンスターとの戦いで、敗北してしまえば―― 主人公はなすすべもなく逆レイプされ、あえなく妖女の餌食にされてしまうのだ。 生殖奴隷にされたり、性のオモチャにされたり、死ぬまで精液を搾り取られたり―― 全モンスターに敗北後逆レイプが存在し、様々な逆陵辱の末路が用意されている。 ・敵モンスターを仲間に! 味方にした妖女からも逆レイプ! 戦ったモンスターを仲間にする事が可能、一緒に冒険できる! また、仲間にHなおねだりをすれば逆レイプも―― ※バグ修正アップデートを行う場合、ファイル一式を差し替えます。 そのため、ダウンロードサイトに会員登録をした上での購入をお勧めします。 ※発売から約一週間後に、Hシーン全解放済セーブデータを公式サイトで配布予定。"
+        "en": "This is the fourth game in Palette’s 9-nine- series. 9-nine- takes place in the run-of-the-mill college town of Shiromitsugawa where an earthquake breaks a sacred artifact from the Shrine of the White Serpent, unleashing jewelry-like items that bestow their holder's special powers called \"Artifacts\" from a parallel world. When an incident involving a power that transcends human comprehension, Kakeru Niimi, our protagonist, investigates several branches (parallel worlds) in order to settle the matter. With the mastermind finally revealed, Sophitia, otherworldly entity set to reclaim the Artifacts, tells him to defeat this person pulling the strings. The first day, the day that the festival was cancelled due to the earthquake back at the shrine—Kakeru is now equipped with memories from every branch and is on the move to solve this conflict. Amidst this, a girl with a strong sense of justice from Kuho Girls Academy, Noa Yuuki, has an ability that seems to be the key to defeating the mastermind. Knowing this, Kakeru divulges about the events in other branches to her. All the while uncovering the secrets behind why the Artifacts come to this world, settling the scores with the Evil Eye's User, what will be the fate of these young men and women with otherworldly power at the fingertips? [Taken from Steam]",
+        "zh": "白巳津川市。学園都市であること以外になんの特色もない街。 大地震により、白蛇九十九神社に祀られていた神器が破損し、 並行世界から所有者に特殊能力を授ける装飾品「アーティファクト」が流入した。 その人知を超えた力を悪用した事件を主人公「新海翔」は、 様々な枝（並行世界）で調査、そして解決してきた。 そしてついに全ての黒幕が「イーリス」だと分かり、 イーリスを倒してくれと「ソフィーティア」にお願いされる。 始まりの日。白蛇九十九神社でフェスを行い大地震により中断されたあの日。 全ての枝の記憶を持った翔は、打倒イーリスのため動き始める。 そして玖方女学院の正義感あふれる少女「結城希亜」の能力、 「ジ・オーダー」がイーリス打倒のカギだと分かり、 翔は希亜に違う枝での出来事を打ち明ける。 アーティファクト流出の真相。魔眼のユーザーとの決着。 異能の力を手に入れた少年少女たちの運命は――。"
       },
-      "year": 2015,
-      "released": "2015-03-14",
-      "image": "https://t.vndb.org/cv/78/66378.jpg",
-      "lengthMinutes": 2400,
+      "year": 2020,
+      "released": "2020-04-24",
+      "image": "https://t.vndb.org/cv/30/95130.jpg",
+      "lengthMinutes": 745,
       "genres": [
-        "RPG",
-        "魔物娘",
-        "同人"
+        "调色板",
+        "和泉つばす",
+        "分割商法"
       ],
       "platforms": [
         "win",
         "and",
-        "web"
+        "ps4",
+        "swi"
       ],
-      "overallScore": 82.0010764262648,
+      "overallScore": 82.00031534038212,
       "sources": {
         "vndb": {
-          "score": 82.8,
-          "votes": 593,
-          "href": "https://vndb.org/v17046"
+          "score": 85.3,
+          "votes": 3722,
+          "href": "https://vndb.org/v26523"
         },
         "bangumi": {
-          "score": 75,
-          "votes": 150,
-          "href": "https://bgm.tv/subject/131500"
+          "score": 77,
+          "votes": 4420,
+          "href": "https://bgm.tv/subject/290856"
         },
         "egs": {
-          "score": 85.1,
-          "votes": 124,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20981"
+          "score": 85.72,
+          "votes": 1760,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28639"
         }
       }
     },
@@ -3590,7 +3590,7 @@
       "id": "v7679",
       "titles": {
         "en": "Danganronpa 2: Goodbye Despair",
-        "zh": "超级弹丸论破2 再见了绝望学园",
+        "zh": "超级弹丸论破2 再见绝望学园",
         "ja": "スーパーダンガンロンパ2 さよなら絶望学園"
       },
       "descriptions": {
@@ -3620,11 +3620,11 @@
         "xxs",
         "web"
       ],
-      "overallScore": 81.99528428093646,
+      "overallScore": 81.99466481822185,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 13638,
+          "votes": 13648,
           "href": "https://vndb.org/v7679"
         },
         "bangumi": {
@@ -3693,7 +3693,7 @@
       "id": "v7721",
       "titles": {
         "en": "Utawarerumono: Mask of Deception",
-        "zh": "传颂之物-虚伪的假面-",
+        "zh": "传颂之物 虚伪的假面",
         "ja": "うたわれるもの 偽りの仮面"
       },
       "descriptions": {
@@ -3763,11 +3763,11 @@
         "and",
         "dvd"
       ],
-      "overallScore": 81.86873248832555,
+      "overallScore": 81.84172198707952,
       "sources": {
         "vndb": {
-          "score": 86.7,
-          "votes": 417,
+          "score": 86.6,
+          "votes": 413,
           "href": "https://vndb.org/v31813"
         },
         "bangumi": {
@@ -3809,11 +3809,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 81.82109374999999,
+      "overallScore": 81.82190082644628,
       "sources": {
         "vndb": {
           "score": 82.7,
-          "votes": 868,
+          "votes": 870,
           "href": "https://vndb.org/v18152"
         },
         "bangumi": {
@@ -3857,11 +3857,11 @@
         "xbo",
         "xxs"
       ],
-      "overallScore": 81.75232517482517,
+      "overallScore": 81.7524653851324,
       "sources": {
         "vndb": {
           "score": 82.1,
-          "votes": 6105,
+          "votes": 6108,
           "href": "https://vndb.org/v7809"
         },
         "bangumi": {
@@ -3905,11 +3905,11 @@
         "and",
         "swi"
       ],
-      "overallScore": 81.65693172690763,
+      "overallScore": 81.65705032119914,
       "sources": {
         "vndb": {
           "score": 82.1,
-          "votes": 2904,
+          "votes": 2905,
           "href": "https://vndb.org/v11849"
         },
         "bangumi": {
@@ -3952,11 +3952,11 @@
         "and",
         "psv"
       ],
-      "overallScore": 81.61,
+      "overallScore": 81.60866711681297,
       "sources": {
         "vndb": {
           "score": 84.9,
-          "votes": 3932,
+          "votes": 3929,
           "href": "https://vndb.org/v5922"
         },
         "bangumi": {
@@ -4006,11 +4006,11 @@
         "swi",
         "mob"
       ],
-      "overallScore": 81.60531138956425,
+      "overallScore": 81.60403813796972,
       "sources": {
         "vndb": {
           "score": 78.2,
-          "votes": 3087,
+          "votes": 3091,
           "href": "https://vndb.org/v36"
         },
         "bangumi": {
@@ -4071,6 +4071,51 @@
     },
     {
       "rank": 87,
+      "id": "v60663",
+      "titles": {
+        "en": "Dimension Totsu Lovers!!",
+        "zh": "越界恋人!!",
+        "ja": "ディメンション凸ラバース！！"
+      },
+      "descriptions": {
+        "en": "200 years have passed since humanity was driven to the brink of extinction by the “monsters”—anti-reality disasters unleashed across the entire globe by the Black Train. Japan has been rebuilt by an anti-reality organization known as the “Academy”. Yet darkness always lurks beneath a peaceful world. There are outlaws called “Mages” who cast aside human decency in the name of pursuing truth. The protagonist, Houzuki Enju, is one such Mage—and an enemy of mankind. “My son, infiltrate the Academy and assassinate Yoruno Sakura, the student council president.” Enju is stunned by his father’s order. Until now, he has done nothing but bury himself in magical research, with not a single friend. Socially awkward and utterly naive to the outside world, he has no way to pass himself off as an ordinary student and sneak into the Academy. But what shocks him even more is the name Yoruno Sakura. It is none other than the girl he fell madly in love with at first sight just days earlier—the girl of his first love. [Translated from Official website]",
+        "zh": "『黒列車』が地球全土にばらまいた怪獣たちにより、 人類が絶滅寸前まで追い込まれてから200年後。 日本は“学園”という対反現実組織によって復興を果たしていた。 しかし平和な世界の裏には、必ず闇が潜むものである。 “魔術師”と呼ばれる真理の為に人道を無視する不法の輩が居た。 主人公――崩月槐は、“魔術師”であり、人類の敵である。 『息子よ、“学園”に潜入し、生徒会長・夜乃桜を暗殺せよ』 父に命じられ、槐は驚愕する。 槐は今まで魔術の研究漬けの日々で友達も0人。コミュ障で世間知らず。 “学園”に普通の生徒として潜入なんて出来るわけないからだ。 けれどそれ以上に『夜乃桜』という名前に驚いた。 つい先日に槐が一目惚れをした――初恋の少女の名前だったから。"
+      },
+      "year": 2026,
+      "released": "2026-04-24",
+      "image": "https://t.vndb.org/cv/90/126490.jpg",
+      "lengthMinutes": 1683,
+      "genres": [
+        "CRYSTALiA",
+        "水晶社",
+        "逢縁奇演"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "mac"
+      ],
+      "overallScore": 81.57483822422874,
+      "sources": {
+        "vndb": {
+          "score": 82.8,
+          "votes": 587,
+          "href": "https://vndb.org/v60663"
+        },
+        "bangumi": {
+          "score": 78,
+          "votes": 2128,
+          "href": "https://bgm.tv/subject/611546"
+        },
+        "egs": {
+          "score": 86.99,
+          "votes": 848,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=39837"
+        }
+      }
+    },
+    {
+      "rank": 88,
       "id": "v1564",
       "titles": {
         "en": "Luckydog1",
@@ -4120,51 +4165,6 @@
       }
     },
     {
-      "rank": 88,
-      "id": "v60663",
-      "titles": {
-        "en": "Dimension Totsu Lovers!!",
-        "zh": "越界恋人!!",
-        "ja": "ディメンション凸ラバース！！"
-      },
-      "descriptions": {
-        "en": "200 years have passed since humanity was driven to the brink of extinction by the “monsters”—anti-reality disasters unleashed across the entire globe by the Black Train. Japan has been rebuilt by an anti-reality organization known as the “Academy”. Yet darkness always lurks beneath a peaceful world. There are outlaws called “Mages” who cast aside human decency in the name of pursuing truth. The protagonist, Houzuki Enju, is one such Mage—and an enemy of mankind. “My son, infiltrate the Academy and assassinate Yoruno Sakura, the student council president.” Enju is stunned by his father’s order. Until now, he has done nothing but bury himself in magical research, with not a single friend. Socially awkward and utterly naive to the outside world, he has no way to pass himself off as an ordinary student and sneak into the Academy. But what shocks him even more is the name Yoruno Sakura. It is none other than the girl he fell madly in love with at first sight just days earlier—the girl of his first love. [Translated from Official website]",
-        "zh": "『黒列車』が地球全土にばらまいた怪獣たちにより、 人類が絶滅寸前まで追い込まれてから200年後。 日本は“学園”という対反現実組織によって復興を果たしていた。 しかし平和な世界の裏には、必ず闇が潜むものである。 “魔術師”と呼ばれる真理の為に人道を無視する不法の輩が居た。 主人公――崩月槐は、“魔術師”であり、人類の敵である。 『息子よ、“学園”に潜入し、生徒会長・夜乃桜を暗殺せよ』 父に命じられ、槐は驚愕する。 槐は今まで魔術の研究漬けの日々で友達も0人。コミュ障で世間知らず。 “学園”に普通の生徒として潜入なんて出来るわけないからだ。 けれどそれ以上に『夜乃桜』という名前に驚いた。 つい先日に槐が一目惚れをした――初恋の少女の名前だったから。"
-      },
-      "year": 2026,
-      "released": "2026-04-24",
-      "image": "https://t.vndb.org/cv/90/126490.jpg",
-      "lengthMinutes": 1683,
-      "genres": [
-        "CRYSTALiA",
-        "水晶社",
-        "逢縁奇演"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "mac"
-      ],
-      "overallScore": 81.56154308617234,
-      "sources": {
-        "vndb": {
-          "score": 82.7,
-          "votes": 592,
-          "href": "https://vndb.org/v60663"
-        },
-        "bangumi": {
-          "score": 78,
-          "votes": 2128,
-          "href": "https://bgm.tv/subject/611546"
-        },
-        "egs": {
-          "score": 86.99,
-          "votes": 848,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=39837"
-        }
-      }
-    },
-    {
       "rank": 89,
       "id": "v711",
       "titles": {
@@ -4200,11 +4200,11 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 81.50158044185885,
+      "overallScore": 81.50138613861385,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 9691,
+          "votes": 9695,
           "href": "https://vndb.org/v711"
         },
         "bangumi": {
@@ -4221,49 +4221,94 @@
     },
     {
       "rank": 90,
-      "id": "v12392",
+      "id": "v29383",
       "titles": {
-        "en": "Monobeno -Happy End-",
-        "zh": "茂伸奇谈-Happy End-",
-        "ja": "ものべの -happy end-"
+        "en": "Lupercalia of the Silent Accord",
+        "zh": "冥契的牧神节",
+        "ja": "冥契のルペルカリア"
       },
       "descriptions": {
-        "en": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's",
-        "zh": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's"
+        "en": "\"There is only one method to equal gods. It's to become cruel like gods.\" Salvador Dali A prodigious young actress passed away. At the end of the magnificent play, the highly esteemed girl found a kernel of truth. Years pass and spring arrives. In a freshman welcoming party, a certain program will catch the protagonist Sewa Tamaki's eye. \"Welcome to the Lampyris Troupe!\" A guerilla public performance that would be held by a student theatre group. The protagonist, once debuted as a child prodigy but now left the path of the theatre arts, indulged in nostalgic memories. \"Let's peek in for a bit\" An irrational story born out of curiosity. Once the curtain for the tale unfolds, it probably won't stop until the very end. An airhead girl who loves to act, Kakehashi Kohaku. Theatre arts' poster child, Nionomiya Meguri. A net idol currently rising in popularity, Amatsuka Nanana. The girl working behind-the-scenes who gave up acting, Hakadori Rize. \"Let's make it the best play!\" They would perform a public play based on Norse mythology entitled \"Philia\". While bathed under the dazzling spotlight, they who dance the tale are beautiful. The white hair with red eyes leads the way. To a convenient conclusion for you. [From official summary]",
+        "zh": "奥深いシナリオで好評を博した「冥契のルぺルカリア」がPlayStation®4 / Nintendo Switch™で登場！ 今作で追加されたイベントで、ヒロイン達の新たな一面に触れて頂けます。"
       },
-      "year": 2013,
-      "released": "2013-10-25",
-      "image": "https://t.vndb.org/cv/19/111619.jpg",
-      "lengthMinutes": 4303,
+      "year": 2021,
+      "released": "2021-02-26",
+      "image": "https://t.vndb.org/cv/94/90194.jpg",
+      "lengthMinutes": 1578,
       "genres": [
-        "Visual novel"
+        "桐葉",
+        "rkr",
+        "妹"
       ],
       "platforms": [
         "win",
-        "psv",
-        "web"
+        "ps4",
+        "swi"
       ],
-      "overallScore": 81.40572927597063,
+      "overallScore": 81.32762061403508,
       "sources": {
         "vndb": {
-          "score": 83.5,
-          "votes": 425,
-          "href": "https://vndb.org/v12392"
+          "score": 81.5,
+          "votes": 859,
+          "href": "https://vndb.org/v29383"
         },
         "bangumi": {
-          "score": null,
-          "votes": null,
-          "href": null
+          "score": 70,
+          "votes": 41,
+          "href": "https://bgm.tv/subject/508259"
         },
         "egs": {
-          "score": 79.72,
-          "votes": 352,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=18799"
+          "score": 81.67,
+          "votes": 616,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=30122"
         }
       }
     },
     {
       "rank": 91,
+      "id": "v12369",
+      "titles": {
+        "en": "Fate/EXTRA CCC",
+        "zh": "Fate/EXTRA CCC",
+        "ja": "Fate/EXTRA CCC"
+      },
+      "descriptions": {
+        "en": "Head to the other side of the Fate Extra, the secret place where only the privileged few are allowed to enter. Because of a bug in the system, the Holy Grail wars is mutated. A new game starts, its lure and power draw magicians from across cyberspace. Players are exposed to new dangers and the girls reveal a side of themselves that they have kept hidden in the first game. The person who knows the truth is Sakura, and the servant waiting to be claimed is Saber. Full of tension and seduction, this is an adventure that simply could not be missed. [From Play Asia]",
+        "zh": "《Fate/EXTRA CCC》是一款由Imageepoch开发，TYPE-MOON监制并由Marvelous AQL于2013年3月28日发行的PSP平台游戏，是《Fate/EXTRA》的续作。 本作以因灵子计算机错误而发生变质的月之圣杯为舞台，描绘了主人公与为掌握月之圣杯而暗中活动的神秘美少女·BB之间的战斗。 本作简介： 《Fate/EXTRA》完全新作 沉溺之夜，就此拉开序幕。 战斗舞台从—— 月球表层＝Fate/EXTRA 移往—— 月球背面＝Fate/EXTRA CCC 以 2032 年近未来 为舞台、描绘“电脑世界圣杯战争”的《Fate/EXTRA》， 如今将编织其 “IF” 路线的完全新作登场！ 舞台基础与《Fate/EXTRA》相同。 然而，维系着《EXTRA》世界的灵子计算机发生致命错误， 世界本身的“存在方式”产生变异，由此展开一段截然不同的全新物语。 握有关键的，是那位在《Fate》系列中为人熟知的存在——樱。 被改写的圣杯战争。 淫靡而妖艳的故事，此刻揭开帷幕。 “少女的情念”——以及灼烧月球的爱之诗篇。 以崩坏的圣杯战争为舞台，被讲述的又一则 “EXTRA”。 简介原文： 『フェイト／エクストラ』完全新作 溺れる夜が、始まる。 戦いの舞台は 月の表側の＝フェイト／エクストラ から 月の裏側へ＝フェイト／エクストラ ＣＣＣ 2032年の近未来を舞台に、 電脳世界での聖杯戦争を描いた『フェイト／エクストラ』。 その「if」の物語を紡ぐ完全新作が登場！ 舞台は『フェイト／エクストラ』と同様である。 しかし『エクストラ』の世界を生み出している霊子コンピュータに致命的なエラーが発生し、 世界そのものの在り方が変異した、まったく新たな物語が展開。 カギを握るのは、『フェイト』シリーズの登場人物として知られる桜。 書き換えられた聖杯戦争 淫靡で妖艶な物語が、いま幕を開ける。 「少女の情念」、そして月を焦がす愛の詩。 破綻した聖杯戦争を舞台に語られるもう一つの”EXTRA”"
+      },
+      "year": 2013,
+      "released": "2013-03-28",
+      "image": "https://t.vndb.org/cv/95/92395.jpg",
+      "lengthMinutes": 3300,
+      "genres": [
+        "Type-Moon",
+        "Fate",
+        "奈須きのこ"
+      ],
+      "platforms": [
+        "psp"
+      ],
+      "overallScore": 81.32638619620008,
+      "sources": {
+        "vndb": {
+          "score": 82.7,
+          "votes": 840,
+          "href": "https://vndb.org/v12369"
+        },
+        "bangumi": {
+          "score": 77,
+          "votes": 307,
+          "href": "https://bgm.tv/subject/35862"
+        },
+        "egs": {
+          "score": 82.55,
+          "votes": 95,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16034"
+        }
+      }
+    },
+    {
+      "rank": 92,
       "id": "v16212",
       "titles": {
         "en": "A Clockwork Ley-Line: Flowers Falling in the Morning Mist",
@@ -4289,11 +4334,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 81.32858044164038,
+      "overallScore": 81.30616374141502,
       "sources": {
         "vndb": {
-          "score": 81.6,
-          "votes": 1011,
+          "score": 81.5,
+          "votes": 1001,
           "href": "https://vndb.org/v16212"
         },
         "bangumi": {
@@ -4309,95 +4354,7 @@
       }
     },
     {
-      "rank": 92,
-      "id": "v29383",
-      "titles": {
-        "en": "Lupercalia of the Silent Accord",
-        "zh": "冥契的牧神节",
-        "ja": "冥契のルペルカリア"
-      },
-      "descriptions": {
-        "en": "\"There is only one method to equal gods. It's to become cruel like gods.\" Salvador Dali A prodigious young actress passed away. At the end of the magnificent play, the highly esteemed girl found a kernel of truth. Years pass and spring arrives. In a freshman welcoming party, a certain program will catch the protagonist Sewa Tamaki's eye. \"Welcome to the Lampyris Troupe!\" A guerilla public performance that would be held by a student theatre group. The protagonist, once debuted as a child prodigy but now left the path of the theatre arts, indulged in nostalgic memories. \"Let's peek in for a bit\" An irrational story born out of curiosity. Once the curtain for the tale unfolds, it probably won't stop until the very end. An airhead girl who loves to act, Kakehashi Kohaku. Theatre arts' poster child, Nionomiya Meguri. A net idol currently rising in popularity, Amatsuka Nanana. The girl working behind-the-scenes who gave up acting, Hakadori Rize. \"Let's make it the best play!\" They would perform a public play based on Norse mythology entitled \"Philia\". While bathed under the dazzling spotlight, they who dance the tale are beautiful. The white hair with red eyes leads the way. To a convenient conclusion for you. [From official summary]",
-        "zh": "奥深いシナリオで好評を博した「冥契のルぺルカリア」がPlayStation®4 / Nintendo Switch™で登場！ 今作で追加されたイベントで、ヒロイン達の新たな一面に触れて頂けます。"
-      },
-      "year": 2021,
-      "released": "2021-02-26",
-      "image": "https://t.vndb.org/cv/94/90194.jpg",
-      "lengthMinutes": 1578,
-      "genres": [
-        "桐葉",
-        "rkr",
-        "妹"
-      ],
-      "platforms": [
-        "win",
-        "ps4",
-        "swi"
-      ],
-      "overallScore": 81.32790366721403,
-      "sources": {
-        "vndb": {
-          "score": 81.5,
-          "votes": 862,
-          "href": "https://vndb.org/v29383"
-        },
-        "bangumi": {
-          "score": 70,
-          "votes": 41,
-          "href": "https://bgm.tv/subject/508259"
-        },
-        "egs": {
-          "score": 81.67,
-          "votes": 616,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=30122"
-        }
-      }
-    },
-    {
       "rank": 93,
-      "id": "v12369",
-      "titles": {
-        "en": "Fate/EXTRA CCC",
-        "zh": "Fate/EXTRA CCC",
-        "ja": "Fate/EXTRA CCC"
-      },
-      "descriptions": {
-        "en": "Head to the other side of the Fate Extra, the secret place where only the privileged few are allowed to enter. Because of a bug in the system, the Holy Grail wars is mutated. A new game starts, its lure and power draw magicians from across cyberspace. Players are exposed to new dangers and the girls reveal a side of themselves that they have kept hidden in the first game. The person who knows the truth is Sakura, and the servant waiting to be claimed is Saber. Full of tension and seduction, this is an adventure that simply could not be missed. [From Play Asia]",
-        "zh": "《Fate/EXTRA CCC》是一款由Imageepoch开发，TYPE-MOON监制并由Marvelous AQL于2013年3月28日发行的PSP平台游戏，是《Fate/EXTRA》的续作。 本作以因灵子计算机错误而发生变质的月之圣杯为舞台，描绘了主人公与为掌握月之圣杯而暗中活动的神秘美少女·BB之间的战斗。 本作简介： 《Fate/EXTRA》完全新作 沉溺之夜，就此拉开序幕。 战斗舞台从—— 月球表层＝Fate/EXTRA 移往—— 月球背面＝Fate/EXTRA CCC 以 2032 年近未来 为舞台、描绘“电脑世界圣杯战争”的《Fate/EXTRA》， 如今将编织其 “IF” 路线的完全新作登场！ 舞台基础与《Fate/EXTRA》相同。 然而，维系着《EXTRA》世界的灵子计算机发生致命错误， 世界本身的“存在方式”产生变异，由此展开一段截然不同的全新物语。 握有关键的，是那位在《Fate》系列中为人熟知的存在——樱。 被改写的圣杯战争。 淫靡而妖艳的故事，此刻揭开帷幕。 “少女的情念”——以及灼烧月球的爱之诗篇。 以崩坏的圣杯战争为舞台，被讲述的又一则 “EXTRA”。 简介原文： 『フェイト／エクストラ』完全新作 溺れる夜が、始まる。 戦いの舞台は 月の表側の＝フェイト／エクストラ から 月の裏側へ＝フェイト／エクストラ ＣＣＣ 2032年の近未来を舞台に、 電脳世界での聖杯戦争を描いた『フェイト／エクストラ』。 その「if」の物語を紡ぐ完全新作が登場！ 舞台は『フェイト／エクストラ』と同様である。 しかし『エクストラ』の世界を生み出している霊子コンピュータに致命的なエラーが発生し、 世界そのものの在り方が変異した、まったく新たな物語が展開。 カギを握るのは、『フェイト』シリーズの登場人物として知られる桜。 書き換えられた聖杯戦争 淫靡で妖艶な物語が、いま幕を開ける。 「少女の情念」、そして月を焦がす愛の詩。 破綻した聖杯戦争を舞台に語られるもう一つの”EXTRA”"
-      },
-      "year": 2013,
-      "released": "2013-03-28",
-      "image": "https://t.vndb.org/cv/95/92395.jpg",
-      "lengthMinutes": 3300,
-      "genres": [
-        "Type-Moon",
-        "Fate",
-        "奈須きのこ"
-      ],
-      "platforms": [
-        "psp"
-      ],
-      "overallScore": 81.32532013969733,
-      "sources": {
-        "vndb": {
-          "score": 82.7,
-          "votes": 839,
-          "href": "https://vndb.org/v12369"
-        },
-        "bangumi": {
-          "score": 77,
-          "votes": 307,
-          "href": "https://bgm.tv/subject/35862"
-        },
-        "egs": {
-          "score": 82.55,
-          "votes": 95,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16034"
-        }
-      }
-    },
-    {
-      "rank": 94,
       "id": "v6245",
       "titles": {
         "en": "Maji de Watashi ni Koishinasai! S",
@@ -4420,11 +4377,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.30359309443566,
+      "overallScore": 81.3025377144038,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 5102,
+          "votes": 5091,
           "href": "https://vndb.org/v6245"
         },
         "bangumi": {
@@ -4440,7 +4397,7 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 94,
       "id": "v599",
       "titles": {
         "en": "Forest",
@@ -4464,11 +4421,11 @@
         "win",
         "web"
       ],
-      "overallScore": 81.26721267374084,
+      "overallScore": 81.26905666018837,
       "sources": {
         "vndb": {
           "score": 75.1,
-          "votes": 772,
+          "votes": 771,
           "href": "https://vndb.org/v599"
         },
         "bangumi": {
@@ -4484,7 +4441,7 @@
       }
     },
     {
-      "rank": 96,
+      "rank": 95,
       "id": "v5652",
       "titles": {
         "en": "Kamidori Alchemy Meister",
@@ -4507,11 +4464,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.23402138628985,
+      "overallScore": 81.23412382954328,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 5193,
+          "votes": 5187,
           "href": "https://vndb.org/v5652"
         },
         "bangumi": {
@@ -4527,7 +4484,7 @@
       }
     },
     {
-      "rank": 97,
+      "rank": 96,
       "id": "v50",
       "titles": {
         "en": "Fate/hollow ataraxia",
@@ -4575,6 +4532,55 @@
       }
     },
     {
+      "rank": 97,
+      "id": "v12849",
+      "titles": {
+        "en": "Aokana - Four Rhythms Across the Blue",
+        "zh": "苍之彼方的四重奏",
+        "ja": "蒼の彼方のフォーリズム"
+      },
+      "descriptions": {
+        "en": "In a world where flying through the sky is as simple as riding a bicycle, the sport \"Flying Circus\" is all the rage. Following the discovery of anti-gravitons, special shoes that allow an individual to fly, Anti-Graviton Shoes, took the world by storm. And with the Grav Shoes came an entirely new world for people to explore. Not long after, that revolution in technology gave birth to a brand new sport, Flying Circus, which used shoes to make players compete in the open sky. Hinata Masaya, who was once considered a prodigy, turned his back on Flying Circus after suffering a crushing defeat, although there was also another reason... However, his former passion is reignited while teaching the new transfer student, Kurashina Asuka, how to fly. This time, Masaya chooses to enter the world of Flying Circus not as a player, but as a coach. Sometimes fighting, and at other times encouraging each other, he and his team decided to challenge the top student-athletes in Japan. Now, with Asuka by his side, how high will he be able to fly? This is a love story about those who met through the sky, as well as the friends who surround them. [Edited from NekoNyan]",
+        "zh": "这是一个在空中飞翔就像骑自行车一样简单的世界。 反重力粒子被发现后，人类发明了梦想已久的飞空鞋——反重力粒子鞋（俗称『重力鞋』），它的问世，为人类带来了全新的视野。而一种使用重力鞋的竞技运动『FLYING CIRCUS』也随之诞生。 主人公·日向晶也在这项运动上曾是个备受瞩目的新星。 然而一次压倒性的败北，和某个其他的原因，让他就此与赛场诀别—— 直到他邂逅了转校生仓科明日香。在他指导明日香做飞行训练的日子里，曾经的热情也渐渐复苏。 终于，他以另一种身份，重新出现在FLYING CIRCUS的赛场上。时而切磋技艺，时而相互鼓励，迎接一个又一个劲敌的挑战。 与明日香携手共进的主人公，这次能展翅高飞到何处呢——这是一部因『飞翔』而相遇的两个人，与伙伴们共同谱写的青春恋爱故事。 [简介原文] 空を飛ぶことが、自転車に乗るぐらい簡単にできる世界。 そこで流行しているスポーツ『フライングサーカス』（ドッグファイトレース）。 かつて、そのスポーツで将来を期待されていた主人公は、圧倒的な敗北による挫折と、ある理由からそこを離れていた。 だが、転校生である倉科明日香と出会い、空の飛び方を教えるうちに昔の熱が戻ってくる。 立場が変わっての『フライングサーカス』への出場。 明日香の手を握った主人公は、今度はどこまで高く飛べるのか。 『空を飛ぶ』ことを巡って出会ったふたりと、その仲間たちが贈る青春恋愛物語。 少女たちが空を駆け、恋を知る物語。"
+      },
+      "year": 2014,
+      "released": "2014-11-28",
+      "image": "https://t.vndb.org/cv/55/79855.jpg",
+      "lengthMinutes": 2655,
+      "genres": [
+        "sprite",
+        "青春",
+        "蒼の彼方のフォーリズム"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "ios",
+        "and",
+        "ps4",
+        "psv",
+        "swi"
+      ],
+      "overallScore": 81.18382728374812,
+      "sources": {
+        "vndb": {
+          "score": 82.5,
+          "votes": 6756,
+          "href": "https://vndb.org/v12849"
+        },
+        "bangumi": {
+          "score": 78,
+          "votes": 4564,
+          "href": "https://bgm.tv/subject/76912"
+        },
+        "egs": {
+          "score": 83.27,
+          "votes": 1802,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19232"
+        }
+      }
+    },
+    {
       "rank": 98,
       "id": "v414",
       "titles": {
@@ -4605,11 +4611,11 @@
         "vnd",
         "web"
       ],
-      "overallScore": 81.20850516858798,
+      "overallScore": 81.17779312212294,
       "sources": {
         "vndb": {
-          "score": 75.8,
-          "votes": 3166,
+          "score": 75.7,
+          "votes": 3160,
           "href": "https://vndb.org/v414"
         },
         "bangumi": {
@@ -4626,55 +4632,6 @@
     },
     {
       "rank": 99,
-      "id": "v12849",
-      "titles": {
-        "en": "Aokana - Four Rhythms Across the Blue",
-        "zh": "苍之彼方的四重奏",
-        "ja": "蒼の彼方のフォーリズム"
-      },
-      "descriptions": {
-        "en": "In a world where flying through the sky is as simple as riding a bicycle, the sport \"Flying Circus\" is all the rage. Following the discovery of anti-gravitons, special shoes that allow an individual to fly, Anti-Graviton Shoes, took the world by storm. And with the Grav Shoes came an entirely new world for people to explore. Not long after, that revolution in technology gave birth to a brand new sport, Flying Circus, which used shoes to make players compete in the open sky. Hinata Masaya, who was once considered a prodigy, turned his back on Flying Circus after suffering a crushing defeat, although there was also another reason... However, his former passion is reignited while teaching the new transfer student, Kurashina Asuka, how to fly. This time, Masaya chooses to enter the world of Flying Circus not as a player, but as a coach. Sometimes fighting, and at other times encouraging each other, he and his team decided to challenge the top student-athletes in Japan. Now, with Asuka by his side, how high will he be able to fly? This is a love story about those who met through the sky, as well as the friends who surround them. [Edited from NekoNyan]",
-        "zh": "这是一个在空中飞翔就像骑自行车一样简单的世界。 反重力粒子被发现后，人类发明了梦想已久的飞空鞋——反重力粒子鞋（俗称『重力鞋』），它的问世，为人类带来了全新的视野。而一种使用重力鞋的竞技运动『FLYING CIRCUS』也随之诞生。 主人公·日向晶也在这项运动上曾是个备受瞩目的新星。 然而一次压倒性的败北，和某个其他的原因，让他就此与赛场诀别—— 直到他邂逅了转校生仓科明日香。在他指导明日香做飞行训练的日子里，曾经的热情也渐渐复苏。 终于，他以另一种身份，重新出现在FLYING CIRCUS的赛场上。时而切磋技艺，时而相互鼓励，迎接一个又一个劲敌的挑战。 与明日香携手共进的主人公，这次能展翅高飞到何处呢——这是一部因『飞翔』而相遇的两个人，与伙伴们共同谱写的青春恋爱故事。 [简介原文] 空を飛ぶことが、自転車に乗るぐらい簡単にできる世界。 そこで流行しているスポーツ『フライングサーカス』（ドッグファイトレース）。 かつて、そのスポーツで将来を期待されていた主人公は、圧倒的な敗北による挫折と、ある理由からそこを離れていた。 だが、転校生である倉科明日香と出会い、空の飛び方を教えるうちに昔の熱が戻ってくる。 立場が変わっての『フライングサーカス』への出場。 明日香の手を握った主人公は、今度はどこまで高く飛べるのか。 『空を飛ぶ』ことを巡って出会ったふたりと、その仲間たちが贈る青春恋愛物語。 少女たちが空を駆け、恋を知る物語。"
-      },
-      "year": 2014,
-      "released": "2014-11-28",
-      "image": "https://t.vndb.org/cv/55/79855.jpg",
-      "lengthMinutes": 2655,
-      "genres": [
-        "sprite",
-        "青春",
-        "蒼の彼方のフォーリズム"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "ios",
-        "and",
-        "ps4",
-        "psv",
-        "swi"
-      ],
-      "overallScore": 81.18579535744801,
-      "sources": {
-        "vndb": {
-          "score": 82.5,
-          "votes": 6777,
-          "href": "https://vndb.org/v12849"
-        },
-        "bangumi": {
-          "score": 78,
-          "votes": 4564,
-          "href": "https://bgm.tv/subject/76912"
-        },
-        "egs": {
-          "score": 83.27,
-          "votes": 1802,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19232"
-        }
-      }
-    },
-    {
-      "rank": 100,
       "id": "v9678",
       "titles": {
         "en": "Rose Guns Days",
@@ -4719,7 +4676,7 @@
       }
     },
     {
-      "rank": 101,
+      "rank": 100,
       "id": "v20032",
       "titles": {
         "en": "The Silver Case",
@@ -4747,11 +4704,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 81.0981723237598,
+      "overallScore": 81.09921942758022,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 1047,
+          "votes": 1051,
           "href": "https://vndb.org/v20032"
         },
         "bangumi": {
@@ -4767,7 +4724,7 @@
       }
     },
     {
-      "rank": 102,
+      "rank": 101,
       "id": "v26664",
       "titles": {
         "en": "Cherry Clouds * Scarlet Love",
@@ -4792,11 +4749,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 81.00431925316572,
+      "overallScore": 81.01521594377138,
       "sources": {
         "vndb": {
-          "score": 81,
-          "votes": 592,
+          "score": 81.1,
+          "votes": 589,
           "href": "https://vndb.org/v26664"
         },
         "bangumi": {
@@ -4812,7 +4769,7 @@
       }
     },
     {
-      "rank": 103,
+      "rank": 102,
       "id": "v18495",
       "titles": {
         "en": "Akeiro Kaikitan",
@@ -4835,10 +4792,10 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.96076414823327,
+      "overallScore": 80.98052858374031,
       "sources": {
         "vndb": {
-          "score": 79.9,
+          "score": 80,
           "votes": 344,
           "href": "https://vndb.org/v18495"
         },
@@ -4855,7 +4812,7 @@
       }
     },
     {
-      "rank": 104,
+      "rank": 103,
       "id": "v37",
       "titles": {
         "en": "The Rotting Princess ~Euthanasia~",
@@ -4879,11 +4836,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.95958962037483,
+      "overallScore": 80.95996635585888,
       "sources": {
         "vndb": {
           "score": 79,
-          "votes": 591,
+          "votes": 590,
           "href": "https://vndb.org/v37"
         },
         "bangumi": {
@@ -4899,7 +4856,7 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 104,
       "id": "v20860",
       "titles": {
         "en": "Hikari no Umi no Apeiria",
@@ -4922,11 +4879,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.95887410625396,
+      "overallScore": 80.95907650520599,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 574,
+          "votes": 572,
           "href": "https://vndb.org/v20860"
         },
         "bangumi": {
@@ -4942,7 +4899,7 @@
       }
     },
     {
-      "rank": 106,
+      "rank": 105,
       "id": "v2133",
       "titles": {
         "en": "Ar tonelico II: Melody of Metafalica",
@@ -4963,11 +4920,11 @@
       "platforms": [
         "ps2"
       ],
-      "overallScore": 80.90583497053046,
+      "overallScore": 80.90621975147155,
       "sources": {
         "vndb": {
           "score": 81.2,
-          "votes": 660,
+          "votes": 661,
           "href": "https://vndb.org/v2133"
         },
         "bangumi": {
@@ -4983,7 +4940,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 106,
       "id": "v25931",
       "titles": {
         "en": "Your Turn To Die -Death Game By Majority-",
@@ -5007,11 +4964,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.83501161890008,
+      "overallScore": 80.83550967741934,
       "sources": {
         "vndb": {
           "score": 81.8,
-          "votes": 1580,
+          "votes": 1581,
           "href": "https://vndb.org/v25931"
         },
         "bangumi": {
@@ -5027,7 +4984,7 @@
       }
     },
     {
-      "rank": 108,
+      "rank": 107,
       "id": "v7723",
       "titles": {
         "en": "The Labyrinth of Grisaia",
@@ -5054,11 +5011,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.79595239360289,
+      "overallScore": 80.79669132123662,
       "sources": {
         "vndb": {
           "score": 80.3,
-          "votes": 4864,
+          "votes": 4850,
           "href": "https://vndb.org/v7723"
         },
         "bangumi": {
@@ -5074,7 +5031,7 @@
       }
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": "v8095",
       "titles": {
         "en": "Black Wolves Saga -Bloody Nightmare-",
@@ -5117,51 +5074,7 @@
       }
     },
     {
-      "rank": 110,
-      "id": "v10028",
-      "titles": {
-        "en": "The Colorful Light -The Eternal Chapter In World's End Tale-",
-        "zh": "五彩斑斓的曙光",
-        "ja": "いろとりどりのヒカリ"
-      },
-      "descriptions": {
-        "en": "Now finally together in a new world, Yuuma begins living with Shinku. Even though they both love each other greatly, they become flustered when they try to convey their feelings across. There’s also after stories for the other four heroines, along with a side episode for Shinku’s younger sister, Ai. [From Hau~ Omochikaeri!]",
-        "zh": "世界は終わり、僕は新しい夢を見る。 二階堂真紅。僕のいちばん、大好きな人。 新しい世界と、小さなアパートの部屋で、僕らは二人暮らしを始めた。 恋することを知り、願いを叶えて・・・手と手を取り合い。 幸せだった。 なれないことにドギマギしたり。 なかなか伝えられない想いに、あくせくしたり。 どうしてこんなにも思いどうりにならないのか・・・と少し落ち込んでみたりもするけれど。 だからこそ。もっともっと、お互いを好きになる。 大切な人たちと、何より愛しい君と―笑顔でいられる。 そんな時間が、そんな世界が。 いつまでも、どこまでも、続いていくものだと、僕は信じていた。 だからこそ誓うんだ。 もう二度と、君のこの手を離さない・・・。 そうしてもう一度だけ、二人で見上げたあの空に、願おう。 ぼくらの声が届限りの、すべての君が・・・いつまでも幸せで、ありますように。"
-      },
-      "year": 2012,
-      "released": "2012-08-31",
-      "image": "https://t.vndb.org/cv/82/88282.jpg",
-      "lengthMinutes": 2230,
-      "genres": [
-        "FAVORITE",
-        "光鸟鸟",
-        "真红"
-      ],
-      "platforms": [
-        "win",
-        "psv"
-      ],
-      "overallScore": 80.56072654889277,
-      "sources": {
-        "vndb": {
-          "score": 84.4,
-          "votes": 676,
-          "href": "https://vndb.org/v10028"
-        },
-        "bangumi": {
-          "score": 77,
-          "votes": 1807,
-          "href": "https://bgm.tv/subject/37755"
-        },
-        "egs": {
-          "score": 83.06,
-          "votes": 1024,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16919"
-        }
-      }
-    },
-    {
-      "rank": 111,
+      "rank": 109,
       "id": "v7724",
       "titles": {
         "en": "The Eden of Grisaia",
@@ -5186,11 +5099,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.56048484848486,
+      "overallScore": 80.56060728744939,
       "sources": {
         "vndb": {
           "score": 80.5,
-          "votes": 3936,
+          "votes": 3922,
           "href": "https://vndb.org/v7724"
         },
         "bangumi": {
@@ -5206,7 +5119,51 @@
       }
     },
     {
-      "rank": 112,
+      "rank": 110,
+      "id": "v10028",
+      "titles": {
+        "en": "The Colorful Light -The Eternal Chapter In World's End Tale-",
+        "zh": "五彩斑斓的曙光",
+        "ja": "いろとりどりのヒカリ"
+      },
+      "descriptions": {
+        "en": "Now finally together in a new world, Yuuma begins living with Shinku. Even though they both love each other greatly, they become flustered when they try to convey their feelings across. There’s also after stories for the other four heroines, along with a side episode for Shinku’s younger sister, Ai. [From Hau~ Omochikaeri!]",
+        "zh": "世界は終わり、僕は新しい夢を見る。 二階堂真紅。僕のいちばん、大好きな人。 新しい世界と、小さなアパートの部屋で、僕らは二人暮らしを始めた。 恋することを知り、願いを叶えて・・・手と手を取り合い。 幸せだった。 なれないことにドギマギしたり。 なかなか伝えられない想いに、あくせくしたり。 どうしてこんなにも思いどうりにならないのか・・・と少し落ち込んでみたりもするけれど。 だからこそ。もっともっと、お互いを好きになる。 大切な人たちと、何より愛しい君と―笑顔でいられる。 そんな時間が、そんな世界が。 いつまでも、どこまでも、続いていくものだと、僕は信じていた。 だからこそ誓うんだ。 もう二度と、君のこの手を離さない・・・。 そうしてもう一度だけ、二人で見上げたあの空に、願おう。 ぼくらの声が届限りの、すべての君が・・・いつまでも幸せで、ありますように。"
+      },
+      "year": 2012,
+      "released": "2012-08-31",
+      "image": "https://t.vndb.org/cv/82/88282.jpg",
+      "lengthMinutes": 2230,
+      "genres": [
+        "FAVORITE",
+        "光鸟鸟",
+        "真红"
+      ],
+      "platforms": [
+        "win",
+        "psv"
+      ],
+      "overallScore": 80.5559441953164,
+      "sources": {
+        "vndb": {
+          "score": 84.4,
+          "votes": 671,
+          "href": "https://vndb.org/v10028"
+        },
+        "bangumi": {
+          "score": 77,
+          "votes": 1807,
+          "href": "https://bgm.tv/subject/37755"
+        },
+        "egs": {
+          "score": 83.06,
+          "votes": 1024,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16919"
+        }
+      }
+    },
+    {
+      "rank": 111,
       "id": "v428",
       "titles": {
         "en": "Zoku Satsuriku no Django -Jigoku no Shoukinkubi-",
@@ -5249,11 +5206,54 @@
       }
     },
     {
+      "rank": 112,
+      "id": "v12392",
+      "titles": {
+        "en": "Monobeno -Happy End-",
+        "zh": "茂伸奇谈-Happy End-",
+        "ja": "ものべの -happy end-"
+      },
+      "descriptions": {
+        "en": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's",
+        "zh": "After six years, Tooru returned with his younger sister Natsuha to the remote village of Monobeno deep in the mountains of Kochi prefecture. They reunited with the Akashaguma (child-like Yamori Youkai) Sumi, the Kasayou Hishakaku, and his childhood friend and self-proclaimed fiancée Alice. They played in the mountains, visited the shrine, and were visited by the Ushi Oni Tooko just like in the past. Just as they were getting used to living in Monobeno, it was time for the Shichi Seisai summer festival dedicated to the local deity Himemiya-sama. The festival was lively, concluding with the masked dance. While watching the dancing, Natsuha suddenly started shaking, complaining that her body felt cold. Tooru quickly took her to Naotake — the doctor and Alice's father, but nothing seemed wrong with her. They went to play in the nearby stream the next day. Hearing the waterfall caused Natsuha to panic and run in fear, but they couldn't find a reason for her peculiar actions. That night, she appeared in front of them very much an adult, and she bled in her nether regions for the first time. Unable to figure out what caused these inexplicable changes, they could only calm her down and watch over her. Another shock awaited them in the morning when they found Natsuha had returned to her normal size but without any memories of the day before. They decided to head back to the city for a proper examination. Unfortunately, a major landslide blocked off the only entrance to the village. Natsuha wished to leave badly, saying something scary was approaching her. What was causing Natsuha's"
+      },
+      "year": 2013,
+      "released": "2013-10-25",
+      "image": "https://t.vndb.org/cv/19/111619.jpg",
+      "lengthMinutes": 4303,
+      "genres": [
+        "Visual novel"
+      ],
+      "platforms": [
+        "win",
+        "psv",
+        "web"
+      ],
+      "overallScore": 80.50073089700996,
+      "sources": {
+        "vndb": {
+          "score": 81.6,
+          "votes": 375,
+          "href": "https://vndb.org/v12392"
+        },
+        "bangumi": {
+          "score": null,
+          "votes": null,
+          "href": null
+        },
+        "egs": {
+          "score": 79.72,
+          "votes": 352,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=18799"
+        }
+      }
+    },
+    {
       "rank": 113,
       "id": "v1153",
       "titles": {
         "en": "Memories Off 2nd",
-        "zh": "秋之回忆2",
+        "zh": "告别回忆2nd",
         "ja": "メモリーズオフ セカンド"
       },
       "descriptions": {
@@ -5327,11 +5327,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.4778282208589,
+      "overallScore": 80.4691189790037,
       "sources": {
         "vndb": {
           "score": 81.8,
-          "votes": 827,
+          "votes": 819,
           "href": "https://vndb.org/v20602"
         },
         "bangumi": {
@@ -5351,7 +5351,7 @@
       "id": "v11093",
       "titles": {
         "en": "A Clockwork Ley-Line: Daybreak of Remnants Shadow",
-        "zh": "时钟机关的Ley-line-残影之夜将明时-",
+        "zh": "时钟机关的Ley-line -残影之夜将明时-",
         "ja": "時計仕掛けのレイライン －残影の夜が明ける時－"
       },
       "descriptions": {
@@ -5373,11 +5373,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.45064337273773,
+      "overallScore": 80.45224819201341,
       "sources": {
         "vndb": {
           "score": 79.6,
-          "votes": 1165,
+          "votes": 1156,
           "href": "https://vndb.org/v11093"
         },
         "bangumi": {
@@ -5424,11 +5424,11 @@
         "xbo",
         "xxs"
       ],
-      "overallScore": 80.3815846714205,
+      "overallScore": 80.38125185906969,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 3740,
+          "votes": 3743,
           "href": "https://vndb.org/v21289"
         },
         "bangumi": {
@@ -5492,7 +5492,7 @@
       "id": "v5844",
       "titles": {
         "en": "Kajiri Kamui Kagura",
-        "zh": "神咒神威神乐",
+        "zh": "神咒神威神乐 曙光",
         "ja": "神咒神威神楽"
       },
       "descriptions": {
@@ -5512,11 +5512,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 80.29678244972578,
+      "overallScore": 80.29399926820344,
       "sources": {
         "vndb": {
           "score": 84.1,
-          "votes": 429,
+          "votes": 428,
           "href": "https://vndb.org/v5844"
         },
         "bangumi": {
@@ -5557,11 +5557,11 @@
         "ps2",
         "psv"
       ],
-      "overallScore": 80.26608505997818,
+      "overallScore": 80.26744692433314,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 818,
+          "votes": 821,
           "href": "https://vndb.org/v1281"
         },
         "bangumi": {
@@ -5578,56 +5578,10 @@
     },
     {
       "rank": 120,
-      "id": "v13188",
-      "titles": {
-        "en": "Sengoku † Koihime ~Otome Kenran ☆ Sengoku Emaki~",
-        "zh": "戦国†恋姫～乙女絢爛☆戦国絵巻～",
-        "ja": "戦国†恋姫～乙女絢爛☆戦国絵巻～"
-      },
-      "descriptions": {
-        "en": "Kensuke trained hard every day under the tutelage of his uncle Kazuto. One day, when he held a sword he found in the storehouse, he lost consciousness. When he came to, he found himself in a place he did not recognize. He met a girl who introduced herself as Oda Saburou Kuon Nobunaga. She held out her hand to a stunned Kensuke and asked him to become her husband and accompany her on the road to national supremacy. They travelled across the country, racking up victories in this period of social upheaval. However, there was one enemy they could not defeat: the oni. These man-eating, blood-drinking beasts soon took over all of Japan, plunging the country into hell. However, Kuon and Kensuke vowed to continue fighting, issuing a written appeal to all the influential lords: “Samurai who are not afraid of even the oni, gather under me and let us save Japan together!” [From Hau~ Omochikaeri!]",
-        "zh": "雌伏の時を経て、新たな恋姫たちの物語が始まる！ 主人公・新田剣丞は、叔父である北郷一刀のもとで修行に励む日々を送っていた。 ある日、蔵で見つけた刀を手にした瞬間、剣丞は意識を失い── 気がつくと、光輝く刀を握りしめ、見たことのない風景の中に居た。 そこで出会った一人の少女。 自らを “織田 三郎 久遠 信長” と名乗った少女は、呆然とする剣丞に手を差し伸べる。 「我の夫となれ。 そして共に天下への道を歩もうぞ！」 自分が居た世界とは違う、下克上渦巻く戦国の世に戸惑いを覚えながら、少年と少女は力を合わせて戦い、そして勝利を積み重ねていく。 しかし運命は、そんなふたりに容赦無く襲い掛かる。 様々な苦難を乗り越え、急接近したふたりの前に、抗うことの出来ない大きな壁が立ちはだかったのだ。 “鬼”。 人を喰らい、生き血をすする異形の者は、やがて日本全土を侵略していった。 弱き者たちが次々と鬼の刃に倒れ、さながら地獄と化した日本を救うため、少年と少女は傷つきながらも立ち上がり、各地の有力大名に檄を飛ばした──。 『我が下に集え！ 鬼をも恐れぬサムライたちよ！ この日本を救うために！』"
-      },
-      "year": 2013,
-      "released": "2013-12-20",
-      "image": "https://t.vndb.org/cv/73/97773.jpg",
-      "lengthMinutes": 4658,
-      "genres": [
-        "全年龄",
-        "桜咲千依",
-        "片桐雏太"
-      ],
-      "platforms": [
-        "win",
-        "dvd",
-        "ps4",
-        "swi"
-      ],
-      "overallScore": 80.20268614514609,
-      "sources": {
-        "vndb": {
-          "score": 85.2,
-          "votes": 345,
-          "href": "https://vndb.org/v13188"
-        },
-        "bangumi": {
-          "score": 70,
-          "votes": 28,
-          "href": "https://bgm.tv/subject/84038"
-        },
-        "egs": {
-          "score": 71.07,
-          "votes": 105,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19459"
-        }
-      }
-    },
-    {
-      "rank": 121,
       "id": "v17102",
       "titles": {
         "en": "STEINS;GATE 0",
-        "zh": "命运石之门 0",
+        "zh": "命运石之门0",
         "ja": "STEINS;GATE 0"
       },
       "descriptions": {
@@ -5651,11 +5605,11 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 80.1807445789428,
+      "overallScore": 80.24992081447964,
       "sources": {
         "vndb": {
-          "score": 80.7,
-          "votes": 7894,
+          "score": 80.8,
+          "votes": 7903,
           "href": "https://vndb.org/v17102"
         },
         "bangumi": {
@@ -5667,6 +5621,49 @@
           "score": 79.67,
           "votes": 138,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22161"
+        }
+      }
+    },
+    {
+      "rank": 121,
+      "id": "v18685",
+      "titles": {
+        "en": "Dies irae ~Interview with Kaziklu Bey~",
+        "zh": "神怒之日 ～夜访穿刺公～",
+        "ja": "Dies irae ~Interview with Kaziklu Bey~"
+      },
+      "descriptions": {
+        "en": "\"My mother was my sister.\" Brooklyn, New York - The man who sat across the interviewer at the vampire bar known as the \"Borges House\" began his story with those odd words. Following the end World War II, the pallid SS officer traversed the globe to many a raging battlefield, leaving carnage unforeseen in his wake. The vampire of the battlefield. The wandering Hakenkreuz. Though his saga was passed down as naught but a stale ghost story, it was no mere urban legend. For he was Wilhelm Ehrenburg - hunted in absolute secrecy by the UN as a remnant of the Third Reich, enemy of the world, and one of the infamous members of the demonic Longinus Dreizehn Orden. And after over half a century, the time had finally come for him to depart for Japan in order to fulfill his most ardent desire. Humoring this interviewer he would have ignored or slain any other day was merely a whim birthed from the exaltation of the promised time drawing ever closer. That was the only reason our intrepid interviewer found him in a talkative mood. Thus, as he reflected on his life, Wilhelm grew nostalgic - sentimental, even - for the path he had walked. And when asked, he unveiled his past piece by piece. From the accursed blood that poisoned his very soul, to the blight wrought by the works of Mercury. He spun a tale of the day he awakened to the truth of his being, and of the woman who had the nature of Wilhelm's existence engraved upon her very being. \"Don't you worry, I'm gonna tell you everything. From the first moment I met her, to the very end of our story.\" [From Steam]",
+        "zh": "我が初恋（はじまり）よ 枯れ落ちろ―― Dies irae アニメ化に先駆ける外伝企画。 ドラマＣＤ『Todestag Verloren』に続く第二弾。 聖槍十三騎士団黒円卓第四位、ヴィルヘルム・エーレンブルグ。 大儀式魔術、黄金錬成を控え、日本に向かう直前の彼は、 訪れたインタビュアーに己の過去を語り始める。 それは１９４４年、ワルシャワの戦場で出会ったアルビノの少女との物語。"
+      },
+      "year": 2016,
+      "released": "2016-03-25",
+      "image": "https://t.vndb.org/cv/79/80379.jpg",
+      "lengthMinutes": 550,
+      "genres": [
+        "正田崇",
+        "LIGHT",
+        "全年龄"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 80.21183953033267,
+      "sources": {
+        "vndb": {
+          "score": 80.3,
+          "votes": 936,
+          "href": "https://vndb.org/v18685"
+        },
+        "bangumi": {
+          "score": 78,
+          "votes": 282,
+          "href": "https://bgm.tv/subject/156122"
+        },
+        "egs": {
+          "score": 81.93,
+          "votes": 210,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22875"
         }
       }
     },
@@ -5698,11 +5695,11 @@
         "psp",
         "swi"
       ],
-      "overallScore": 80.15539121114683,
+      "overallScore": 80.15337199312715,
       "sources": {
         "vndb": {
           "score": 81.2,
-          "votes": 4040,
+          "votes": 4031,
           "href": "https://vndb.org/v548"
         },
         "bangumi": {
@@ -5719,49 +5716,6 @@
     },
     {
       "rank": 123,
-      "id": "v18685",
-      "titles": {
-        "en": "Dies irae ~Interview with Kaziklu Bey~",
-        "zh": "神怒之日 ～夜访穿刺公～",
-        "ja": "Dies irae ~Interview with Kaziklu Bey~"
-      },
-      "descriptions": {
-        "en": "\"My mother was my sister.\" Brooklyn, New York - The man who sat across the interviewer at the vampire bar known as the \"Borges House\" began his story with those odd words. Following the end World War II, the pallid SS officer traversed the globe to many a raging battlefield, leaving carnage unforeseen in his wake. The vampire of the battlefield. The wandering Hakenkreuz. Though his saga was passed down as naught but a stale ghost story, it was no mere urban legend. For he was Wilhelm Ehrenburg - hunted in absolute secrecy by the UN as a remnant of the Third Reich, enemy of the world, and one of the infamous members of the demonic Longinus Dreizehn Orden. And after over half a century, the time had finally come for him to depart for Japan in order to fulfill his most ardent desire. Humoring this interviewer he would have ignored or slain any other day was merely a whim birthed from the exaltation of the promised time drawing ever closer. That was the only reason our intrepid interviewer found him in a talkative mood. Thus, as he reflected on his life, Wilhelm grew nostalgic - sentimental, even - for the path he had walked. And when asked, he unveiled his past piece by piece. From the accursed blood that poisoned his very soul, to the blight wrought by the works of Mercury. He spun a tale of the day he awakened to the truth of his being, and of the woman who had the nature of Wilhelm's existence engraved upon her very being. \"Don't you worry, I'm gonna tell you everything. From the first moment I met her, to the very end of our story.\" [From Steam]",
-        "zh": "我が初恋（はじまり）よ 枯れ落ちろ―― Dies irae アニメ化に先駆ける外伝企画。 ドラマＣＤ『Todestag Verloren』に続く第二弾。 聖槍十三騎士団黒円卓第四位、ヴィルヘルム・エーレンブルグ。 大儀式魔術、黄金錬成を控え、日本に向かう直前の彼は、 訪れたインタビュアーに己の過去を語り始める。 それは１９４４年、ワルシャワの戦場で出会ったアルビノの少女との物語。"
-      },
-      "year": 2016,
-      "released": "2016-03-25",
-      "image": "https://t.vndb.org/cv/79/80379.jpg",
-      "lengthMinutes": 550,
-      "genres": [
-        "正田崇",
-        "LIGHT",
-        "全年龄"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 80.15075065274152,
-      "sources": {
-        "vndb": {
-          "score": 80.2,
-          "votes": 935,
-          "href": "https://vndb.org/v18685"
-        },
-        "bangumi": {
-          "score": 78,
-          "votes": 282,
-          "href": "https://bgm.tv/subject/156122"
-        },
-        "egs": {
-          "score": 81.93,
-          "votes": 210,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22875"
-        }
-      }
-    },
-    {
-      "rank": 124,
       "id": "v38429",
       "titles": {
         "en": "Hira Hira Hihiru",
@@ -5784,11 +5738,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.09261874197689,
+      "overallScore": 80.0929580479452,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 443,
+          "votes": 442,
           "href": "https://vndb.org/v38429"
         },
         "bangumi": {
@@ -5804,7 +5758,7 @@
       }
     },
     {
-      "rank": 125,
+      "rank": 124,
       "id": "v27057",
       "titles": {
         "en": "Bishoujo Mangekyou -Kotowari to Meikyuu no Shoujo-",
@@ -5825,11 +5779,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.06136912751677,
+      "overallScore": 80.06273419991035,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 579,
+          "votes": 577,
           "href": "https://vndb.org/v27057"
         },
         "bangumi": {
@@ -5845,7 +5799,7 @@
       }
     },
     {
-      "rank": 126,
+      "rank": 125,
       "id": "v20598",
       "titles": {
         "en": "Maji de Watashi ni Koishinasai! A-1",
@@ -5868,11 +5822,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.05715060240965,
+      "overallScore": 80.05621866505588,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 2519,
+          "votes": 2510,
           "href": "https://vndb.org/v20598"
         },
         "bangumi": {
@@ -5888,7 +5842,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 126,
       "id": "v21852",
       "titles": {
         "en": "Kinkoi: Golden Loveriche",
@@ -5916,11 +5870,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.01131648031112,
+      "overallScore": 80.01073728236554,
       "sources": {
         "vndb": {
           "score": 81.5,
-          "votes": 3936,
+          "votes": 3932,
           "href": "https://vndb.org/v21852"
         },
         "bangumi": {
@@ -5936,7 +5890,7 @@
       }
     },
     {
-      "rank": 128,
+      "rank": 127,
       "id": "v2047",
       "titles": {
         "en": "Rance VI - Collapse of Zeth",
@@ -5960,11 +5914,11 @@
         "win",
         "web"
       ],
-      "overallScore": 80.0069040333797,
+      "overallScore": 79.98231481481481,
       "sources": {
         "vndb": {
-          "score": 79.2,
-          "votes": 2315,
+          "score": 79.1,
+          "votes": 2253,
           "href": "https://vndb.org/v2047"
         },
         "bangumi": {
@@ -5980,7 +5934,7 @@
       }
     },
     {
-      "rank": 129,
+      "rank": 128,
       "id": "v23393",
       "titles": {
         "en": "UuultraC",
@@ -6023,7 +5977,7 @@
       }
     },
     {
-      "rank": 130,
+      "rank": 129,
       "id": "v14265",
       "titles": {
         "en": "Hoshi Ori Yume Mirai",
@@ -6048,11 +6002,11 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 79.84826127819548,
+      "overallScore": 79.84748235294117,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 2776,
+          "votes": 2770,
           "href": "https://vndb.org/v14265"
         },
         "bangumi": {
@@ -6064,6 +6018,52 @@
           "score": 80.2,
           "votes": 766,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19483"
+        }
+      }
+    },
+    {
+      "rank": 130,
+      "id": "v13188",
+      "titles": {
+        "en": "Sengoku † Koihime ~Otome Kenran ☆ Sengoku Emaki~",
+        "zh": "戦国†恋姫～乙女絢爛☆戦国絵巻～",
+        "ja": "戦国†恋姫～乙女絢爛☆戦国絵巻～"
+      },
+      "descriptions": {
+        "en": "Kensuke trained hard every day under the tutelage of his uncle Kazuto. One day, when he held a sword he found in the storehouse, he lost consciousness. When he came to, he found himself in a place he did not recognize. He met a girl who introduced herself as Oda Saburou Kuon Nobunaga. She held out her hand to a stunned Kensuke and asked him to become her husband and accompany her on the road to national supremacy. They travelled across the country, racking up victories in this period of social upheaval. However, there was one enemy they could not defeat: the oni. These man-eating, blood-drinking beasts soon took over all of Japan, plunging the country into hell. However, Kuon and Kensuke vowed to continue fighting, issuing a written appeal to all the influential lords: “Samurai who are not afraid of even the oni, gather under me and let us save Japan together!” [From Hau~ Omochikaeri!]",
+        "zh": "雌伏の時を経て、新たな恋姫たちの物語が始まる！ 主人公・新田剣丞は、叔父である北郷一刀のもとで修行に励む日々を送っていた。 ある日、蔵で見つけた刀を手にした瞬間、剣丞は意識を失い── 気がつくと、光輝く刀を握りしめ、見たことのない風景の中に居た。 そこで出会った一人の少女。 自らを “織田 三郎 久遠 信長” と名乗った少女は、呆然とする剣丞に手を差し伸べる。 「我の夫となれ。 そして共に天下への道を歩もうぞ！」 自分が居た世界とは違う、下克上渦巻く戦国の世に戸惑いを覚えながら、少年と少女は力を合わせて戦い、そして勝利を積み重ねていく。 しかし運命は、そんなふたりに容赦無く襲い掛かる。 様々な苦難を乗り越え、急接近したふたりの前に、抗うことの出来ない大きな壁が立ちはだかったのだ。 “鬼”。 人を喰らい、生き血をすする異形の者は、やがて日本全土を侵略していった。 弱き者たちが次々と鬼の刃に倒れ、さながら地獄と化した日本を救うため、少年と少女は傷つきながらも立ち上がり、各地の有力大名に檄を飛ばした──。 『我が下に集え！ 鬼をも恐れぬサムライたちよ！ この日本を救うために！』"
+      },
+      "year": 2013,
+      "released": "2013-12-20",
+      "image": "https://t.vndb.org/cv/73/97773.jpg",
+      "lengthMinutes": 4658,
+      "genres": [
+        "全年龄",
+        "桜咲千依",
+        "片桐雏太"
+      ],
+      "platforms": [
+        "win",
+        "dvd",
+        "ps4",
+        "swi"
+      ],
+      "overallScore": 79.82053140096619,
+      "sources": {
+        "vndb": {
+          "score": 84.8,
+          "votes": 332,
+          "href": "https://vndb.org/v13188"
+        },
+        "bangumi": {
+          "score": 70,
+          "votes": 28,
+          "href": "https://bgm.tv/subject/84038"
+        },
+        "egs": {
+          "score": 71.07,
+          "votes": 105,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19459"
         }
       }
     },
@@ -6091,11 +6091,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.74222429557753,
+      "overallScore": 79.74214179104477,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 809,
+          "votes": 810,
           "href": "https://vndb.org/v470"
         },
         "bangumi": {
@@ -6182,11 +6182,11 @@
         "and",
         "swi"
       ],
-      "overallScore": 79.61315302491104,
+      "overallScore": 79.61324478178368,
       "sources": {
         "vndb": {
           "score": 80,
-          "votes": 3507,
+          "votes": 3508,
           "href": "https://vndb.org/v7853"
         },
         "bangumi": {
@@ -6206,7 +6206,7 @@
       "id": "v18160",
       "titles": {
         "en": "Collar x Malice",
-        "zh": "项圈×恶意",
+        "zh": "項圈×惡意",
         "ja": "Collar x Malice"
       },
       "descriptions": {
@@ -6281,11 +6281,11 @@
         "web",
         "mob"
       ],
-      "overallScore": 79.58838065522622,
+      "overallScore": 79.59042267590684,
       "sources": {
         "vndb": {
           "score": 75.5,
-          "votes": 2921,
+          "votes": 2917,
           "href": "https://vndb.org/v70"
         },
         "bangumi": {
@@ -6314,7 +6314,7 @@
       },
       "year": 2014,
       "released": "2014-08-18",
-      "image": "https://t.vndb.org/cv/53/87453.jpg",
+      "image": "https://t.vndb.org/cv/65/79365.jpg",
       "lengthMinutes": 908,
       "genres": [
         "Visual novel"
@@ -6328,11 +6328,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.56194174757282,
+      "overallScore": 79.56197793837961,
       "sources": {
         "vndb": {
           "score": 79.6,
-          "votes": 5202,
+          "votes": 5207,
           "href": "https://vndb.org/v18872"
         },
         "bangumi": {
@@ -6376,11 +6376,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.47590180032734,
+      "overallScore": 79.4778947368421,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 1263,
+          "votes": 1265,
           "href": "https://vndb.org/v14908"
         },
         "bangumi": {
@@ -6420,11 +6420,11 @@
         "win",
         "lin"
       ],
-      "overallScore": 79.44982021574111,
+      "overallScore": 79.47238476953908,
       "sources": {
         "vndb": {
-          "score": 82.7,
-          "votes": 831,
+          "score": 82.8,
+          "votes": 823,
           "href": "https://vndb.org/v37651"
         },
         "bangumi": {
@@ -6518,11 +6518,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 79.40285132382891,
+      "overallScore": 79.40054347826087,
       "sources": {
         "vndb": {
           "score": 82.8,
-          "votes": 348,
+          "votes": 347,
           "href": "https://vndb.org/v12455"
         },
         "bangumi": {
@@ -6565,11 +6565,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.39106514084507,
+      "overallScore": 79.39100117439813,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 669,
+          "votes": 667,
           "href": "https://vndb.org/v19841"
         },
         "bangumi": {
@@ -6612,11 +6612,11 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 79.38691194787775,
+      "overallScore": 79.38690111153699,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 1180,
+          "votes": 1179,
           "href": "https://vndb.org/v10680"
         },
         "bangumi": {
@@ -6701,11 +6701,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.21294692442882,
+      "overallScore": 79.20058881463244,
       "sources": {
         "vndb": {
-          "score": 82,
-          "votes": 744,
+          "score": 81.9,
+          "votes": 739,
           "href": "https://vndb.org/v15871"
         },
         "bangumi": {
@@ -6722,51 +6722,6 @@
     },
     {
       "rank": 145,
-      "id": "v4936",
-      "titles": {
-        "en": "Sona-Nyl of the Violet Shadows ~What Beautiful Memories~",
-        "zh": "紫影的索纳尼尔 ～何等美好的记忆～",
-        "ja": "紫影のソナーニル　～What a beautiful memories～"
-      },
-      "descriptions": {
-        "en": "The year is 1907. The 20th century is still young. This is a world that experienced a 19th century very different from our own. A world of innumerable steam-powered Engines. The unnaturally rapid development of this steam civilization filled the air with smog, robbing humanity of the blue skies they'd once known. There is one place in particular where the sky is darker than anywhere else: the ruins of the Engine city New York, perpetually shrouded in grey clouds and polluted rain. Five years ago, a mysterious disaster known as the \"Great Disappearance\" reduced this entire metropolis to a deserted, crumbling wasteland. Sealed off from the world by the United States government, it stands in utter silence. Not a single soul now walks its streets. But today, a woman named Elysia quietly sets foot inside it - guided by a singular purpose. Her destination: old Manhattan, said to be the epicenter of the catastrophe. Unbeknownst to her... There is a place said to be the city's \"Underground.\" This is an enormous subterranean realm, permeated with a dim purple light. No one on the surface world knows of its existence. In this place, the Skyscrapers that crumbled five years ago still stand tall; but their forms are warped and twisted. \"Underground New York\" is a place of black and violet shadows. A prison with no exit. And beneath its unnatural \"sky,\" the men and women who vanished five years ago still exist... Cowering in fear of the seven monsters known as the \"Messengers.\" Suffering terror, agony, and death at the hands of the \"Messengers.\" They linger on in this twisted undergroun",
-        "zh": "作为ライアーソフト的人气作蒸汽朋克系列第五作的本作，是混杂了现实与幻想的充满谜题的神话传说。 因为不明原因的大灾害而化为了废墟的旧重机关都市纽约。 然后，以这谁也不知道的地下世界、在本应消失了的却仍然延伸着的紫色天空的纽约为舞台，以两个少女的视角来展开故事。 故事主要描述的是，丧失了记忆的少女リリィ在化为了地下的异形的纽约中的冒险。 她将会一心抱着“以紫色天空的尽头为目标”的使命感，与谜之少年A一起在充满危险与谜题的世界中经历。 在旅途中，她们将会与各种人相遇并了解它们的想法，还有不知为何地被怪物追杀等，如此走在一波三折的道路上。 到了最后，等在少女的终点的会有什么吗？ 与探寻地面上的纽约的少女有什么关系？ 还有，为什么纽约会成了废墟？ 各种谜题，随着少女们的故事而揭开—— (以上转自KF)"
-      },
-      "year": 2010,
-      "released": "2010-11-26",
-      "image": "https://t.vndb.org/cv/82/90882.jpg",
-      "lengthMinutes": 1492,
-      "genres": [
-        "Liar-soft",
-        "桜井光",
-        "蒸汽朋克"
-      ],
-      "platforms": [
-        "win",
-        "psp",
-        "xb3"
-      ],
-      "overallScore": 79.18884303112314,
-      "sources": {
-        "vndb": {
-          "score": 81.4,
-          "votes": 435,
-          "href": "https://vndb.org/v4936"
-        },
-        "bangumi": {
-          "score": 77,
-          "votes": 476,
-          "href": "https://bgm.tv/subject/10957"
-        },
-        "egs": {
-          "score": 79.33,
-          "votes": 378,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14286"
-        }
-      }
-    },
-    {
-      "rank": 146,
       "id": "v776",
       "titles": {
         "en": "Rui wa Tomo o Yobu",
@@ -6811,6 +6766,51 @@
       }
     },
     {
+      "rank": 146,
+      "id": "v4936",
+      "titles": {
+        "en": "Sona-Nyl of the Violet Shadows ~What Beautiful Memories~",
+        "zh": "紫影的索纳尼尔～何等美好的记忆～",
+        "ja": "紫影のソナーニル　～What a beautiful memories～"
+      },
+      "descriptions": {
+        "en": "The year is 1907. The 20th century is still young. This is a world that experienced a 19th century very different from our own. A world of innumerable steam-powered Engines. The unnaturally rapid development of this steam civilization filled the air with smog, robbing humanity of the blue skies they'd once known. There is one place in particular where the sky is darker than anywhere else: the ruins of the Engine city New York, perpetually shrouded in grey clouds and polluted rain. Five years ago, a mysterious disaster known as the \"Great Disappearance\" reduced this entire metropolis to a deserted, crumbling wasteland. Sealed off from the world by the United States government, it stands in utter silence. Not a single soul now walks its streets. But today, a woman named Elysia quietly sets foot inside it - guided by a singular purpose. Her destination: old Manhattan, said to be the epicenter of the catastrophe. Unbeknownst to her... There is a place said to be the city's \"Underground.\" This is an enormous subterranean realm, permeated with a dim purple light. No one on the surface world knows of its existence. In this place, the Skyscrapers that crumbled five years ago still stand tall; but their forms are warped and twisted. \"Underground New York\" is a place of black and violet shadows. A prison with no exit. And beneath its unnatural \"sky,\" the men and women who vanished five years ago still exist... Cowering in fear of the seven monsters known as the \"Messengers.\" Suffering terror, agony, and death at the hands of the \"Messengers.\" They linger on in this twisted undergroun",
+        "zh": "作为ライアーソフト的人气作蒸汽朋克系列第五作的本作，是混杂了现实与幻想的充满谜题的神话传说。 因为不明原因的大灾害而化为了废墟的旧重机关都市纽约。 然后，以这谁也不知道的地下世界、在本应消失了的却仍然延伸着的紫色天空的纽约为舞台，以两个少女的视角来展开故事。 故事主要描述的是，丧失了记忆的少女リリィ在化为了地下的异形的纽约中的冒险。 她将会一心抱着“以紫色天空的尽头为目标”的使命感，与谜之少年A一起在充满危险与谜题的世界中经历。 在旅途中，她们将会与各种人相遇并了解它们的想法，还有不知为何地被怪物追杀等，如此走在一波三折的道路上。 到了最后，等在少女的终点的会有什么吗？ 与探寻地面上的纽约的少女有什么关系？ 还有，为什么纽约会成了废墟？ 各种谜题，随着少女们的故事而揭开—— (以上转自KF)"
+      },
+      "year": 2010,
+      "released": "2010-11-26",
+      "image": "https://t.vndb.org/cv/82/90882.jpg",
+      "lengthMinutes": 1492,
+      "genres": [
+        "Liar-soft",
+        "桜井光",
+        "蒸汽朋克"
+      ],
+      "platforms": [
+        "win",
+        "psp",
+        "xb3"
+      ],
+      "overallScore": 79.15360244233379,
+      "sources": {
+        "vndb": {
+          "score": 81.3,
+          "votes": 431,
+          "href": "https://vndb.org/v4936"
+        },
+        "bangumi": {
+          "score": 77,
+          "votes": 476,
+          "href": "https://bgm.tv/subject/10957"
+        },
+        "egs": {
+          "score": 79.33,
+          "votes": 378,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14286"
+        }
+      }
+    },
+    {
       "rank": 147,
       "id": "v20599",
       "titles": {
@@ -6834,11 +6834,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.07417639881471,
+      "overallScore": 79.07283616016787,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 2230,
+          "votes": 2221,
           "href": "https://vndb.org/v20599"
         },
         "bangumi": {
@@ -6881,16 +6881,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.05153279835088,
+      "overallScore": 79.04976588382537,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 1924,
+          "votes": 1922,
           "href": "https://vndb.org/v29443"
         },
         "bangumi": {
           "score": 75,
-          "votes": 3297,
+          "votes": 3299,
           "href": "https://bgm.tv/subject/317675"
         },
         "egs": {
@@ -6928,11 +6928,11 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 79.01773576705781,
+      "overallScore": 79.00126549249836,
       "sources": {
         "vndb": {
-          "score": 78.6,
-          "votes": 773,
+          "score": 78.5,
+          "votes": 770,
           "href": "https://vndb.org/v10557"
         },
         "bangumi": {
@@ -6974,11 +6974,11 @@
         "dvd",
         "psv"
       ],
-      "overallScore": 78.97060254799928,
+      "overallScore": 78.97033777235364,
       "sources": {
         "vndb": {
           "score": 80.2,
-          "votes": 8139,
+          "votes": 8136,
           "href": "https://vndb.org/v810"
         },
         "bangumi": {
@@ -7075,11 +7075,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 78.79413973530316,
+      "overallScore": 78.79327310061602,
       "sources": {
         "vndb": {
           "score": 80,
-          "votes": 1752,
+          "votes": 1745,
           "href": "https://vndb.org/v7302"
         },
         "bangumi": {
@@ -7158,7 +7158,7 @@
       "year": 2009,
       "released": "2009-04-29",
       "image": "https://t.vndb.org/cv/88/88188.jpg",
-      "lengthMinutes": 2032,
+      "lengthMinutes": 2034,
       "genres": [
         "同人",
         "治愈",
@@ -7175,11 +7175,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 78.68170729811652,
+      "overallScore": 78.6816275633215,
       "sources": {
         "vndb": {
           "score": 78.8,
-          "votes": 18912,
+          "votes": 18899,
           "href": "https://vndb.org/v945"
         },
         "bangumi": {
@@ -7219,11 +7219,11 @@
         "win",
         "ps2"
       ],
-      "overallScore": 78.61798344446998,
+      "overallScore": 78.61682601700758,
       "sources": {
         "vndb": {
           "score": 76.1,
-          "votes": 960,
+          "votes": 961,
           "href": "https://vndb.org/v96"
         },
         "bangumi": {
@@ -7264,11 +7264,11 @@
         "ps2",
         "vnd"
       ],
-      "overallScore": 78.59384311027007,
+      "overallScore": 78.59456749785039,
       "sources": {
         "vndb": {
           "score": 80.7,
-          "votes": 2929,
+          "votes": 2931,
           "href": "https://vndb.org/v88"
         },
         "bangumi": {
@@ -7353,11 +7353,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.50027914353687,
+      "overallScore": 78.49338102050548,
       "sources": {
         "vndb": {
           "score": 81.6,
-          "votes": 1247,
+          "votes": 1240,
           "href": "https://vndb.org/v18778"
         },
         "bangumi": {
@@ -7396,11 +7396,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.47087001553598,
+      "overallScore": 78.47061820065619,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 436,
+          "votes": 435,
           "href": "https://vndb.org/v16166"
         },
         "bangumi": {
@@ -7441,11 +7441,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 78.42796711509718,
+      "overallScore": 78.4403506730929,
       "sources": {
         "vndb": {
-          "score": 80.7,
-          "votes": 420,
+          "score": 80.8,
+          "votes": 418,
           "href": "https://vndb.org/v33175"
         },
         "bangumi": {
@@ -7486,11 +7486,11 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 78.34171620665252,
+      "overallScore": 78.339103790294,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 1100,
+          "votes": 1097,
           "href": "https://vndb.org/v16493"
         },
         "bangumi": {
@@ -7578,11 +7578,11 @@
         "bdp",
         "swi"
       ],
-      "overallScore": 78.30152979066024,
+      "overallScore": 78.26337914308812,
       "sources": {
         "vndb": {
-          "score": 80.9,
-          "votes": 347,
+          "score": 80.8,
+          "votes": 342,
           "href": "https://vndb.org/v17843"
         },
         "bangumi": {
@@ -7645,7 +7645,7 @@
       "id": "v8508",
       "titles": {
         "en": "Kindred Spirits on the Roof",
-        "zh": "屋上的百合灵",
+        "zh": "天台上的百合灵",
         "ja": "屋上の百合霊さん"
       },
       "descriptions": {
@@ -7669,11 +7669,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 78.2109493670886,
+      "overallScore": 78.20938193343898,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 1580,
+          "votes": 1576,
           "href": "https://vndb.org/v8508"
         },
         "bangumi": {
@@ -7714,11 +7714,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 78.17065446868402,
+      "overallScore": 78.13349181193871,
       "sources": {
         "vndb": {
-          "score": 80.6,
-          "votes": 1994,
+          "score": 80.5,
+          "votes": 1989,
           "href": "https://vndb.org/v24717"
         },
         "bangumi": {
@@ -7779,49 +7779,6 @@
     },
     {
       "rank": 168,
-      "id": "v27519",
-      "titles": {
-        "en": "Dohna Dohna ~ Let's Do Bad Things Together",
-        "zh": "多娜多娜 一起干坏事吧",
-        "ja": "ドーナドーナ いっしょにわるいことをしよう"
-      },
-      "descriptions": {
-        "en": "Asougi City, on the Seto Inland Sea, is dominated by the corporation whose name it now shares. The Asougi Group ordains every aspect of the citizens’ lives, but as those everyday lives are peaceful, few people object or question it at all. Only one thing disturbs the city’s harmonic order: the activities of the “Anti-Aso” hunting clans, who snatch people off the streets by force and then hustle their bodies on those same streets to customers. The Anti-Aso struggle, the suits plot their removal, and all the while the impending Founder’s Birthday Ceremony accelerates tensions everywhere. And the balance in the city begins to shift, grinding people to dust in its motion… [From Shiravune]",
-        "zh": "瀬戸内海に面した企業城下町『亜総義市』—— ここに住む市民らは一企業にすべてを制御される生活を送っているが、不満も疑問も抱く事はなく、与えられる平和を享受していた。 しかしこの高潔な街にも『抗亜』——そう呼ばれる不穏分子は存在し、武器を手にヒトやモノを奪う『ヒトカリ』、身体で資金を稼がせる『ハルウリ』など、秩序を否定する行為を繰り返していた。 勢いを増す抗亜、存在抹消を図る企業、 やがて来る『生誕祭』。 全てを喰らいながら、街は大きく動き始める——"
-      },
-      "year": 2020,
-      "released": "2020-11-27",
-      "image": "https://t.vndb.org/cv/82/95782.jpg",
-      "lengthMinutes": 2700,
-      "genres": [
-        "alicesoft",
-        "魚介",
-        "赛博朋克"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 78.05111006076974,
-      "sources": {
-        "vndb": {
-          "score": 80,
-          "votes": 2747,
-          "href": "https://vndb.org/v27519"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 3305,
-          "href": "https://bgm.tv/subject/297734"
-        },
-        "egs": {
-          "score": 83.99,
-          "votes": 902,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29109"
-        }
-      }
-    },
-    {
-      "rank": 169,
       "id": "v4463",
       "titles": {
         "en": "Muv-Luv Unlimited: THE DAY AFTER",
@@ -7843,11 +7800,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 77.94159453302962,
+      "overallScore": 77.94467374810318,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 711,
+          "votes": 712,
           "href": "https://vndb.org/v4463"
         },
         "bangumi": {
@@ -7863,7 +7820,7 @@
       }
     },
     {
-      "rank": 170,
+      "rank": 169,
       "id": "v29057",
       "titles": {
         "en": "Waga Himegimi ni Eikan o",
@@ -7886,11 +7843,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 77.86707597851114,
+      "overallScore": 77.83542944785276,
       "sources": {
         "vndb": {
-          "score": 79.5,
-          "votes": 428,
+          "score": 79.4,
+          "votes": 429,
           "href": "https://vndb.org/v29057"
         },
         "bangumi": {
@@ -7906,7 +7863,7 @@
       }
     },
     {
-      "rank": 171,
+      "rank": 170,
       "id": "v58641",
       "titles": {
         "en": "Z.A.T.O. // I Love the World and Everything In It",
@@ -7937,11 +7894,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 77.86154644525169,
+      "overallScore": 77.81451529289788,
       "sources": {
         "vndb": {
-          "score": 79.8,
-          "votes": 1416,
+          "score": 79.7,
+          "votes": 1419,
           "href": "https://vndb.org/v58641"
         },
         "bangumi": {
@@ -7953,6 +7910,49 @@
           "score": 76,
           "votes": 25,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=39971"
+        }
+      }
+    },
+    {
+      "rank": 171,
+      "id": "v27519",
+      "titles": {
+        "en": "Dohna Dohna ~ Let's Do Bad Things Together",
+        "zh": "多娜多娜 一起干坏事吧",
+        "ja": "ドーナドーナ いっしょにわるいことをしよう"
+      },
+      "descriptions": {
+        "en": "Asougi City, on the Seto Inland Sea, is dominated by the corporation whose name it now shares. The Asougi Group ordains every aspect of the citizens’ lives, but as those everyday lives are peaceful, few people object or question it at all. Only one thing disturbs the city’s harmonic order: the activities of the “Anti-Aso” hunting clans, who snatch people off the streets by force and then hustle their bodies on those same streets to customers. The Anti-Aso struggle, the suits plot their removal, and all the while the impending Founder’s Birthday Ceremony accelerates tensions everywhere. And the balance in the city begins to shift, grinding people to dust in its motion… [From Shiravune]",
+        "zh": "瀬戸内海に面した企業城下町『亜総義市』—— ここに住む市民らは一企業にすべてを制御される生活を送っているが、不満も疑問も抱く事はなく、与えられる平和を享受していた。 しかしこの高潔な街にも『抗亜』——そう呼ばれる不穏分子は存在し、武器を手にヒトやモノを奪う『ヒトカリ』、身体で資金を稼がせる『ハルウリ』など、秩序を否定する行為を繰り返していた。 勢いを増す抗亜、存在抹消を図る企業、 やがて来る『生誕祭』。 全てを喰らいながら、街は大きく動き始める——"
+      },
+      "year": 2020,
+      "released": "2020-11-27",
+      "image": "https://t.vndb.org/cv/82/95782.jpg",
+      "lengthMinutes": 2700,
+      "genres": [
+        "alicesoft",
+        "魚介",
+        "赛博朋克"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 77.768266831208,
+      "sources": {
+        "vndb": {
+          "score": 79.3,
+          "votes": 2635,
+          "href": "https://vndb.org/v27519"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 3305,
+          "href": "https://bgm.tv/subject/297734"
+        },
+        "egs": {
+          "score": 83.99,
+          "votes": 902,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29109"
         }
       }
     },
@@ -7984,11 +7984,11 @@
         "and",
         "swi"
       ],
-      "overallScore": 77.76419239904988,
+      "overallScore": 77.76338948692856,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 8696,
+          "votes": 8688,
           "href": "https://vndb.org/v7738"
         },
         "bangumi": {
@@ -8073,11 +8073,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 77.68883560209424,
+      "overallScore": 77.6804933865211,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 505,
+          "votes": 499,
           "href": "https://vndb.org/v24803"
         },
         "bangumi": {
@@ -8117,11 +8117,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 77.66452214805825,
+      "overallScore": 77.66214209807197,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 1486,
+          "votes": 1481,
           "href": "https://vndb.org/v5834"
         },
         "bangumi": {
@@ -8205,11 +8205,11 @@
         "win",
         "bdp"
       ],
-      "overallScore": 77.63912735849058,
+      "overallScore": 77.62188990825689,
       "sources": {
         "vndb": {
-          "score": 83.4,
-          "votes": 601,
+          "score": 83.3,
+          "votes": 600,
           "href": "https://vndb.org/v1483"
         },
         "bangumi": {
@@ -8296,11 +8296,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 77.3418547687379,
+      "overallScore": 77.31032845984377,
       "sources": {
         "vndb": {
-          "score": 79.2,
-          "votes": 2326,
+          "score": 79.1,
+          "votes": 2324,
           "href": "https://vndb.org/v8158"
         },
         "bangumi": {
@@ -8339,11 +8339,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 77.21203448275861,
+      "overallScore": 77.20928867403315,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 679,
+          "votes": 675,
           "href": "https://vndb.org/v57252"
         },
         "bangumi": {
@@ -8472,11 +8472,11 @@
         "dvd",
         "swi"
       ],
-      "overallScore": 76.71713547209974,
+      "overallScore": 76.6886284061501,
       "sources": {
         "vndb": {
-          "score": 82,
-          "votes": 729,
+          "score": 81.9,
+          "votes": 725,
           "href": "https://vndb.org/v26307"
         },
         "bangumi": {
@@ -8519,11 +8519,11 @@
         "bdp",
         "swi"
       ],
-      "overallScore": 76.62618300266509,
+      "overallScore": 76.58640332640333,
       "sources": {
         "vndb": {
-          "score": 79.8,
-          "votes": 516,
+          "score": 79.7,
+          "votes": 511,
           "href": "https://vndb.org/v15679"
         },
         "bangumi": {
@@ -8564,11 +8564,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 76.46241434262949,
+      "overallScore": 76.47680593206825,
       "sources": {
         "vndb": {
-          "score": 80.2,
-          "votes": 528,
+          "score": 80.3,
+          "votes": 526,
           "href": "https://vndb.org/v33036"
         },
         "bangumi": {
@@ -8607,11 +8607,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 76.42301474705992,
+      "overallScore": 76.42393916775518,
       "sources": {
         "vndb": {
           "score": 78.9,
-          "votes": 1547,
+          "votes": 1548,
           "href": "https://vndb.org/v13774"
         },
         "bangumi": {
@@ -8631,7 +8631,7 @@
       "id": "v18486",
       "titles": {
         "en": "Tsumamigui 3",
-        "zh": "妻中蜜3",
+        "zh": "妻中蜜 3",
         "ja": "妻みぐい3"
       },
       "descriptions": {
@@ -8672,50 +8672,6 @@
     },
     {
       "rank": 188,
-      "id": "v6985",
-      "titles": {
-        "en": "Rance Quest",
-        "zh": "兰斯8",
-        "ja": "ランス・クエスト"
-      },
-      "descriptions": {
-        "en": "Returning from his grand adventure of unifying Nippon, Rance is back home and planning to take it easy for a while. Being Rance, though, he's barely into his vacation before he's getting into trouble and he's struck with a debilitating curse! Under the curse, Rance is unable to have sex with any woman under level 35, and if he goes without a woman for too long, he just might find himself turned off from them forever (if he can even hold out that long). Seems there's no time for a vacation after all! Rance sets off on another grand (though not always grave) adventure across the Continent: to find and fuck all the girls over level 35 he can get his hands on. Chasing his (ig)noble goal, you will challenge hundreds of quests and recruit dozens of characters. There's a huge variety of adventures, dungeons, missions (both weighty and wacky), and sexy things all waiting for you! Meet new faces and return to old companions' beds while you do whatever and whoever it takes to break Rance's curse. [From MangaGamer]",
-        "zh": "アリスソフト引以自豪的看板游戏『ランス』系列又升上了新的舞台！ 引入从未出现过的quest攻略型的系统，能让你不去注意故事的展开也能享受游戏♪ 就像是MMORPG一样尽情玩乐！ 尽管故事是紧接着系列作前作『戦国ランス』，但本作的设计非常好玩，所以第一次接触『ランス』的玩家也无需担心。 为了夺取传闻中的美女“香姫”，ランス远渡大陆东端的岛国・JAPAN。 在旅途中他遇上了弱国・尾張的武将・織田信長，并代他指挥军队，踏上了征服JAPAN的全土与美女之道。 ランス接二连三地将上杉、武田、今川等强豪武将打倒，慢慢将JAPAN全土收归掌中，然而却在战斗的终盘失去了最重要的人…… 然后…… 回到大陆的ランス，现在自由都市地帯的コパ帝国。 与旅程中（伴随着以H为目的）偶然救下的学生・サチコ一起，过着每一天都东奔西走而去达成追求财宝的赏金猎人冒险生活！ 「シィル？ 嘎哈哈哈！ 那东西等日后再说！」 ランス与平时毫无变化（？）一直追着美女H。 就这样以H为目的去了某个カラー的村落的时候，他居然中了一个不能与女性H的诅咒！ 超高速兵器被封掉了的ランス的人生将会是怎样呢？ 但只要女性很强的话H是OK的！ 追求很强的美女与财宝的、ランス与美少女团队的冒险开始了！"
-      },
-      "year": 2011,
-      "released": "2011-08-26",
-      "image": "https://t.vndb.org/cv/89/88389.jpg",
-      "lengthMinutes": 4500,
-      "genres": [
-        "alicesoft",
-        "兰斯",
-        "RPG"
-      ],
-      "platforms": [
-        "win",
-        "web"
-      ],
-      "overallScore": 76.29448592650508,
-      "sources": {
-        "vndb": {
-          "score": 79.8,
-          "votes": 1741,
-          "href": "https://vndb.org/v6985"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 1782,
-          "href": "https://bgm.tv/subject/19750"
-        },
-        "egs": {
-          "score": 75.03,
-          "votes": 1062,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14858"
-        }
-      }
-    },
-    {
-      "rank": 189,
       "id": "v29909",
       "titles": {
         "en": "OPPAI Succubus Academy Sucky and Busty, Demonic and Lusty!",
@@ -8758,7 +8714,7 @@
       }
     },
     {
-      "rank": 190,
+      "rank": 189,
       "id": "v11620",
       "titles": {
         "en": "Madou Koukaku ~Yami no Tsuki Megami wa Doukoku de Utau~",
@@ -8781,11 +8737,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 76.17826344769166,
+      "overallScore": 76.17945808636749,
       "sources": {
         "vndb": {
           "score": 79,
-          "votes": 551,
+          "votes": 552,
           "href": "https://vndb.org/v11620"
         },
         "bangumi": {
@@ -8797,6 +8753,50 @@
           "score": 76.68,
           "votes": 594,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17905"
+        }
+      }
+    },
+    {
+      "rank": 190,
+      "id": "v6985",
+      "titles": {
+        "en": "Rance Quest",
+        "zh": "兰斯8",
+        "ja": "ランス・クエスト"
+      },
+      "descriptions": {
+        "en": "Returning from his grand adventure of unifying Nippon, Rance is back home and planning to take it easy for a while. Being Rance, though, he's barely into his vacation before he's getting into trouble and he's struck with a debilitating curse! Under the curse, Rance is unable to have sex with any woman under level 35, and if he goes without a woman for too long, he just might find himself turned off from them forever (if he can even hold out that long). Seems there's no time for a vacation after all! Rance sets off on another grand (though not always grave) adventure across the Continent: to find and fuck all the girls over level 35 he can get his hands on. Chasing his (ig)noble goal, you will challenge hundreds of quests and recruit dozens of characters. There's a huge variety of adventures, dungeons, missions (both weighty and wacky), and sexy things all waiting for you! Meet new faces and return to old companions' beds while you do whatever and whoever it takes to break Rance's curse. [From MangaGamer]",
+        "zh": "アリスソフト引以自豪的看板游戏『ランス』系列又升上了新的舞台！ 引入从未出现过的quest攻略型的系统，能让你不去注意故事的展开也能享受游戏♪ 就像是MMORPG一样尽情玩乐！ 尽管故事是紧接着系列作前作『戦国ランス』，但本作的设计非常好玩，所以第一次接触『ランス』的玩家也无需担心。 为了夺取传闻中的美女“香姫”，ランス远渡大陆东端的岛国・JAPAN。 在旅途中他遇上了弱国・尾張的武将・織田信長，并代他指挥军队，踏上了征服JAPAN的全土与美女之道。 ランス接二连三地将上杉、武田、今川等强豪武将打倒，慢慢将JAPAN全土收归掌中，然而却在战斗的终盘失去了最重要的人…… 然后…… 回到大陆的ランス，现在自由都市地帯的コパ帝国。 与旅程中（伴随着以H为目的）偶然救下的学生・サチコ一起，过着每一天都东奔西走而去达成追求财宝的赏金猎人冒险生活！ 「シィル？ 嘎哈哈哈！ 那东西等日后再说！」 ランス与平时毫无变化（？）一直追着美女H。 就这样以H为目的去了某个カラー的村落的时候，他居然中了一个不能与女性H的诅咒！ 超高速兵器被封掉了的ランス的人生将会是怎样呢？ 但只要女性很强的话H是OK的！ 追求很强的美女与财宝的、ランス与美少女团队的冒险开始了！"
+      },
+      "year": 2011,
+      "released": "2011-08-26",
+      "image": "https://t.vndb.org/cv/89/88389.jpg",
+      "lengthMinutes": 4500,
+      "genres": [
+        "alicesoft",
+        "兰斯",
+        "RPG"
+      ],
+      "platforms": [
+        "win",
+        "web"
+      ],
+      "overallScore": 76.1571098380087,
+      "sources": {
+        "vndb": {
+          "score": 79.5,
+          "votes": 1687,
+          "href": "https://vndb.org/v6985"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 1782,
+          "href": "https://bgm.tv/subject/19750"
+        },
+        "egs": {
+          "score": 75.03,
+          "votes": 1062,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14858"
         }
       }
     },
@@ -8825,11 +8825,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 76.15181909547739,
+      "overallScore": 76.15518072289157,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 755,
+          "votes": 756,
           "href": "https://vndb.org/v25912"
         },
         "bangumi": {
@@ -8897,7 +8897,7 @@
       "id": "v29661",
       "titles": {
         "en": "Virche Evermore: -ErroR:salvation-",
-        "zh": "终远的威尔修 -ErroR:salvation-",
+        "zh": "終遠的威爾修 -ErroR:salvation-",
         "ja": "終遠のヴィルシュ -ErroR:salvation-"
       },
       "descriptions": {
@@ -8964,11 +8964,11 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 75.921753549366,
+      "overallScore": 75.91163968271215,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 744,
+          "votes": 732,
           "href": "https://vndb.org/v3271"
         },
         "bangumi": {
@@ -9032,7 +9032,7 @@
       "id": "v56650",
       "titles": {
         "en": "LimeLight Lemonade Jam",
-        "zh": "橘光柠水随想曲",
+        "zh": "聚光灯下的青柠恋曲",
         "ja": "ライムライト・レモネードジャム"
       },
       "descriptions": {
@@ -9052,11 +9052,11 @@
         "win",
         "web"
       ],
-      "overallScore": 75.80914577296207,
+      "overallScore": 75.7724421691316,
       "sources": {
         "vndb": {
-          "score": 81.1,
-          "votes": 777,
+          "score": 81,
+          "votes": 764,
           "href": "https://vndb.org/v56650"
         },
         "bangumi": {
@@ -9097,16 +9097,16 @@
         "mac",
         "swi"
       ],
-      "overallScore": 75.58560696095076,
+      "overallScore": 75.5848035613341,
       "sources": {
         "vndb": {
           "score": 83.5,
-          "votes": 1401,
+          "votes": 1403,
           "href": "https://vndb.org/v50283"
         },
         "bangumi": {
           "score": 72,
-          "votes": 4884,
+          "votes": 4890,
           "href": "https://bgm.tv/subject/488392"
         },
         "egs": {
@@ -9141,11 +9141,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 75.56905640297978,
+      "overallScore": 75.5595842217484,
       "sources": {
         "vndb": {
           "score": 80.9,
-          "votes": 537,
+          "votes": 532,
           "href": "https://vndb.org/v12984"
         },
         "bangumi": {
@@ -9185,16 +9185,16 @@
         "win",
         "swi"
       ],
-      "overallScore": 75.53774655411902,
+      "overallScore": 75.53808542445276,
       "sources": {
         "vndb": {
           "score": 80.2,
-          "votes": 527,
+          "votes": 528,
           "href": "https://vndb.org/v28297"
         },
         "bangumi": {
           "score": 74,
-          "votes": 3674,
+          "votes": 3676,
           "href": "https://bgm.tv/subject/304421"
         },
         "egs": {
@@ -9249,6 +9249,93 @@
     },
     {
       "rank": 201,
+      "id": "v8424",
+      "titles": {
+        "en": "Soukoku no Arterial",
+        "zh": "创刻的动脉",
+        "ja": "創刻のアテリアル"
+      },
+      "descriptions": {
+        "en": "Shuuya lives with his younger sister Mirai and attends Academy Tengyou Daini. However, their peaceful days come to an abrupt end as their world is taken over by an alternate world called Waibin Sekai – one where angels and demons battle each other and monsters called ‘creators’ roam freely. The students are forced to decide to ally with the angels, side with the demons or do neither. No matter which choice they make, they would be hard pressed to survive in this dangerous world. [From Hau~ Omochikaeri!]",
+        "zh": "歪秤世界とは “天使” と “悪魔”、伝説の存在が長きに渡り争う世界。 その他にも “クリエイター” と呼ばれる怪物が跋扈する、本当に危険な世界。 否応なく渦中にたたき込まれた天慶第二学園の学生たちは、身の振り方を決断しなければならない。 選択によっては、道を違える者もいる中で。 天使と手を結ぶのか。 悪魔と手を結ぶのか。 それとも中庸に徹するのか。 どのような道にも苦難はあるが、主人公は家族や仲間との関係を深めながら生きていく。 選んだ道筋に沿う形で、生き様もまた変容していく。 最終的には彼の選択によって、歪秤世界は “ある終結” へと導かれていく。 進むことを余儀なくされた主人公が、行き着く先とは……"
+      },
+      "year": 2012,
+      "released": "2012-04-27",
+      "image": "https://t.vndb.org/cv/97/93297.jpg",
+      "lengthMinutes": 5640,
+      "genres": [
+        "Eushully",
+        "卡牌",
+        "卡片"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 75.15727482678983,
+      "sources": {
+        "vndb": {
+          "score": 78.7,
+          "votes": 903,
+          "href": "https://vndb.org/v8424"
+        },
+        "bangumi": {
+          "score": 69,
+          "votes": 537,
+          "href": "https://bgm.tv/subject/26830"
+        },
+        "egs": {
+          "score": 75.25,
+          "votes": 772,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16279"
+        }
+      }
+    },
+    {
+      "rank": 202,
+      "id": "v50215",
+      "titles": {
+        "en": "AMAKANO 3",
+        "zh": "甜蜜女友 3",
+        "ja": "アマカノ３"
+      },
+      "descriptions": {
+        "en": "“I have come to fetch you.” Out of the blue one day, a maid by the name of Scarlet Ikaruga Wisteria arrived at my doorstep, proclaiming to be the adopted daughter of my grandmother. My grandmother had recently been hospitalized due to poor health, and so had requested for my help in managing the dormitory that she ran. Though I had my reservations, I ultimately accepted her proposal to work at Sasaura Dorm—a girls’ dormitory. Otori Sayumi, kind and well-liked classmate of the protagonist. Kanon Yanagi, a cheerful and spunky gyaru one year the protagonist’s junior. Shion Yanagi, Kanon’s older sister who refuses to accept the protagonist’s existence at the dorm. Finally, with the addition of the newly transferred Toka Goshoin—heiress to the Azarashi zaibatsu group, it’s become quite the challenge for the protagonist to integrate into this new environment. But as they start living together under one roof, the protagonist begins to grow closer with his housemates, getting to know their hopes and dreams as the curtain rises on this story of summertime youth in this hot-spring town. [From Shiravune]",
+        "zh": "“我来接您了——” 主角是一名极为普通的男学生，生活在悠闲的乡下小镇“日和山温泉”，就读于御所院学园。 一位自称是祖母养女的金发碧眼美少女突然来访，让他波澜不惊的日常就此改变。 原来，祖母因身体不适现已住院，因此女孩希望他能帮忙，一同经营祖母开设的学生宿舍。 为了祖母，也为了眼前这位陷入困境的少女，主角答应了她的请求。 然而，当他被带到目的地“乐乐浦宿舍”时，却发现这里竟然是一间女子宿舍……！？ 就这样，在同一个屋檐下，主角努力适应着宿舍的生活，并在此过程中，逐渐了解了女孩们的梦想与真心。 承载着每个人的情感，一曲以夏日温泉街为舞台的青春物語，就此拉开序幕。 海豹社最新作《甜蜜女友3》发售决定！ 本作集结了大家熟悉的原班人马，将“甜蜜女友”系列“甜蜜的恋爱与浓厚的亲密场景”这一最大魅力点再度升级！ 无论是系列的老粉丝，还是初次接触的新玩家，相信都能尽情享受其中。 『お迎えに上がりましたー。」のんびりとした田舎町・日和山温泉に暮らし、御所院学園に通うごく普通の男子学生である主人公。その日常は、祖母の養女だという金髪碧眼美少女の突然の訪問で一変する。聞けば祖母が体調を崩し入院してしまったため、彼女が営む学生療の運営を手伝ってほしいという。 主人公は祖母と困っている少女を助けるべく、その頼みを引き受ける。しかし、連れてこられた楽々浦 寮は女子療で・・....！？： さまざまな女の子たちと一つ屋根の下、寮に馴染むために奮闘するうち、彼女たちの夢や本音を知っていく主人公。それぞれの想いを乗せて、夏の温泉街を舞台に、青春の物語が幕を開ける。 あざらしそふと最新作『アマカノ3』の発売が決定！お馴染みのスタッフが集結し、甘い恋愛&ラブラブ濃厚エッチというアマカノシリーズの醍醐味が更にパワーアップ！シリーズファンはもちろん、はじめての人も楽しめる作品になりそうだ♪"
+      },
+      "year": 2025,
+      "released": "2025-09-26",
+      "image": "https://t.vndb.org/cv/22/109522.jpg",
+      "lengthMinutes": 2048,
+      "genres": [
+        "海豹社",
+        "ピロ水",
+        "甜蜜女友3"
+      ],
+      "platforms": [
+        "win",
+        "and"
+      ],
+      "overallScore": 75.10231279358939,
+      "sources": {
+        "vndb": {
+          "score": 82,
+          "votes": 379,
+          "href": "https://vndb.org/v50215"
+        },
+        "bangumi": {
+          "score": 70,
+          "votes": 1027,
+          "href": "https://bgm.tv/subject/518278"
+        },
+        "egs": {
+          "score": 81.61,
+          "votes": 269,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=38745"
+        }
+      }
+    },
+    {
+      "rank": 203,
       "id": "v25635",
       "titles": {
         "en": "Maitetsu - Last Run!!",
@@ -9273,11 +9360,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 75.19798868636077,
+      "overallScore": 74.76715843489416,
       "sources": {
         "vndb": {
-          "score": 84,
-          "votes": 422,
+          "score": 83,
+          "votes": 390,
           "href": "https://vndb.org/v25635"
         },
         "bangumi": {
@@ -9289,93 +9376,6 @@
           "score": 76,
           "votes": 4,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=35075"
-        }
-      }
-    },
-    {
-      "rank": 202,
-      "id": "v8424",
-      "titles": {
-        "en": "Soukoku no Arterial",
-        "zh": "创刻的动脉",
-        "ja": "創刻のアテリアル"
-      },
-      "descriptions": {
-        "en": "Shuuya lives with his younger sister Mirai and attends Academy Tengyou Daini. However, their peaceful days come to an abrupt end as their world is taken over by an alternate world called Waibin Sekai – one where angels and demons battle each other and monsters called ‘creators’ roam freely. The students are forced to decide to ally with the angels, side with the demons or do neither. No matter which choice they make, they would be hard pressed to survive in this dangerous world. [From Hau~ Omochikaeri!]",
-        "zh": "歪秤世界とは “天使” と “悪魔”、伝説の存在が長きに渡り争う世界。 その他にも “クリエイター” と呼ばれる怪物が跋扈する、本当に危険な世界。 否応なく渦中にたたき込まれた天慶第二学園の学生たちは、身の振り方を決断しなければならない。 選択によっては、道を違える者もいる中で。 天使と手を結ぶのか。 悪魔と手を結ぶのか。 それとも中庸に徹するのか。 どのような道にも苦難はあるが、主人公は家族や仲間との関係を深めながら生きていく。 選んだ道筋に沿う形で、生き様もまた変容していく。 最終的には彼の選択によって、歪秤世界は “ある終結” へと導かれていく。 進むことを余儀なくされた主人公が、行き着く先とは……"
-      },
-      "year": 2012,
-      "released": "2012-04-27",
-      "image": "https://t.vndb.org/cv/97/93297.jpg",
-      "lengthMinutes": 5640,
-      "genres": [
-        "Eushully",
-        "卡牌",
-        "卡片"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 75.15863793766835,
-      "sources": {
-        "vndb": {
-          "score": 78.7,
-          "votes": 904,
-          "href": "https://vndb.org/v8424"
-        },
-        "bangumi": {
-          "score": 69,
-          "votes": 537,
-          "href": "https://bgm.tv/subject/26830"
-        },
-        "egs": {
-          "score": 75.25,
-          "votes": 772,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16279"
-        }
-      }
-    },
-    {
-      "rank": 203,
-      "id": "v50215",
-      "titles": {
-        "en": "AMAKANO 3",
-        "zh": "甜蜜女友 3",
-        "ja": "アマカノ３"
-      },
-      "descriptions": {
-        "en": "“I have come to fetch you.” Out of the blue one day, a maid by the name of Scarlet Ikaruga Wisteria arrived at my doorstep, proclaiming to be the adopted daughter of my grandmother. My grandmother had recently been hospitalized due to poor health, and so had requested for my help in managing the dormitory that she ran. Though I had my reservations, I ultimately accepted her proposal to work at Sasaura Dorm—a girls’ dormitory. Otori Sayumi, kind and well-liked classmate of the protagonist. Kanon Yanagi, a cheerful and spunky gyaru one year the protagonist’s junior. Shion Yanagi, Kanon’s older sister who refuses to accept the protagonist’s existence at the dorm. Finally, with the addition of the newly transferred Toka Goshoin—heiress to the Azarashi zaibatsu group, it’s become quite the challenge for the protagonist to integrate into this new environment. But as they start living together under one roof, the protagonist begins to grow closer with his housemates, getting to know their hopes and dreams as the curtain rises on this story of summertime youth in this hot-spring town. [From Shiravune]",
-        "zh": "“我来接您了——” 主角是一名极为普通的男学生，生活在悠闲的乡下小镇“日和山温泉”，就读于御所院学园。 一位自称是祖母养女的金发碧眼美少女突然来访，让他波澜不惊的日常就此改变。 原来，祖母因身体不适现已住院，因此女孩希望他能帮忙，一同经营祖母开设的学生宿舍。 为了祖母，也为了眼前这位陷入困境的少女，主角答应了她的请求。 然而，当他被带到目的地“乐乐浦宿舍”时，却发现这里竟然是一间女子宿舍……！？ 就这样，在同一个屋檐下，主角努力适应着宿舍的生活，并在此过程中，逐渐了解了女孩们的梦想与真心。 承载着每个人的情感，一曲以夏日温泉街为舞台的青春物語，就此拉开序幕。 海豹社最新作《甜蜜女友3》发售决定！ 本作集结了大家熟悉的原班人马，将“甜蜜女友”系列“甜蜜的恋爱与浓厚的亲密场景”这一最大魅力点再度升级！ 无论是系列的老粉丝，还是初次接触的新玩家，相信都能尽情享受其中。 『お迎えに上がりましたー。」のんびりとした田舎町・日和山温泉に暮らし、御所院学園に通うごく普通の男子学生である主人公。その日常は、祖母の養女だという金髪碧眼美少女の突然の訪問で一変する。聞けば祖母が体調を崩し入院してしまったため、彼女が営む学生療の運営を手伝ってほしいという。 主人公は祖母と困っている少女を助けるべく、その頼みを引き受ける。しかし、連れてこられた楽々浦 寮は女子療で・・....！？： さまざまな女の子たちと一つ屋根の下、寮に馴染むために奮闘するうち、彼女たちの夢や本音を知っていく主人公。それぞれの想いを乗せて、夏の温泉街を舞台に、青春の物語が幕を開ける。 あざらしそふと最新作『アマカノ3』の発売が決定！お馴染みのスタッフが集結し、甘い恋愛&ラブラブ濃厚エッチというアマカノシリーズの醍醐味が更にパワーアップ！シリーズファンはもちろん、はじめての人も楽しめる作品になりそうだ♪"
-      },
-      "year": 2025,
-      "released": "2025-09-26",
-      "image": "https://t.vndb.org/cv/22/109522.jpg",
-      "lengthMinutes": 2048,
-      "genres": [
-        "海豹社",
-        "ピロ水",
-        "甜蜜女友3"
-      ],
-      "platforms": [
-        "win",
-        "and"
-      ],
-      "overallScore": 75.13864626413013,
-      "sources": {
-        "vndb": {
-          "score": 82.1,
-          "votes": 383,
-          "href": "https://vndb.org/v50215"
-        },
-        "bangumi": {
-          "score": 70,
-          "votes": 1027,
-          "href": "https://bgm.tv/subject/518278"
-        },
-        "egs": {
-          "score": 81.61,
-          "votes": 269,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=38745"
         }
       }
     },
@@ -9404,10 +9404,10 @@
         "win",
         "web"
       ],
-      "overallScore": 74.73696736645188,
+      "overallScore": 74.71900852213676,
       "sources": {
         "vndb": {
-          "score": 80.2,
+          "score": 80.1,
           "votes": 432,
           "href": "https://vndb.org/v30771"
         },
@@ -9438,7 +9438,7 @@
       "year": 2025,
       "released": "2025-04-24",
       "image": "https://t.vndb.org/cv/44/104144.jpg",
-      "lengthMinutes": 9470,
+      "lengthMinutes": 9487,
       "genres": [
         "小高和刚",
         "打越钢太郎",
@@ -9448,11 +9448,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 74.16958801498127,
+      "overallScore": 74.24308760683762,
       "sources": {
         "vndb": {
-          "score": 79.4,
-          "votes": 1216,
+          "score": 79.5,
+          "votes": 1219,
           "href": "https://vndb.org/v54897"
         },
         "bangumi": {
@@ -9494,11 +9494,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 73.83401486988848,
+      "overallScore": 73.88397277227723,
       "sources": {
         "vndb": {
-          "score": 79.8,
-          "votes": 686,
+          "score": 79.9,
+          "votes": 688,
           "href": "https://vndb.org/v19545"
         },
         "bangumi": {
@@ -9537,11 +9537,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 73.52786051743531,
+      "overallScore": 73.52302184192749,
       "sources": {
         "vndb": {
           "score": 78.9,
-          "votes": 417,
+          "votes": 415,
           "href": "https://vndb.org/v17147"
         },
         "bangumi": {
@@ -9557,7 +9557,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T15:41:56.828Z",
+  "updatedAt": "2026-12-25T15:42:46.631Z",
   "source": "github-actions-static",
   "catalogSize": 207,
   "calculation": {
