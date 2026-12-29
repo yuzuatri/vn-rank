@@ -24,16 +24,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 92.6162172395872,
+      "overallScore": 92.59129166977404,
       "sources": {
         "vndb": {
-          "score": 90.2,
-          "votes": 1243,
+          "score": 90,
+          "votes": 1212,
           "href": "https://vndb.org/v20802"
         },
         "bangumi": {
           "score": 93,
-          "votes": 3735,
+          "votes": 3736,
           "href": "https://bgm.tv/subject/226254"
         },
         "egs": {
@@ -71,7 +71,7 @@
         "psv",
         "web"
       ],
-      "overallScore": 89.89423473187686,
+      "overallScore": 89.8942478590046,
       "sources": {
         "vndb": {
           "score": 90,
@@ -80,7 +80,7 @@
         },
         "bangumi": {
           "score": 90,
-          "votes": 7331,
+          "votes": 7333,
           "href": "https://bgm.tv/subject/22290"
         },
         "egs": {
@@ -126,16 +126,16 @@
         "xb3",
         "xxs"
       ],
-      "overallScore": 89.82039055269685,
+      "overallScore": 89.82041638907396,
       "sources": {
         "vndb": {
           "score": 90.2,
-          "votes": 17462,
+          "votes": 17466,
           "href": "https://vndb.org/v2002"
         },
         "bangumi": {
           "score": 89,
-          "votes": 8792,
+          "votes": 8793,
           "href": "https://bgm.tv/subject/3154"
         },
         "egs": {
@@ -175,11 +175,11 @@
         "swi",
         "xb3"
       ],
-      "overallScore": 89.40857821902733,
+      "overallScore": 89.40848614721656,
       "sources": {
         "vndb": {
           "score": 89.9,
-          "votes": 11571,
+          "votes": 11567,
           "href": "https://vndb.org/v92"
         },
         "bangumi": {
@@ -227,16 +227,16 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 89.14475083933759,
+      "overallScore": 89.14464265510088,
       "sources": {
         "vndb": {
           "score": 90,
-          "votes": 11383,
+          "votes": 11385,
           "href": "https://vndb.org/v2153"
         },
         "bangumi": {
           "score": 86,
-          "votes": 1564,
+          "votes": 1565,
           "href": "https://bgm.tv/subject/109118"
         },
         "egs": {
@@ -261,7 +261,7 @@
       "year": 2009,
       "released": "2009-10-30",
       "image": "https://t.vndb.org/cv/25/77925.jpg",
-      "lengthMinutes": 4401,
+      "lengthMinutes": 4404,
       "genres": [
         "Nitro+",
         "奈良原一鉄",
@@ -272,16 +272,16 @@
         "and",
         "swi"
       ],
-      "overallScore": 88.48757394939213,
+      "overallScore": 88.48519945067228,
       "sources": {
         "vndb": {
           "score": 90,
-          "votes": 6454,
+          "votes": 6436,
           "href": "https://vndb.org/v2016"
         },
         "bangumi": {
           "score": 86,
-          "votes": 4645,
+          "votes": 4649,
           "href": "https://bgm.tv/subject/3243"
         },
         "egs": {
@@ -315,11 +315,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.97642053992435,
+      "overallScore": 87.94847529680129,
       "sources": {
         "vndb": {
-          "score": 86.7,
-          "votes": 2764,
+          "score": 86.6,
+          "votes": 2759,
           "href": "https://vndb.org/v1913"
         },
         "bangumi": {
@@ -358,16 +358,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 87.8185252173913,
+      "overallScore": 87.81891629037861,
       "sources": {
         "vndb": {
           "score": 88.2,
-          "votes": 209,
+          "votes": 210,
           "href": "https://vndb.org/v27916"
         },
         "bangumi": {
           "score": 88,
-          "votes": 1143,
+          "votes": 1144,
           "href": "https://bgm.tv/subject/280440"
         },
         "egs": {
@@ -412,11 +412,11 @@
         "swi",
         "vnd"
       ],
-      "overallScore": 87.69048489179256,
+      "overallScore": 87.69070211246046,
       "sources": {
         "vndb": {
           "score": 88.4,
-          "votes": 8294,
+          "votes": 8297,
           "href": "https://vndb.org/v68"
         },
         "bangumi": {
@@ -469,16 +469,16 @@
         "xxs",
         "web"
       ],
-      "overallScore": 87.60518375021367,
+      "overallScore": 87.60535254584805,
       "sources": {
         "vndb": {
           "score": 88.7,
-          "votes": 14380,
+          "votes": 14386,
           "href": "https://vndb.org/v24"
         },
         "bangumi": {
           "score": 84,
-          "votes": 2628,
+          "votes": 2629,
           "href": "https://bgm.tv/subject/1020"
         },
         "egs": {
@@ -514,16 +514,16 @@
         "and",
         "web"
       ],
-      "overallScore": 87.52437781982245,
+      "overallScore": 87.52425807390166,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 2804,
+          "votes": 2809,
           "href": "https://vndb.org/v562"
         },
         "bangumi": {
           "score": 87,
-          "votes": 6858,
+          "votes": 6859,
           "href": "https://bgm.tv/subject/22423"
         },
         "egs": {
@@ -567,7 +567,7 @@
         "web",
         "mob"
       ],
-      "overallScore": 87.50635657350419,
+      "overallScore": 87.50673392181588,
       "sources": {
         "vndb": {
           "score": 84.5,
@@ -576,7 +576,7 @@
         },
         "bangumi": {
           "score": 90,
-          "votes": 10200,
+          "votes": 10203,
           "href": "https://bgm.tv/subject/1126"
         },
         "egs": {
@@ -621,11 +621,11 @@
         "xb3",
         "mob"
       ],
-      "overallScore": 87.48773151625711,
+      "overallScore": 87.48767512712138,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 11741,
+          "votes": 11748,
           "href": "https://vndb.org/v4"
         },
         "bangumi": {
@@ -669,16 +669,16 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 87.14460798188509,
+      "overallScore": 87.14461103253183,
       "sources": {
         "vndb": {
           "score": 87.3,
-          "votes": 1743,
+          "votes": 1744,
           "href": "https://vndb.org/v19987"
         },
         "bangumi": {
           "score": 87,
-          "votes": 1730,
+          "votes": 1731,
           "href": "https://bgm.tv/subject/192977"
         },
         "egs": {
@@ -718,10 +718,10 @@
         "psv",
         "swi"
       ],
-      "overallScore": 86.99979664014148,
+      "overallScore": 87.05901660280972,
       "sources": {
         "vndb": {
-          "score": 89.2,
+          "score": 89.3,
           "votes": 3014,
           "href": "https://vndb.org/v18717"
         },
@@ -768,16 +768,16 @@
         "web",
         "oth"
       ],
-      "overallScore": 86.77652404593171,
+      "overallScore": 86.77652671466466,
       "sources": {
         "vndb": {
           "score": 86.7,
-          "votes": 12701,
+          "votes": 12703,
           "href": "https://vndb.org/v3144"
         },
         "bangumi": {
           "score": 87,
-          "votes": 8718,
+          "votes": 8719,
           "href": "https://bgm.tv/subject/4639"
         },
         "egs": {
@@ -817,11 +817,11 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 86.70470164264164,
+      "overallScore": 86.70479342998408,
       "sources": {
         "vndb": {
           "score": 87.8,
-          "votes": 8025,
+          "votes": 8026,
           "href": "https://vndb.org/v12402"
         },
         "bangumi": {
@@ -851,7 +851,7 @@
       "year": 2022,
       "released": "2022-01-28",
       "image": "https://t.vndb.org/cv/10/94410.jpg",
-      "lengthMinutes": 3412,
+      "lengthMinutes": 3416,
       "genres": [
         "Qruppo",
         "监狱",
@@ -861,16 +861,16 @@
         "win",
         "and"
       ],
-      "overallScore": 86.62313599369914,
+      "overallScore": 86.59693247503941,
       "sources": {
         "vndb": {
-          "score": 86.3,
-          "votes": 2016,
+          "score": 86.2,
+          "votes": 2008,
           "href": "https://vndb.org/v31055"
         },
         "bangumi": {
           "score": 86,
-          "votes": 4027,
+          "votes": 4029,
           "href": "https://bgm.tv/subject/347780"
         },
         "egs": {
@@ -915,16 +915,16 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 86.53194610511287,
+      "overallScore": 86.53166146437171,
       "sources": {
         "vndb": {
           "score": 85.6,
-          "votes": 6714,
+          "votes": 6719,
           "href": "https://vndb.org/v716"
         },
         "bangumi": {
           "score": 88,
-          "votes": 4397,
+          "votes": 4398,
           "href": "https://bgm.tv/subject/943"
         },
         "egs": {
@@ -962,16 +962,16 @@
         "psp",
         "ps2"
       ],
-      "overallScore": 86.14104438642299,
+      "overallScore": 86.14097685480596,
       "sources": {
         "vndb": {
           "score": 82.7,
-          "votes": 3363,
+          "votes": 3364,
           "href": "https://vndb.org/v13"
         },
         "bangumi": {
           "score": 89,
-          "votes": 4872,
+          "votes": 4873,
           "href": "https://bgm.tv/subject/1127"
         },
         "egs": {
@@ -1012,11 +1012,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 85.88079819538434,
+      "overallScore": 85.88120055517001,
       "sources": {
         "vndb": {
           "score": 88.2,
-          "votes": 3200,
+          "votes": 3201,
           "href": "https://vndb.org/v17909"
         },
         "bangumi": {
@@ -1066,16 +1066,16 @@
         "vnd",
         "web"
       ],
-      "overallScore": 85.85940067000138,
+      "overallScore": 85.85934015509568,
       "sources": {
         "vndb": {
           "score": 86.3,
-          "votes": 19707,
+          "votes": 19709,
           "href": "https://vndb.org/v11"
         },
         "bangumi": {
           "score": 83,
-          "votes": 5652,
+          "votes": 5653,
           "href": "https://bgm.tv/subject/935"
         },
         "egs": {
@@ -1113,11 +1113,11 @@
         "drc",
         "web"
       ],
-      "overallScore": 85.84412914617229,
+      "overallScore": 85.82247375743013,
       "sources": {
         "vndb": {
-          "score": 83.6,
-          "votes": 1114,
+          "score": 83.5,
+          "votes": 1103,
           "href": "https://vndb.org/v2045"
         },
         "bangumi": {
@@ -1163,11 +1163,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.65266826522796,
+      "overallScore": 85.65285048440258,
       "sources": {
         "vndb": {
           "score": 86.2,
-          "votes": 5990,
+          "votes": 5995,
           "href": "https://vndb.org/v777"
         },
         "bangumi": {
@@ -1219,11 +1219,11 @@
         "vnd",
         "mob"
       ],
-      "overallScore": 85.64911720967959,
+      "overallScore": 85.64937774474699,
       "sources": {
         "vndb": {
           "score": 86.2,
-          "votes": 11727,
+          "votes": 11734,
           "href": "https://vndb.org/v67"
         },
         "bangumi": {
@@ -1253,7 +1253,7 @@
       "year": 2007,
       "released": "2007-07-27",
       "image": "https://t.vndb.org/cv/12/75612.jpg",
-      "lengthMinutes": 4972,
+      "lengthMinutes": 4970,
       "genres": [
         "key",
         "麻枝准",
@@ -1268,11 +1268,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.53121365024565,
+      "overallScore": 85.53115596573933,
       "sources": {
         "vndb": {
           "score": 86.4,
-          "votes": 9487,
+          "votes": 9486,
           "href": "https://vndb.org/v5"
         },
         "bangumi": {
@@ -1312,11 +1312,11 @@
         "win",
         "web"
       ],
-      "overallScore": 85.52499072356214,
+      "overallScore": 85.52167801857586,
       "sources": {
         "vndb": {
           "score": 88.2,
-          "votes": 375,
+          "votes": 374,
           "href": "https://vndb.org/v3660"
         },
         "bangumi": {
@@ -1358,7 +1358,7 @@
         "mac",
         "and"
       ],
-      "overallScore": 85.33663366336633,
+      "overallScore": 85.33485540334856,
       "sources": {
         "vndb": {
           "score": 87,
@@ -1367,7 +1367,7 @@
         },
         "bangumi": {
           "score": 83,
-          "votes": 546,
+          "votes": 547,
           "href": "https://bgm.tv/subject/442350"
         },
         "egs": {
@@ -1424,6 +1424,51 @@
     },
     {
       "rank": 30,
+      "id": "v30925",
+      "titles": {
+        "en": "Ooe",
+        "zh": "大秽-完全版-",
+        "ja": "大穢"
+      },
+      "descriptions": {
+        "en": "A commemoration for the second anniversary of an actress’s death is being held on Ooejima, a remote island beyond Hachijoujima, south of Tokyo. Oosaki, a detective, receives a request to attend the ceremony on someone’s behalf. However, the ship meant to bring them back fails to show up at the appointed hour, no one has heard a thing from the coordinator of the event, and there seems to be an inexplicable fear and hatred between all of the attendees. Stranded on an ominous island, ten people try to unravel the mystery of the threads weaving their past and the death of the actress named An Ooe. An unconventional mystery set in the Showa era with a Japanese twist on the classic closed circle literary device. It is the year 1955, mid-showa period. An era characterised by chaotic sentiments, with traces of war still visible. The attendees, accompanied by doubts and their devotion to An Ooe, come to the memorial service in an abandoned village. They manage to overcome the barriers of status and spend their time in harmony. However, the situation changes when the servant who helped them until then is found dead. Driven by extreme suspicion, they start to search for the murderer, but this is followed by a second and third crime... Attendees = All Criminals = Love Interests. All nine attendees can be pursued, including the servant, who’s the first to meet an unnatural death. In each route, the focus lies on solving the mystery and romance. The number of attendees who can be pursued increases as you pass through the prologue, and more options and profiles are added each time you cle",
+        "zh": "東京は八丈島より先の離島 大江島で行われる ある女優の三回忌。 探偵社に勤める大崎は なりすましての代理参列という奇妙な依頼を受ける。 しかし、 誰も見たことがないという施主 定刻を過ぎても迎えに来ない船頭 なぜか恐れ、憎しみあう参列者たち 不吉な島に取り残された十人は、 参列者に共通する過去と 女優「大江杏」の死の謎を紐解いていく。 古典クローズド・サークルを日本色にアレンジした昭和ホラーミステリー"
+      },
+      "year": 2025,
+      "released": "2025-04-19",
+      "image": "https://t.vndb.org/cv/69/107669.jpg",
+      "lengthMinutes": 2676,
+      "genres": [
+        "BL",
+        "くろさわ凛子",
+        "ADELTA"
+      ],
+      "platforms": [
+        "win",
+        "swi",
+        "web"
+      ],
+      "overallScore": 85.25001584786054,
+      "sources": {
+        "vndb": {
+          "score": 88.8,
+          "votes": 455,
+          "href": "https://vndb.org/v30925"
+        },
+        "bangumi": {
+          "score": 63,
+          "votes": 77,
+          "href": "https://bgm.tv/subject/522285"
+        },
+        "egs": {
+          "score": 86.24,
+          "votes": 66,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=38321"
+        }
+      }
+    },
+    {
+      "rank": 31,
       "id": "v21069",
       "titles": {
         "en": "BLACK SHEEP TOWN",
@@ -1466,7 +1511,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "v18397",
       "titles": {
         "en": "The House in Fata Morgana: A Requiem for Innocence",
@@ -1493,11 +1538,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 85.20672855102713,
+      "overallScore": 85.20685736246844,
       "sources": {
         "vndb": {
           "score": 85.5,
-          "votes": 2830,
+          "votes": 2832,
           "href": "https://vndb.org/v18397"
         },
         "bangumi": {
@@ -1509,51 +1554,6 @@
           "score": 82.85,
           "votes": 147,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22156"
-        }
-      }
-    },
-    {
-      "rank": 32,
-      "id": "v30925",
-      "titles": {
-        "en": "Ooe",
-        "zh": "大秽-完全版-",
-        "ja": "大穢"
-      },
-      "descriptions": {
-        "en": "A commemoration for the second anniversary of an actress’s death is being held on Ooejima, a remote island beyond Hachijoujima, south of Tokyo. Oosaki, a detective, receives a request to attend the ceremony on someone’s behalf. However, the ship meant to bring them back fails to show up at the appointed hour, no one has heard a thing from the coordinator of the event, and there seems to be an inexplicable fear and hatred between all of the attendees. Stranded on an ominous island, ten people try to unravel the mystery of the threads weaving their past and the death of the actress named An Ooe. An unconventional mystery set in the Showa era with a Japanese twist on the classic closed circle literary device. It is the year 1955, mid-showa period. An era characterised by chaotic sentiments, with traces of war still visible. The attendees, accompanied by doubts and their devotion to An Ooe, come to the memorial service in an abandoned village. They manage to overcome the barriers of status and spend their time in harmony. However, the situation changes when the servant who helped them until then is found dead. Driven by extreme suspicion, they start to search for the murderer, but this is followed by a second and third crime... Attendees = All Criminals = Love Interests. All nine attendees can be pursued, including the servant, who’s the first to meet an unnatural death. In each route, the focus lies on solving the mystery and romance. The number of attendees who can be pursued increases as you pass through the prologue, and more options and profiles are added each time you cle",
-        "zh": "東京は八丈島より先の離島 大江島で行われる ある女優の三回忌。 探偵社に勤める大崎は なりすましての代理参列という奇妙な依頼を受ける。 しかし、 誰も見たことがないという施主 定刻を過ぎても迎えに来ない船頭 なぜか恐れ、憎しみあう参列者たち 不吉な島に取り残された十人は、 参列者に共通する過去と 女優「大江杏」の死の謎を紐解いていく。 古典クローズド・サークルを日本色にアレンジした昭和ホラーミステリー"
-      },
-      "year": 2025,
-      "released": "2025-04-19",
-      "image": "https://t.vndb.org/cv/69/107669.jpg",
-      "lengthMinutes": 2676,
-      "genres": [
-        "BL",
-        "くろさわ凛子",
-        "ADELTA"
-      ],
-      "platforms": [
-        "win",
-        "swi",
-        "web"
-      ],
-      "overallScore": 85.10580031695721,
-      "sources": {
-        "vndb": {
-          "score": 88.6,
-          "votes": 455,
-          "href": "https://vndb.org/v30925"
-        },
-        "bangumi": {
-          "score": 63,
-          "votes": 77,
-          "href": "https://bgm.tv/subject/522285"
-        },
-        "egs": {
-          "score": 86.24,
-          "votes": 66,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=38321"
         }
       }
     },
@@ -1585,7 +1585,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 85.02684071057021,
+      "overallScore": 85.02624668825435,
       "sources": {
         "vndb": {
           "score": 87.2,
@@ -1594,7 +1594,7 @@
         },
         "bangumi": {
           "score": 82,
-          "votes": 2144,
+          "votes": 2145,
           "href": "https://bgm.tv/subject/308808"
         },
         "egs": {
@@ -1675,16 +1675,16 @@
         "win",
         "web"
       ],
-      "overallScore": 84.85518189050408,
+      "overallScore": 84.81277705345502,
       "sources": {
         "vndb": {
-          "score": 83.6,
-          "votes": 6109,
+          "score": 83.5,
+          "votes": 6086,
           "href": "https://vndb.org/v487"
         },
         "bangumi": {
           "score": 82,
-          "votes": 2927,
+          "votes": 2929,
           "href": "https://bgm.tv/subject/1795"
         },
         "egs": {
@@ -1708,7 +1708,7 @@
       },
       "year": 2011,
       "released": "2011-06-24",
-      "image": "https://t.vndb.org/cv/28/90328.jpg",
+      "image": "https://t.vndb.org/cv/05/75905.jpg",
       "lengthMinutes": 4666,
       "genres": [
         "key",
@@ -1723,16 +1723,16 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 84.68413351134845,
+      "overallScore": 84.6842481236465,
       "sources": {
         "vndb": {
           "score": 85.3,
-          "votes": 8586,
+          "votes": 8587,
           "href": "https://vndb.org/v751"
         },
         "bangumi": {
           "score": 86,
-          "votes": 5460,
+          "votes": 5461,
           "href": "https://bgm.tv/subject/4022"
         },
         "egs": {
@@ -1767,11 +1767,11 @@
         "win",
         "and"
       ],
-      "overallScore": 84.6506738391846,
+      "overallScore": 84.65197398190045,
       "sources": {
         "vndb": {
           "score": 85.8,
-          "votes": 1610,
+          "votes": 1612,
           "href": "https://vndb.org/v19035"
         },
         "bangumi": {
@@ -1788,51 +1788,6 @@
     },
     {
       "rank": 38,
-      "id": "v20431",
-      "titles": {
-        "en": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
-        "zh": "樱之刻 - 于樱花之森下漫步",
-        "ja": "サクラノ刻－櫻の森の下を歩む－"
-      },
-      "descriptions": {
-        "en": "Geniuses, the talented, and the ordinary. Weak gods and strong gods. A story that goes beyond happiness, and even further still. This, indeed, is the second act of the Sakura story. A genius chosen by the gods, a talented person abandoned by the gods, and an ordinary person who defies the gods. What is the charis that dwells in beauty? Why is its fruit given only to the chosen? “Where did we come from? Who are we? Where are we going?” A world bound by the light of causal exchange. Can artists, through beauty, answer that question? The story centers on Naoya Kusanagi after the events of Sakura no Uta, following the final landscape Naoya and Ai saw while descending from the slope overlooking the city of Yumihari. Until then, many untold stories remained. Two geniuses. The true story behind Kei Natsume and Naoya Kusanagi. Why do they continue to captivate people as artists, even after death or after putting down the brush? Rin Misakura, a painter who is the very embodiment of beauty. Why does she try to go beyond the point where they stopped? What about Rina Hikawa, Yuumi Kawachino, Makoto Toritani, and Ai Natsume? The thoughts of all humans intersect. [From Moe Game Awards]",
-        "zh": "そして無尽の世界に消えていく。 それでも音は重なり合い、響いていく。 刻は流れて――いつか詩となる。 天才と才人と凡人。弱き神と強き神。 幸福の先のさらに先の物語。 それこそが、桜の物語の第二幕。 神に選ばれた天才と、神に見放された才人、神に抗う凡人。 美に宿るカリスとは何か？ なぜその果実は選ばれた者にしか与えられないのか？ 「我々はどこから来たのか 我々は何者か 我々はどこへ行くのか」 因果交流の光が結ばれた世界。 芸術家は美によって、その問いに答える事が出来るのだろうか？ サクラノ詩のその後の草薙直哉を中心に語られる物語。 あの坂から、直哉と藍が弓張の街を見ながら下った最後の風景。 そこに至るまでに、多くの語られなかった物語があった。 二人の天才。 夏目圭と草薙直哉の本当の物語。 何故、彼らは死後あるいは筆を折っても、未だに人々を魅了し続ける芸術家であり続けるのか？ 美の具現化そのものである画家、御桜稟。 彼女は何故、彼らが止まったその先を進もうとするのか？ 氷川里奈は？ 川内野優美は？ 鳥谷真琴は？ そして夏目藍は？ あらゆる人間の思いが交差する。"
-      },
-      "year": 2023,
-      "released": "2023-02-24",
-      "image": "https://t.vndb.org/cv/71/78671.jpg",
-      "lengthMinutes": 2948,
-      "genres": [
-        "SCA-自",
-        "枕",
-        "樱之刻"
-      ],
-      "platforms": [
-        "win",
-        "and",
-        "psv"
-      ],
-      "overallScore": 84.58341538904484,
-      "sources": {
-        "vndb": {
-          "score": 87.1,
-          "votes": 1195,
-          "href": "https://vndb.org/v20431"
-        },
-        "bangumi": {
-          "score": 81,
-          "votes": 3623,
-          "href": "https://bgm.tv/subject/220921"
-        },
-        "egs": {
-          "score": 89.27,
-          "votes": 1419,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25169"
-        }
-      }
-    },
-    {
-      "rank": 39,
       "id": "v1306",
       "titles": {
         "en": "BALDR SKY Dive1 \"Lost Memory\"",
@@ -1855,16 +1810,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 84.54216572594034,
+      "overallScore": 84.57530400113912,
       "sources": {
         "vndb": {
-          "score": 81.3,
-          "votes": 3245,
+          "score": 81.4,
+          "votes": 3237,
           "href": "https://vndb.org/v1306"
         },
         "bangumi": {
           "score": 84,
-          "votes": 3230,
+          "votes": 3231,
           "href": "https://bgm.tv/subject/1457"
         },
         "egs": {
@@ -1875,56 +1830,52 @@
       }
     },
     {
-      "rank": 40,
-      "id": "v1377",
+      "rank": 39,
+      "id": "v20431",
       "titles": {
-        "en": "YU-NO - The Girl that Chants Love at the Edge of the World",
-        "zh": "在世界尽头咏唱恋曲的少女YU-NO",
-        "ja": "この世の果てで恋を唄う少女YU-NO"
+        "en": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
+        "zh": "樱之刻 - 于樱花之森下漫步",
+        "ja": "サクラノ刻－櫻の森の下を歩む－"
       },
       "descriptions": {
-        "en": "Takuya Arima is a young student whose father, a historian who has conducted various researches, disappeared recently. During a summer vacation Takuya receives a peculiar package from his missing father, along with a letter containing information about the existence of various parallel worlds. At first Takuya doesn't take it seriously, but soon he realizes that he possesses a device that allows him to travel to alternate dimensions. Is his father alive, after all? If so, where is he? [From TLWiki]",
-        "zh": "《在世界尽头咏唱恋曲的少女YU-NO》是一款由菅野洋之（当时笔名为剑乃幸宏）担任企划、剧本、游戏设计及总制作，由ELF开发并发行的科幻冒险游戏。 玩家将扮演主角有马拓也，以收到本应已故父亲寄来的包裹为契机，通过探索平行世界来揭开自己身世的秘密与隐藏的谜团。主线分为现代篇与异世界篇两部分，玩家需在现代篇中穿梭于无数平行的现代日本世界，收集齐所有被称为“宝玉”的物品后，才能进入异世界篇。 本作虽然将时间旅行作为穿梭平行世界的手段，但其设定特点是“时间可逆，历史不可逆”，这避免了时间旅行题材作品中常见的悖论。此外，通过名为“A.D.M.S（亚当斯）”的独创系统，分支世界得以可视化，这也使设定、系统与故事浑然一体，成为本作的一大特色。 本作的主标题为《在世界尽头咏唱恋曲的少女》，副标题为《YU-NO》。 剧情简介： 主人公·有马拓也幼年丧母， 身为历史学者的父亲也在两个月前因事故去世。 在各个方面都失去了活力的高中最后的暑假。 某天，他收到了装有镶嵌着用途不明的圆镜和玻璃珠的奇妙物体的小包裹。 一起送来的信中有着令人想到父亲还活着的内容……？！ “今晚10点，带着这个物体到剑之岬（三角山）来” 他按照指示前往那个地点，却发现神秘的女性倒在那里。 而且，那里还有学园长和神秘转学生的身影。 瞬间，随着大地的轰鸣，他被光所包围……。 前往并列世界的旅程，由此开始了。 简介原文： 主人公・有馬たくやは幼少期に母を亡くし、 歴史学者である父も二ヶ月前に事故で亡くしてしまった。 全てにおいて活力を失ってしまった高校生最後の夏休み。 ある日、用途不明の丸い鏡とガラス玉のはまった妙な物体が入った小包が届けられる。 同梱されていた手紙には父親が生きていると思わせる内容が…？！ 「今夜10時に、この物体を持って剣ノ岬（三角山）へ行け」 指示に従いその場へ向かうと、謎の女性が倒れていた。 そこには学園長と謎の転校生の姿も。 瞬間、地響きとともに光に包まれる…。 並列世界を駆け巡る旅が、今、始まる。"
+        "en": "Geniuses, the talented, and the ordinary. Weak gods and strong gods. A story that goes beyond happiness, and even further still. This, indeed, is the second act of the Sakura story. A genius chosen by the gods, a talented person abandoned by the gods, and an ordinary person who defies the gods. What is the charis that dwells in beauty? Why is its fruit given only to the chosen? “Where did we come from? Who are we? Where are we going?” A world bound by the light of causal exchange. Can artists, through beauty, answer that question? The story centers on Naoya Kusanagi after the events of Sakura no Uta, following the final landscape Naoya and Ai saw while descending from the slope overlooking the city of Yumihari. Until then, many untold stories remained. Two geniuses. The true story behind Kei Natsume and Naoya Kusanagi. Why do they continue to captivate people as artists, even after death or after putting down the brush? Rin Misakura, a painter who is the very embodiment of beauty. Why does she try to go beyond the point where they stopped? What about Rina Hikawa, Yuumi Kawachino, Makoto Toritani, and Ai Natsume? The thoughts of all humans intersect. [From Moe Game Awards]",
+        "zh": "そして無尽の世界に消えていく。 それでも音は重なり合い、響いていく。 刻は流れて――いつか詩となる。 天才と才人と凡人。弱き神と強き神。 幸福の先のさらに先の物語。 それこそが、桜の物語の第二幕。 神に選ばれた天才と、神に見放された才人、神に抗う凡人。 美に宿るカリスとは何か？ なぜその果実は選ばれた者にしか与えられないのか？ 「我々はどこから来たのか 我々は何者か 我々はどこへ行くのか」 因果交流の光が結ばれた世界。 芸術家は美によって、その問いに答える事が出来るのだろうか？ サクラノ詩のその後の草薙直哉を中心に語られる物語。 あの坂から、直哉と藍が弓張の街を見ながら下った最後の風景。 そこに至るまでに、多くの語られなかった物語があった。 二人の天才。 夏目圭と草薙直哉の本当の物語。 何故、彼らは死後あるいは筆を折っても、未だに人々を魅了し続ける芸術家であり続けるのか？ 美の具現化そのものである画家、御桜稟。 彼女は何故、彼らが止まったその先を進もうとするのか？ 氷川里奈は？ 川内野優美は？ 鳥谷真琴は？ そして夏目藍は？ あらゆる人間の思いが交差する。"
       },
-      "year": 1996,
-      "released": "1996-12-26",
-      "image": "https://t.vndb.org/cv/29/59029.jpg",
-      "lengthMinutes": 2664,
+      "year": 2023,
+      "released": "2023-02-24",
+      "image": "https://t.vndb.org/cv/66/79666.jpg",
+      "lengthMinutes": 2948,
       "genres": [
-        "ELF",
-        "菅野ひろゆき",
-        "yu-no"
+        "SCA-自",
+        "枕",
+        "樱之刻"
       ],
       "platforms": [
         "win",
-        "p98",
-        "ps4",
-        "psv",
-        "sat",
-        "swi",
-        "web"
+        "and",
+        "psv"
       ],
-      "overallScore": 84.54145289755562,
+      "overallScore": 84.56586206896552,
       "sources": {
         "vndb": {
-          "score": 80.8,
-          "votes": 2292,
-          "href": "https://vndb.org/v1377"
+          "score": 87,
+          "votes": 1194,
+          "href": "https://vndb.org/v20431"
         },
         "bangumi": {
-          "score": 84,
-          "votes": 1335,
-          "href": "https://bgm.tv/subject/1075"
+          "score": 81,
+          "votes": 3623,
+          "href": "https://bgm.tv/subject/220921"
         },
         "egs": {
-          "score": 89.61,
-          "votes": 1223,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=2093"
+          "score": 89.27,
+          "votes": 1419,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25169"
         }
       }
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "v1299",
       "titles": {
         "en": "428: Shibuya Scramble",
@@ -1973,6 +1924,55 @@
       }
     },
     {
+      "rank": 41,
+      "id": "v1377",
+      "titles": {
+        "en": "YU-NO - The Girl that Chants Love at the Edge of the World",
+        "zh": "在世界尽头咏唱恋曲的少女YU-NO",
+        "ja": "この世の果てで恋を唄う少女YU-NO"
+      },
+      "descriptions": {
+        "en": "Takuya Arima is a young student whose father, a historian who has conducted various researches, disappeared recently. During a summer vacation Takuya receives a peculiar package from his missing father, along with a letter containing information about the existence of various parallel worlds. At first Takuya doesn't take it seriously, but soon he realizes that he possesses a device that allows him to travel to alternate dimensions. Is his father alive, after all? If so, where is he? [From TLWiki]",
+        "zh": "《在世界尽头咏唱恋曲的少女YU-NO》是一款由菅野洋之（当时笔名为剑乃幸宏）担任企划、剧本、游戏设计及总制作，由ELF开发并发行的科幻冒险游戏。 玩家将扮演主角有马拓也，以收到本应已故父亲寄来的包裹为契机，通过探索平行世界来揭开自己身世的秘密与隐藏的谜团。主线分为现代篇与异世界篇两部分，玩家需在现代篇中穿梭于无数平行的现代日本世界，收集齐所有被称为“宝玉”的物品后，才能进入异世界篇。 本作虽然将时间旅行作为穿梭平行世界的手段，但其设定特点是“时间可逆，历史不可逆”，这避免了时间旅行题材作品中常见的悖论。此外，通过名为“A.D.M.S（亚当斯）”的独创系统，分支世界得以可视化，这也使设定、系统与故事浑然一体，成为本作的一大特色。 本作的主标题为《在世界尽头咏唱恋曲的少女》，副标题为《YU-NO》。 剧情简介： 主人公·有马拓也幼年丧母， 身为历史学者的父亲也在两个月前因事故去世。 在各个方面都失去了活力的高中最后的暑假。 某天，他收到了装有镶嵌着用途不明的圆镜和玻璃珠的奇妙物体的小包裹。 一起送来的信中有着令人想到父亲还活着的内容……？！ “今晚10点，带着这个物体到剑之岬（三角山）来” 他按照指示前往那个地点，却发现神秘的女性倒在那里。 而且，那里还有学园长和神秘转学生的身影。 瞬间，随着大地的轰鸣，他被光所包围……。 前往并列世界的旅程，由此开始了。 简介原文： 主人公・有馬たくやは幼少期に母を亡くし、 歴史学者である父も二ヶ月前に事故で亡くしてしまった。 全てにおいて活力を失ってしまった高校生最後の夏休み。 ある日、用途不明の丸い鏡とガラス玉のはまった妙な物体が入った小包が届けられる。 同梱されていた手紙には父親が生きていると思わせる内容が…？！ 「今夜10時に、この物体を持って剣ノ岬（三角山）へ行け」 指示に従いその場へ向かうと、謎の女性が倒れていた。 そこには学園長と謎の転校生の姿も。 瞬間、地響きとともに光に包まれる…。 並列世界を駆け巡る旅が、今、始まる。"
+      },
+      "year": 1996,
+      "released": "1996-12-26",
+      "image": "https://t.vndb.org/cv/29/59029.jpg",
+      "lengthMinutes": 2664,
+      "genres": [
+        "ELF",
+        "菅野ひろゆき",
+        "yu-no"
+      ],
+      "platforms": [
+        "win",
+        "p98",
+        "ps4",
+        "psv",
+        "sat",
+        "swi",
+        "web"
+      ],
+      "overallScore": 84.54076796338673,
+      "sources": {
+        "vndb": {
+          "score": 80.8,
+          "votes": 2293,
+          "href": "https://vndb.org/v1377"
+        },
+        "bangumi": {
+          "score": 84,
+          "votes": 1335,
+          "href": "https://bgm.tv/subject/1075"
+        },
+        "egs": {
+          "score": 89.61,
+          "votes": 1223,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=2093"
+        }
+      }
+    },
+    {
       "rank": 42,
       "id": "v3770",
       "titles": {
@@ -2000,11 +2000,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 84.40612838015997,
+      "overallScore": 84.40611701971814,
       "sources": {
         "vndb": {
           "score": 84.6,
-          "votes": 3222,
+          "votes": 3221,
           "href": "https://vndb.org/v3770"
         },
         "bangumi": {
@@ -2046,7 +2046,7 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 84.20330293576512,
+      "overallScore": 84.20311045349115,
       "sources": {
         "vndb": {
           "score": 85.8,
@@ -2055,7 +2055,7 @@
         },
         "bangumi": {
           "score": 83,
-          "votes": 1180,
+          "votes": 1181,
           "href": "https://bgm.tv/subject/7868"
         },
         "egs": {
@@ -2090,11 +2090,11 @@
         "win",
         "and"
       ],
-      "overallScore": 84.09254914394421,
+      "overallScore": 84.09244186046513,
       "sources": {
         "vndb": {
           "score": 84.6,
-          "votes": 1752,
+          "votes": 1751,
           "href": "https://vndb.org/v17012"
         },
         "bangumi": {
@@ -2139,16 +2139,16 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 83.98683748169839,
+      "overallScore": 83.98685031691858,
       "sources": {
         "vndb": {
           "score": 85,
-          "votes": 1991,
+          "votes": 1993,
           "href": "https://vndb.org/v6639"
         },
         "bangumi": {
           "score": 82,
-          "votes": 1039,
+          "votes": 1040,
           "href": "https://bgm.tv/subject/11129"
         },
         "egs": {
@@ -2184,7 +2184,7 @@
         "swi",
         "web"
       ],
-      "overallScore": 83.90235507520218,
+      "overallScore": 83.90252097030151,
       "sources": {
         "vndb": {
           "score": 81.4,
@@ -2193,7 +2193,7 @@
         },
         "bangumi": {
           "score": 85,
-          "votes": 3139,
+          "votes": 3140,
           "href": "https://bgm.tv/subject/1143"
         },
         "egs": {
@@ -2217,7 +2217,7 @@
       },
       "year": 2014,
       "released": "2014-12-18",
-      "image": "https://t.vndb.org/cv/21/92521.jpg",
+      "image": "https://t.vndb.org/cv/35/75835.jpg",
       "lengthMinutes": 3375,
       "genres": [
         "5pb.",
@@ -2235,16 +2235,16 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 83.79479107265756,
+      "overallScore": 83.79473466981132,
       "sources": {
         "vndb": {
           "score": 83.6,
-          "votes": 5345,
+          "votes": 5349,
           "href": "https://vndb.org/v14018"
         },
         "bangumi": {
           "score": 84,
-          "votes": 4784,
+          "votes": 4785,
           "href": "https://bgm.tv/subject/88765"
         },
         "egs": {
@@ -2314,7 +2314,7 @@
       "year": 2019,
       "released": "2019-07-26",
       "image": "https://t.vndb.org/cv/80/78380.jpg",
-      "lengthMinutes": 2588,
+      "lengthMinutes": 2609,
       "genres": [
         "Qruppo",
         "拔作岛",
@@ -2324,16 +2324,16 @@
         "win",
         "and"
       ],
-      "overallScore": 83.67414270817815,
+      "overallScore": 83.64900417412046,
       "sources": {
         "vndb": {
-          "score": 83.1,
-          "votes": 1660,
+          "score": 83,
+          "votes": 1652,
           "href": "https://vndb.org/v23741"
         },
         "bangumi": {
           "score": 81,
-          "votes": 2881,
+          "votes": 2884,
           "href": "https://bgm.tv/subject/273493"
         },
         "egs": {
@@ -2461,16 +2461,16 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 83.50467035458419,
+      "overallScore": 83.50383603881382,
       "sources": {
         "vndb": {
           "score": 85.6,
-          "votes": 926,
+          "votes": 925,
           "href": "https://vndb.org/v22313"
         },
         "bangumi": {
           "score": 81,
-          "votes": 2819,
+          "votes": 2820,
           "href": "https://bgm.tv/subject/233030"
         },
         "egs": {
@@ -2506,11 +2506,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 83.41090909090909,
+      "overallScore": 83.41018855441614,
       "sources": {
         "vndb": {
           "score": 84.5,
-          "votes": 1204,
+          "votes": 1203,
           "href": "https://vndb.org/v17018"
         },
         "bangumi": {
@@ -2543,8 +2543,8 @@
       "lengthMinutes": 1920,
       "genres": [
         "AKABEiSOFT2",
-        "车轮",
-        "るーすぼーい"
+        "るーすぼーい",
+        "车轮"
       ],
       "platforms": [
         "win",
@@ -2553,11 +2553,11 @@
         "ps3",
         "xb3"
       ],
-      "overallScore": 83.39481839876223,
+      "overallScore": 83.394923028507,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 6943,
+          "votes": 6942,
           "href": "https://vndb.org/v57"
         },
         "bangumi": {
@@ -2609,11 +2609,11 @@
         "xb3",
         "web"
       ],
-      "overallScore": 83.32798137026597,
+      "overallScore": 83.32742647058822,
       "sources": {
         "vndb": {
           "score": 78.8,
-          "votes": 4960,
+          "votes": 4962,
           "href": "https://vndb.org/v66"
         },
         "bangumi": {
@@ -2655,11 +2655,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 83.1094638209266,
+      "overallScore": 83.11040444367298,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 962,
+          "votes": 961,
           "href": "https://vndb.org/v22783"
         },
         "bangumi": {
@@ -2699,16 +2699,16 @@
         "win",
         "web"
       ],
-      "overallScore": 83.05093237474725,
+      "overallScore": 82.98795913768498,
       "sources": {
         "vndb": {
-          "score": 84.4,
-          "votes": 1937,
+          "score": 84.2,
+          "votes": 1913,
           "href": "https://vndb.org/v17642"
         },
         "bangumi": {
           "score": 82,
-          "votes": 3202,
+          "votes": 3206,
           "href": "https://bgm.tv/subject/134929"
         },
         "egs": {
@@ -2742,11 +2742,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.96916705882353,
+      "overallScore": 82.96957627118644,
       "sources": {
         "vndb": {
           "score": 82.1,
-          "votes": 373,
+          "votes": 372,
           "href": "https://vndb.org/v2836"
         },
         "bangumi": {
@@ -2785,16 +2785,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.92262249393148,
+      "overallScore": 82.92065439119054,
       "sources": {
         "vndb": {
           "score": 83.3,
-          "votes": 1504,
+          "votes": 1480,
           "href": "https://vndb.org/v13802"
         },
         "bangumi": {
           "score": 82,
-          "votes": 2322,
+          "votes": 2324,
           "href": "https://bgm.tv/subject/88739"
         },
         "egs": {
@@ -2832,11 +2832,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 82.84418445336264,
+      "overallScore": 82.84401390984172,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 13067,
+          "votes": 13061,
           "href": "https://vndb.org/v5154"
         },
         "bangumi": {
@@ -2876,11 +2876,11 @@
         "win",
         "ps3"
       ],
-      "overallScore": 82.70383965955111,
+      "overallScore": 82.70374407908287,
       "sources": {
         "vndb": {
           "score": 83.4,
-          "votes": 9591,
+          "votes": 9589,
           "href": "https://vndb.org/v1143"
         },
         "bangumi": {
@@ -2910,7 +2910,7 @@
       "year": 2020,
       "released": "2020-09-25",
       "image": "https://t.vndb.org/cv/17/85317.jpg",
-      "lengthMinutes": 1925,
+      "lengthMinutes": 1926,
       "genres": [
         "Laplacian",
         "白毛",
@@ -2920,16 +2920,16 @@
         "win",
         "swi"
       ],
-      "overallScore": 82.6924545524277,
+      "overallScore": 82.69081307049169,
       "sources": {
         "vndb": {
           "score": 84.7,
-          "votes": 2352,
+          "votes": 2351,
           "href": "https://vndb.org/v26987"
         },
         "bangumi": {
           "score": 74,
-          "votes": 1912,
+          "votes": 1913,
           "href": "https://bgm.tv/subject/295075"
         },
         "egs": {
@@ -2964,11 +2964,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 82.61672364672364,
+      "overallScore": 82.6161477121701,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 1038,
+          "votes": 1039,
           "href": "https://vndb.org/v19273"
         },
         "bangumi": {
@@ -3109,16 +3109,16 @@
         "xxs",
         "web"
       ],
-      "overallScore": 82.17697547911959,
+      "overallScore": 82.17700184038814,
       "sources": {
         "vndb": {
           "score": 82.8,
-          "votes": 9265,
+          "votes": 9269,
           "href": "https://vndb.org/v3112"
         },
         "bangumi": {
           "score": 80,
-          "votes": 2498,
+          "votes": 2499,
           "href": "https://bgm.tv/subject/3863"
         },
         "egs": {
@@ -3152,11 +3152,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.16088977423638,
+      "overallScore": 82.16151293961512,
       "sources": {
         "vndb": {
           "score": 83.1,
-          "votes": 913,
+          "votes": 914,
           "href": "https://vndb.org/v432"
         },
         "bangumi": {
@@ -3198,16 +3198,16 @@
         "n3d",
         "vnd"
       ],
-      "overallScore": 82.1130657051604,
+      "overallScore": 82.11290954380186,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 12236,
+          "votes": 12234,
           "href": "https://vndb.org/v211"
         },
         "bangumi": {
           "score": 78,
-          "votes": 4668,
+          "votes": 4669,
           "href": "https://bgm.tv/subject/1385"
         },
         "egs": {
@@ -3241,7 +3241,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 82.07964441321153,
+      "overallScore": 82.08102711816777,
       "sources": {
         "vndb": {
           "score": 78.8,
@@ -3250,7 +3250,7 @@
         },
         "bangumi": {
           "score": 87,
-          "votes": 1823,
+          "votes": 1824,
           "href": "https://bgm.tv/subject/101434"
         },
         "egs": {
@@ -3433,11 +3433,11 @@
         "xb3",
         "web"
       ],
-      "overallScore": 82.00280002209091,
+      "overallScore": 82.00271643109541,
       "sources": {
         "vndb": {
           "score": 81.7,
-          "votes": 11891,
+          "votes": 11896,
           "href": "https://vndb.org/v7"
         },
         "bangumi": {
@@ -3454,6 +3454,52 @@
     },
     {
       "rank": 74,
+      "id": "v26523",
+      "titles": {
+        "en": "9-nine-:Episode 4",
+        "zh": "9-nine-雪色雪花雪之痕",
+        "ja": "9-nine-ゆきいろゆきはなゆきのあと"
+      },
+      "descriptions": {
+        "en": "This is the fourth game in Palette’s 9-nine- series. 9-nine- takes place in the run-of-the-mill college town of Shiromitsugawa where an earthquake breaks a sacred artifact from the Shrine of the White Serpent, unleashing jewelry-like items that bestow their holder's special powers called \"Artifacts\" from a parallel world. When an incident involving a power that transcends human comprehension, Kakeru Niimi, our protagonist, investigates several branches (parallel worlds) in order to settle the matter. With the mastermind finally revealed, Sophitia, otherworldly entity set to reclaim the Artifacts, tells him to defeat this person pulling the strings. The first day, the day that the festival was cancelled due to the earthquake back at the shrine—Kakeru is now equipped with memories from every branch and is on the move to solve this conflict. Amidst this, a girl with a strong sense of justice from Kuho Girls Academy, Noa Yuuki, has an ability that seems to be the key to defeating the mastermind. Knowing this, Kakeru divulges about the events in other branches to her. All the while uncovering the secrets behind why the Artifacts come to this world, settling the scores with the Evil Eye's User, what will be the fate of these young men and women with otherworldly power at the fingertips? [Taken from Steam]",
+        "zh": "白巳津川市。学園都市であること以外になんの特色もない街。 大地震により、白蛇九十九神社に祀られていた神器が破損し、 並行世界から所有者に特殊能力を授ける装飾品「アーティファクト」が流入した。 その人知を超えた力を悪用した事件を主人公「新海翔」は、 様々な枝（並行世界）で調査、そして解決してきた。 そしてついに全ての黒幕が「イーリス」だと分かり、 イーリスを倒してくれと「ソフィーティア」にお願いされる。 始まりの日。白蛇九十九神社でフェスを行い大地震により中断されたあの日。 全ての枝の記憶を持った翔は、打倒イーリスのため動き始める。 そして玖方女学院の正義感あふれる少女「結城希亜」の能力、 「ジ・オーダー」がイーリス打倒のカギだと分かり、 翔は希亜に違う枝での出来事を打ち明ける。 アーティファクト流出の真相。魔眼のユーザーとの決着。 異能の力を手に入れた少年少女たちの運命は――。"
+      },
+      "year": 2020,
+      "released": "2020-04-24",
+      "image": "https://t.vndb.org/cv/30/95130.jpg",
+      "lengthMinutes": 745,
+      "genres": [
+        "调色板",
+        "和泉つばす",
+        "分割商法"
+      ],
+      "platforms": [
+        "win",
+        "and",
+        "ps4",
+        "swi"
+      ],
+      "overallScore": 81.99706318324995,
+      "sources": {
+        "vndb": {
+          "score": 85.3,
+          "votes": 3725,
+          "href": "https://vndb.org/v26523"
+        },
+        "bangumi": {
+          "score": 77,
+          "votes": 4429,
+          "href": "https://bgm.tv/subject/290856"
+        },
+        "egs": {
+          "score": 85.72,
+          "votes": 1760,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28639"
+        }
+      }
+    },
+    {
+      "rank": 75,
       "id": "v7679",
       "titles": {
         "en": "Danganronpa 2: Goodbye Despair",
@@ -3487,16 +3533,16 @@
         "xxs",
         "web"
       ],
-      "overallScore": 81.99482994077025,
+      "overallScore": 81.9949254155787,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 13673,
+          "votes": 13679,
           "href": "https://vndb.org/v7679"
         },
         "bangumi": {
           "score": 85,
-          "votes": 5222,
+          "votes": 5225,
           "href": "https://bgm.tv/subject/39066"
         },
         "egs": {
@@ -3507,7 +3553,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 76,
       "id": "v17046",
       "titles": {
         "en": "Monmusu Quest! Paradox RPG Zenshou",
@@ -3532,16 +3578,16 @@
         "and",
         "web"
       ],
-      "overallScore": 81.93969957081546,
+      "overallScore": 81.98778135048231,
       "sources": {
         "vndb": {
-          "score": 82.7,
-          "votes": 596,
+          "score": 82.8,
+          "votes": 595,
           "href": "https://vndb.org/v17046"
         },
         "bangumi": {
           "score": 75,
-          "votes": 150,
+          "votes": 152,
           "href": "https://bgm.tv/subject/131500"
         },
         "egs": {
@@ -3552,7 +3598,7 @@
       }
     },
     {
-      "rank": 76,
+      "rank": 77,
       "id": "v155",
       "titles": {
         "en": "Family Project ~Kazoku Keikaku~",
@@ -3601,7 +3647,7 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 78,
       "id": "v7721",
       "titles": {
         "en": "Utawarerumono: Mask of Deception",
@@ -3615,7 +3661,7 @@
       "year": 2015,
       "released": "2015-09-24",
       "image": "https://t.vndb.org/cv/61/85161.jpg",
-      "lengthMinutes": 2220,
+      "lengthMinutes": 2216,
       "genres": [
         "传颂之物",
         "leaf",
@@ -3650,7 +3696,7 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 79,
       "id": "v31813",
       "titles": {
         "en": "Amakano 2+",
@@ -3675,7 +3721,7 @@
         "and",
         "dvd"
       ],
-      "overallScore": 81.84131034482759,
+      "overallScore": 81.84004669779853,
       "sources": {
         "vndb": {
           "score": 86.6,
@@ -3684,7 +3730,7 @@
         },
         "bangumi": {
           "score": 79,
-          "votes": 1355,
+          "votes": 1356,
           "href": "https://bgm.tv/subject/345691"
         },
         "egs": {
@@ -3695,7 +3741,7 @@
       }
     },
     {
-      "rank": 79,
+      "rank": 80,
       "id": "v18152",
       "titles": {
         "en": "Flowers -Le volume sur automne-",
@@ -3742,7 +3788,7 @@
       }
     },
     {
-      "rank": 80,
+      "rank": 81,
       "id": "v1278",
       "titles": {
         "en": "Saihate no Ima",
@@ -3766,11 +3812,11 @@
         "win",
         "psp"
       ],
-      "overallScore": 81.81547000689497,
+      "overallScore": 81.8173466574776,
       "sources": {
         "vndb": {
           "score": 85.9,
-          "votes": 360,
+          "votes": 361,
           "href": "https://vndb.org/v1278"
         },
         "bangumi": {
@@ -3786,7 +3832,7 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 82,
       "id": "v7809",
       "titles": {
         "en": "Zero Escape: Virtue's Last Reward",
@@ -3814,11 +3860,11 @@
         "xbo",
         "xxs"
       ],
-      "overallScore": 81.75237001209189,
+      "overallScore": 81.67031031703385,
       "sources": {
         "vndb": {
-          "score": 82.1,
-          "votes": 6111,
+          "score": 82,
+          "votes": 6112,
           "href": "https://vndb.org/v7809"
         },
         "bangumi": {
@@ -3834,7 +3880,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 83,
       "id": "v11849",
       "titles": {
         "en": "Monster Girl Quest - Part 3",
@@ -3862,16 +3908,16 @@
         "and",
         "swi"
       ],
-      "overallScore": 81.6550936329588,
+      "overallScore": 81.65325848703554,
       "sources": {
         "vndb": {
           "score": 82.1,
-          "votes": 2905,
+          "votes": 2906,
           "href": "https://vndb.org/v11849"
         },
         "bangumi": {
           "score": 78,
-          "votes": 539,
+          "votes": 541,
           "href": "https://bgm.tv/subject/75507"
         },
         "egs": {
@@ -3882,7 +3928,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "id": "v5922",
       "titles": {
         "en": "Kara no Shojo - The Second Episode",
@@ -3909,11 +3955,11 @@
         "and",
         "psv"
       ],
-      "overallScore": 81.60678176422985,
+      "overallScore": 81.60633751517604,
       "sources": {
         "vndb": {
           "score": 84.9,
-          "votes": 3934,
+          "votes": 3933,
           "href": "https://vndb.org/v5922"
         },
         "bangumi": {
@@ -3929,7 +3975,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 85,
       "id": "v36",
       "titles": {
         "en": "AIR",
@@ -3983,7 +4029,7 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 86,
       "id": "v12246",
       "titles": {
         "en": "Otome Riron to Sono Shuuhen -Ecole de Paris-",
@@ -4007,7 +4053,7 @@
         "win",
         "psv"
       ],
-      "overallScore": 81.59965300168892,
+      "overallScore": 81.59925391464537,
       "sources": {
         "vndb": {
           "score": 81.5,
@@ -4016,7 +4062,7 @@
         },
         "bangumi": {
           "score": 79,
-          "votes": 3208,
+          "votes": 3209,
           "href": "https://bgm.tv/subject/66760"
         },
         "egs": {
@@ -4027,53 +4073,57 @@
       }
     },
     {
-      "rank": 86,
-      "id": "v26523",
+      "rank": 87,
+      "id": "v1564",
       "titles": {
-        "en": "9-nine-:Episode 4",
-        "zh": "9-nine-雪色雪花雪之痕",
-        "ja": "9-nine-ゆきいろゆきはなゆきのあと"
+        "en": "Luckydog1",
+        "zh": "Lucky Dog1",
+        "ja": "ラッキードッグ１"
       },
       "descriptions": {
-        "en": "This is the fourth game in Palette’s 9-nine- series. 9-nine- takes place in the run-of-the-mill college town of Shiromitsugawa where an earthquake breaks a sacred artifact from the Shrine of the White Serpent, unleashing jewelry-like items that bestow their holder's special powers called \"Artifacts\" from a parallel world. When an incident involving a power that transcends human comprehension, Kakeru Niimi, our protagonist, investigates several branches (parallel worlds) in order to settle the matter. With the mastermind finally revealed, Sophitia, otherworldly entity set to reclaim the Artifacts, tells him to defeat this person pulling the strings. The first day, the day that the festival was cancelled due to the earthquake back at the shrine—Kakeru is now equipped with memories from every branch and is on the move to solve this conflict. Amidst this, a girl with a strong sense of justice from Kuho Girls Academy, Noa Yuuki, has an ability that seems to be the key to defeating the mastermind. Knowing this, Kakeru divulges about the events in other branches to her. All the while uncovering the secrets behind why the Artifacts come to this world, settling the scores with the Evil Eye's User, what will be the fate of these young men and women with otherworldly power at the fingertips? [Taken from Steam]",
-        "zh": "白巳津川市。学園都市であること以外になんの特色もない街。 大地震により、白蛇九十九神社に祀られていた神器が破損し、 並行世界から所有者に特殊能力を授ける装飾品「アーティファクト」が流入した。 その人知を超えた力を悪用した事件を主人公「新海翔」は、 様々な枝（並行世界）で調査、そして解決してきた。 そしてついに全ての黒幕が「イーリス」だと分かり、 イーリスを倒してくれと「ソフィーティア」にお願いされる。 始まりの日。白蛇九十九神社でフェスを行い大地震により中断されたあの日。 全ての枝の記憶を持った翔は、打倒イーリスのため動き始める。 そして玖方女学院の正義感あふれる少女「結城希亜」の能力、 「ジ・オーダー」がイーリス打倒のカギだと分かり、 翔は希亜に違う枝での出来事を打ち明ける。 アーティファクト流出の真相。魔眼のユーザーとの決着。 異能の力を手に入れた少年少女たちの運命は――。"
+        "en": "It all starts with the slam of a prison door. Four captains from the same Mafia family, the CR:5, are taken out in one fell swoop and left to rot behind bars. Lucky for them, our hero’s already there. Gian’s just a run-of-the-mill wiseguy, passing his time doing petty jobs for the family when he’s on the outside and living the lazy life when he’s in the slammer. But those easy days come to an end when he gets word from the boss: if he can break the captains out, Gian will earn a spot at the top of the hierarchy. Can he pull off a job this big, or is it more than even Gian’s fabled good luck can manage? [From MangaGamer]",
+        "zh": "物語は、その名を轟かせていたマフィアグループの幹部4人が芋づる式に逮捕されるという、前代未聞のスキャンダルから幕が開ける。 主人公はというと、刑務所の中。 同じグループに属するマフィアの一味、訳あって刑務所暮らしをしているが、一構成員でしかない主人公は、幹部が捕まっても、特に興味もなくのんびりと過ごしていた。 そんな時に、突如、チャンスは落ちてきた。 一構成員である主人公が、マフィアのボスになれるという、人生最大のチャンス。 そのチャンスを活かすか、逃がすか。 それは『LUCKY DOG』と呼ばれる主人公の運次第。"
       },
-      "year": 2020,
-      "released": "2020-04-24",
-      "image": "https://t.vndb.org/cv/30/95130.jpg",
-      "lengthMinutes": 745,
+      "year": 2009,
+      "released": "2009-06-10",
+      "image": "https://t.vndb.org/cv/76/22076.jpg",
+      "lengthMinutes": 2128,
       "genres": [
-        "调色板",
-        "和泉つばす",
-        "分割商法"
+        "BL",
+        "由良",
+        "BL-Game"
       ],
       "platforms": [
         "win",
+        "lin",
+        "mac",
+        "ios",
         "and",
-        "ps4",
-        "swi"
+        "psv",
+        "swi",
+        "web"
       ],
-      "overallScore": 81.58726026128046,
+      "overallScore": 81.56405627198124,
       "sources": {
         "vndb": {
-          "score": 85.3,
-          "votes": 3725,
-          "href": "https://vndb.org/v26523"
+          "score": 81.9,
+          "votes": 363,
+          "href": "https://vndb.org/v1564"
         },
         "bangumi": {
-          "score": 76,
-          "votes": 4428,
-          "href": "https://bgm.tv/subject/290856"
+          "score": 81,
+          "votes": 373,
+          "href": "https://bgm.tv/subject/13139"
         },
         "egs": {
-          "score": 85.72,
-          "votes": 1760,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28639"
+          "score": 82.32,
+          "votes": 78,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10384"
         }
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "id": "v60663",
       "titles": {
         "en": "Dimension Totsu Lovers!!",
@@ -4098,11 +4148,11 @@
         "lin",
         "mac"
       ],
-      "overallScore": 81.54967065868263,
+      "overallScore": 81.54909635546679,
       "sources": {
         "vndb": {
           "score": 82.7,
-          "votes": 594,
+          "votes": 592,
           "href": "https://vndb.org/v60663"
         },
         "bangumi": {
@@ -4118,7 +4168,7 @@
       }
     },
     {
-      "rank": 88,
+      "rank": 89,
       "id": "v711",
       "titles": {
         "en": "Phoenix Wright: Ace Attorney",
@@ -4153,11 +4203,11 @@
         "n3d",
         "xbo"
       ],
-      "overallScore": 81.50107984790876,
+      "overallScore": 81.50074074074075,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 9712,
+          "votes": 9719,
           "href": "https://vndb.org/v711"
         },
         "bangumi": {
@@ -4169,56 +4219,6 @@
           "score": 80.61,
           "votes": 88,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20681"
-        }
-      }
-    },
-    {
-      "rank": 89,
-      "id": "v1564",
-      "titles": {
-        "en": "Luckydog1",
-        "zh": "Lucky Dog1",
-        "ja": "ラッキードッグ１"
-      },
-      "descriptions": {
-        "en": "It all starts with the slam of a prison door. Four captains from the same Mafia family, the CR:5, are taken out in one fell swoop and left to rot behind bars. Lucky for them, our hero’s already there. Gian’s just a run-of-the-mill wiseguy, passing his time doing petty jobs for the family when he’s on the outside and living the lazy life when he’s in the slammer. But those easy days come to an end when he gets word from the boss: if he can break the captains out, Gian will earn a spot at the top of the hierarchy. Can he pull off a job this big, or is it more than even Gian’s fabled good luck can manage? [From MangaGamer]",
-        "zh": "物語は、その名を轟かせていたマフィアグループの幹部4人が芋づる式に逮捕されるという、前代未聞のスキャンダルから幕が開ける。 主人公はというと、刑務所の中。 同じグループに属するマフィアの一味、訳あって刑務所暮らしをしているが、一構成員でしかない主人公は、幹部が捕まっても、特に興味もなくのんびりと過ごしていた。 そんな時に、突如、チャンスは落ちてきた。 一構成員である主人公が、マフィアのボスになれるという、人生最大のチャンス。 そのチャンスを活かすか、逃がすか。 それは『LUCKY DOG』と呼ばれる主人公の運次第。"
-      },
-      "year": 2009,
-      "released": "2009-06-10",
-      "image": "https://t.vndb.org/cv/76/22076.jpg",
-      "lengthMinutes": 2128,
-      "genres": [
-        "BL",
-        "由良",
-        "BL-Game"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "mac",
-        "ios",
-        "and",
-        "psv",
-        "swi",
-        "web"
-      ],
-      "overallScore": 81.47894490035169,
-      "sources": {
-        "vndb": {
-          "score": 81.7,
-          "votes": 363,
-          "href": "https://vndb.org/v1564"
-        },
-        "bangumi": {
-          "score": 81,
-          "votes": 373,
-          "href": "https://bgm.tv/subject/13139"
-        },
-        "egs": {
-          "score": 82.32,
-          "votes": 78,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10384"
         }
       }
     },
@@ -4380,11 +4380,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.30282586242512,
+      "overallScore": 81.30263379020593,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 5094,
+          "votes": 5092,
           "href": "https://vndb.org/v6245"
         },
         "bangumi": {
@@ -4472,11 +4472,11 @@
         "win",
         "web"
       ],
-      "overallScore": 81.2735135135135,
+      "overallScore": 81.27167039856695,
       "sources": {
         "vndb": {
           "score": 75.1,
-          "votes": 771,
+          "votes": 772,
           "href": "https://vndb.org/v599"
         },
         "bangumi": {
@@ -4515,11 +4515,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 81.23412382954328,
+      "overallScore": 81.23415801210577,
       "sources": {
         "vndb": {
           "score": 81.1,
-          "votes": 5187,
+          "votes": 5185,
           "href": "https://vndb.org/v5652"
         },
         "bangumi": {
@@ -4565,7 +4565,7 @@
         "vnd",
         "web"
       ],
-      "overallScore": 81.21265894702667,
+      "overallScore": 81.21326210440898,
       "sources": {
         "vndb": {
           "score": 75.8,
@@ -4574,7 +4574,7 @@
         },
         "bangumi": {
           "score": 84,
-          "votes": 2639,
+          "votes": 2641,
           "href": "https://bgm.tv/subject/2723"
         },
         "egs": {
@@ -4613,11 +4613,11 @@
         "swi",
         "oth"
       ],
-      "overallScore": 81.20842069434991,
+      "overallScore": 81.20846958740961,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 6004,
+          "votes": 6007,
           "href": "https://vndb.org/v50"
         },
         "bangumi": {
@@ -4662,11 +4662,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 81.18412385092282,
+      "overallScore": 81.18421761436511,
       "sources": {
         "vndb": {
           "score": 82.5,
-          "votes": 6764,
+          "votes": 6765,
           "href": "https://vndb.org/v12849"
         },
         "bangumi": {
@@ -4707,11 +4707,11 @@
         "ios",
         "and"
       ],
-      "overallScore": 81.02118471337579,
+      "overallScore": 81.11546536336593,
       "sources": {
         "vndb": {
-          "score": 81.3,
-          "votes": 1113,
+          "score": 81.4,
+          "votes": 1112,
           "href": "https://vndb.org/v9678"
         },
         "bangumi": {
@@ -4752,7 +4752,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 81.01430433576778,
+      "overallScore": 81.01337739162584,
       "sources": {
         "vndb": {
           "score": 81.1,
@@ -4761,7 +4761,7 @@
         },
         "bangumi": {
           "score": 76,
-          "votes": 2405,
+          "votes": 2406,
           "href": "https://bgm.tv/subject/292024"
         },
         "egs": {
@@ -4795,11 +4795,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.98052858374031,
+      "overallScore": 80.96137395803393,
       "sources": {
         "vndb": {
-          "score": 80,
-          "votes": 344,
+          "score": 79.9,
+          "votes": 343,
           "href": "https://vndb.org/v18495"
         },
         "bangumi": {
@@ -4882,7 +4882,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.95755766621437,
+      "overallScore": 80.95684962474004,
       "sources": {
         "vndb": {
           "score": 80.4,
@@ -4891,7 +4891,7 @@
         },
         "bangumi": {
           "score": 79,
-          "votes": 2832,
+          "votes": 2834,
           "href": "https://bgm.tv/subject/210068"
         },
         "egs": {
@@ -4926,7 +4926,7 @@
         "win",
         "web"
       ],
-      "overallScore": 80.91459459459459,
+      "overallScore": 80.91258039619245,
       "sources": {
         "vndb": {
           "score": 81.9,
@@ -4935,7 +4935,7 @@
         },
         "bangumi": {
           "score": 77,
-          "votes": 351,
+          "votes": 352,
           "href": "https://bgm.tv/subject/224621"
         },
         "egs": {
@@ -5014,11 +5014,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.79551241823114,
+      "overallScore": 80.79567058573176,
       "sources": {
         "vndb": {
           "score": 80.3,
-          "votes": 4853,
+          "votes": 4850,
           "href": "https://vndb.org/v7723"
         },
         "bangumi": {
@@ -5102,11 +5102,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 80.56056350238404,
+      "overallScore": 80.56058976582827,
       "sources": {
         "vndb": {
           "score": 80.5,
-          "votes": 3927,
+          "votes": 3924,
           "href": "https://vndb.org/v7724"
         },
         "bangumi": {
@@ -5146,7 +5146,7 @@
         "win",
         "psv"
       ],
-      "overallScore": 80.5559441953164,
+      "overallScore": 80.55505853051058,
       "sources": {
         "vndb": {
           "score": 84.4,
@@ -5155,7 +5155,7 @@
         },
         "bangumi": {
           "score": 77,
-          "votes": 1807,
+          "votes": 1808,
           "href": "https://bgm.tv/subject/37755"
         },
         "egs": {
@@ -5189,7 +5189,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.53894635275955,
+      "overallScore": 80.5395100308642,
       "sources": {
         "vndb": {
           "score": 78,
@@ -5198,7 +5198,7 @@
         },
         "bangumi": {
           "score": 82,
-          "votes": 1117,
+          "votes": 1118,
           "href": "https://bgm.tv/subject/20714"
         },
         "egs": {
@@ -5275,11 +5275,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.47239835728952,
+      "overallScore": 80.47130702836004,
       "sources": {
         "vndb": {
           "score": 81.8,
-          "votes": 822,
+          "votes": 821,
           "href": "https://vndb.org/v20602"
         },
         "bangumi": {
@@ -5372,16 +5372,16 @@
         "xbo",
         "xxs"
       ],
-      "overallScore": 80.38212301079672,
+      "overallScore": 80.38196480638398,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 3746,
+          "votes": 3748,
           "href": "https://vndb.org/v21289"
         },
         "bangumi": {
           "score": 81,
-          "votes": 5886,
+          "votes": 5887,
           "href": "https://bgm.tv/subject/215470"
         },
         "egs": {
@@ -5460,11 +5460,11 @@
         "win",
         "psv"
       ],
-      "overallScore": 80.29121201025265,
+      "overallScore": 80.28842066691095,
       "sources": {
         "vndb": {
           "score": 84.1,
-          "votes": 427,
+          "votes": 426,
           "href": "https://vndb.org/v5844"
         },
         "bangumi": {
@@ -5553,16 +5553,16 @@
         "swi",
         "xbo"
       ],
-      "overallScore": 80.2497819666435,
+      "overallScore": 80.24991231116512,
       "sources": {
         "vndb": {
           "score": 80.8,
-          "votes": 7916,
+          "votes": 7921,
           "href": "https://vndb.org/v17102"
         },
         "bangumi": {
           "score": 79,
-          "votes": 3389,
+          "votes": 3390,
           "href": "https://bgm.tv/subject/129820"
         },
         "egs": {
@@ -5574,6 +5574,49 @@
     },
     {
       "rank": 120,
+      "id": "v18685",
+      "titles": {
+        "en": "Dies irae ~Interview with Kaziklu Bey~",
+        "zh": "神怒之日 ～夜访穿刺公～",
+        "ja": "Dies irae ~Interview with Kaziklu Bey~"
+      },
+      "descriptions": {
+        "en": "\"My mother was my sister.\" Brooklyn, New York - The man who sat across the interviewer at the vampire bar known as the \"Borges House\" began his story with those odd words. Following the end World War II, the pallid SS officer traversed the globe to many a raging battlefield, leaving carnage unforeseen in his wake. The vampire of the battlefield. The wandering Hakenkreuz. Though his saga was passed down as naught but a stale ghost story, it was no mere urban legend. For he was Wilhelm Ehrenburg - hunted in absolute secrecy by the UN as a remnant of the Third Reich, enemy of the world, and one of the infamous members of the demonic Longinus Dreizehn Orden. And after over half a century, the time had finally come for him to depart for Japan in order to fulfill his most ardent desire. Humoring this interviewer he would have ignored or slain any other day was merely a whim birthed from the exaltation of the promised time drawing ever closer. That was the only reason our intrepid interviewer found him in a talkative mood. Thus, as he reflected on his life, Wilhelm grew nostalgic - sentimental, even - for the path he had walked. And when asked, he unveiled his past piece by piece. From the accursed blood that poisoned his very soul, to the blight wrought by the works of Mercury. He spun a tale of the day he awakened to the truth of his being, and of the woman who had the nature of Wilhelm's existence engraved upon her very being. \"Don't you worry, I'm gonna tell you everything. From the first moment I met her, to the very end of our story.\" [From Steam]",
+        "zh": "我が初恋（はじまり）よ 枯れ落ちろ―― Dies irae アニメ化に先駆ける外伝企画。 ドラマＣＤ『Todestag Verloren』に続く第二弾。 聖槍十三騎士団黒円卓第四位、ヴィルヘルム・エーレンブルグ。 大儀式魔術、黄金錬成を控え、日本に向かう直前の彼は、 訪れたインタビュアーに己の過去を語り始める。 それは１９４４年、ワルシャワの戦場で出会ったアルビノの少女との物語。"
+      },
+      "year": 2016,
+      "released": "2016-03-25",
+      "image": "https://t.vndb.org/cv/79/80379.jpg",
+      "lengthMinutes": 549,
+      "genres": [
+        "正田崇",
+        "LIGHT",
+        "全年龄"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 80.21195439739414,
+      "sources": {
+        "vndb": {
+          "score": 80.3,
+          "votes": 938,
+          "href": "https://vndb.org/v18685"
+        },
+        "bangumi": {
+          "score": 78,
+          "votes": 282,
+          "href": "https://bgm.tv/subject/156122"
+        },
+        "egs": {
+          "score": 81.93,
+          "votes": 210,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22875"
+        }
+      }
+    },
+    {
+      "rank": 121,
       "id": "v548",
       "titles": {
         "en": "Dies irae ~Acta est Fabula~",
@@ -5600,11 +5643,11 @@
         "psp",
         "swi"
       ],
-      "overallScore": 80.15492927561081,
+      "overallScore": 80.15425691614841,
       "sources": {
         "vndb": {
           "score": 81.2,
-          "votes": 4040,
+          "votes": 4037,
           "href": "https://vndb.org/v548"
         },
         "bangumi": {
@@ -5616,49 +5659,6 @@
           "score": 70.15,
           "votes": 244,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10494"
-        }
-      }
-    },
-    {
-      "rank": 121,
-      "id": "v18685",
-      "titles": {
-        "en": "Dies irae ~Interview with Kaziklu Bey~",
-        "zh": "神怒之日 ～夜访穿刺公～",
-        "ja": "Dies irae ~Interview with Kaziklu Bey~"
-      },
-      "descriptions": {
-        "en": "\"My mother was my sister.\" Brooklyn, New York - The man who sat across the interviewer at the vampire bar known as the \"Borges House\" began his story with those odd words. Following the end World War II, the pallid SS officer traversed the globe to many a raging battlefield, leaving carnage unforeseen in his wake. The vampire of the battlefield. The wandering Hakenkreuz. Though his saga was passed down as naught but a stale ghost story, it was no mere urban legend. For he was Wilhelm Ehrenburg - hunted in absolute secrecy by the UN as a remnant of the Third Reich, enemy of the world, and one of the infamous members of the demonic Longinus Dreizehn Orden. And after over half a century, the time had finally come for him to depart for Japan in order to fulfill his most ardent desire. Humoring this interviewer he would have ignored or slain any other day was merely a whim birthed from the exaltation of the promised time drawing ever closer. That was the only reason our intrepid interviewer found him in a talkative mood. Thus, as he reflected on his life, Wilhelm grew nostalgic - sentimental, even - for the path he had walked. And when asked, he unveiled his past piece by piece. From the accursed blood that poisoned his very soul, to the blight wrought by the works of Mercury. He spun a tale of the day he awakened to the truth of his being, and of the woman who had the nature of Wilhelm's existence engraved upon her very being. \"Don't you worry, I'm gonna tell you everything. From the first moment I met her, to the very end of our story.\" [From Steam]",
-        "zh": "我が初恋（はじまり）よ 枯れ落ちろ―― Dies irae アニメ化に先駆ける外伝企画。 ドラマＣＤ『Todestag Verloren』に続く第二弾。 聖槍十三騎士団黒円卓第四位、ヴィルヘルム・エーレンブルグ。 大儀式魔術、黄金錬成を控え、日本に向かう直前の彼は、 訪れたインタビュアーに己の過去を語り始める。 それは１９４４年、ワルシャワの戦場で出会ったアルビノの少女との物語。"
-      },
-      "year": 2016,
-      "released": "2016-03-25",
-      "image": "https://t.vndb.org/cv/79/80379.jpg",
-      "lengthMinutes": 549,
-      "genres": [
-        "正田崇",
-        "LIGHT",
-        "全年龄"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 80.15084690553746,
-      "sources": {
-        "vndb": {
-          "score": 80.2,
-          "votes": 938,
-          "href": "https://vndb.org/v18685"
-        },
-        "bangumi": {
-          "score": 78,
-          "votes": 282,
-          "href": "https://bgm.tv/subject/156122"
-        },
-        "egs": {
-          "score": 81.93,
-          "votes": 210,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22875"
         }
       }
     },
@@ -5686,16 +5686,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 80.10937233134074,
+      "overallScore": 80.08994878361077,
       "sources": {
         "vndb": {
-          "score": 79.4,
+          "score": 79.3,
           "votes": 444,
           "href": "https://vndb.org/v38429"
         },
         "bangumi": {
           "score": 79,
-          "votes": 1409,
+          "votes": 1410,
           "href": "https://bgm.tv/subject/402650"
         },
         "egs": {
@@ -5765,16 +5765,16 @@
       "genres": [
         "みなとそふと",
         "真剑恋",
-        "搞笑"
+        "タカヒロ"
       ],
       "platforms": [
         "win"
       ],
-      "overallScore": 80.05652987326495,
+      "overallScore": 80.0564261998189,
       "sources": {
         "vndb": {
           "score": 80.4,
-          "votes": 2513,
+          "votes": 2512,
           "href": "https://vndb.org/v20598"
         },
         "bangumi": {
@@ -5862,16 +5862,16 @@
         "win",
         "web"
       ],
-      "overallScore": 79.9772605042017,
+      "overallScore": 79.9475617977528,
       "sources": {
         "vndb": {
-          "score": 79.1,
-          "votes": 2260,
+          "score": 79,
+          "votes": 2239,
           "href": "https://vndb.org/v2047"
         },
         "bangumi": {
           "score": 74,
-          "votes": 1916,
+          "votes": 1917,
           "href": "https://bgm.tv/subject/11168"
         },
         "egs": {
@@ -5896,7 +5896,7 @@
       "year": 2020,
       "released": "2020-09-18",
       "image": "https://t.vndb.org/cv/88/77788.jpg",
-      "lengthMinutes": 840,
+      "lengthMinutes": 855,
       "genres": [
         "BL",
         "くろさわ凛子",
@@ -5905,10 +5905,10 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.86324965132495,
+      "overallScore": 79.94093444909345,
       "sources": {
         "vndb": {
-          "score": 80.3,
+          "score": 80.4,
           "votes": 557,
           "href": "https://vndb.org/v23393"
         },
@@ -5996,11 +5996,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 79.83970163618864,
+      "overallScore": 79.75637681159421,
       "sources": {
         "vndb": {
-          "score": 84.8,
-          "votes": 334,
+          "score": 84.7,
+          "votes": 332,
           "href": "https://vndb.org/v13188"
         },
         "bangumi": {
@@ -6039,16 +6039,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.74175615212529,
+      "overallScore": 79.74145332588037,
       "sources": {
         "vndb": {
           "score": 79.3,
-          "votes": 813,
+          "votes": 815,
           "href": "https://vndb.org/v470"
         },
         "bangumi": {
           "score": 79,
-          "votes": 3045,
+          "votes": 3046,
           "href": "https://bgm.tv/subject/17436"
         },
         "egs": {
@@ -6137,7 +6137,7 @@
         "web",
         "mob"
       ],
-      "overallScore": 79.66438901697757,
+      "overallScore": 79.66452964592499,
       "sources": {
         "vndb": {
           "score": 78.9,
@@ -6146,7 +6146,7 @@
         },
         "bangumi": {
           "score": 80,
-          "votes": 1966,
+          "votes": 1967,
           "href": "https://bgm.tv/subject/1733"
         },
         "egs": {
@@ -6158,6 +6158,58 @@
     },
     {
       "rank": 133,
+      "id": "v70",
+      "titles": {
+        "en": "narcissu -SIDE 2nd-",
+        "zh": "水仙2",
+        "ja": "narcissu -SIDE 2nd-"
+      },
+      "descriptions": {
+        "en": "Narcissu: Side 2nd's plot revolves around Setsumi, the heroine from the original visual novel, and the people and circumstances that formed her into the character presented in the first game. She will share the limelight with new characters, including Himeko, Yuka and Chihiro. [From Wikipedia]",
+        "zh": "病院で日々を送っていたセツミ。 「7階」に入ることになった姫子。 1999年 夏、入院してから3年目になるセツミは、7階の患者の明るいお姉さん（姫子）と出会う。セツミは姫子と年の離れた友達となり、7階へ通うようになる。 そんな、セツミと姫子の夏が始まるのだった。 2ndはnarcissuの6年前、ヒロイン「セツミ」と彼女を取り囲む人たちとの過去を描いたアナザーストーリーとなる。"
+      },
+      "year": 2007,
+      "released": "2007-05-15",
+      "image": "https://t.vndb.org/cv/94/76394.jpg",
+      "lengthMinutes": 275,
+      "genres": [
+        "片岡とも",
+        "水仙",
+        "催泪"
+      ],
+      "platforms": [
+        "win",
+        "lin",
+        "mac",
+        "ios",
+        "and",
+        "nds",
+        "psp",
+        "vnd",
+        "web",
+        "mob"
+      ],
+      "overallScore": 79.62581530211385,
+      "sources": {
+        "vndb": {
+          "score": 75.6,
+          "votes": 2922,
+          "href": "https://vndb.org/v70"
+        },
+        "bangumi": {
+          "score": 82,
+          "votes": 3694,
+          "href": "https://bgm.tv/subject/1168"
+        },
+        "egs": {
+          "score": 81.76,
+          "votes": 935,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7334"
+        }
+      }
+    },
+    {
+      "rank": 134,
       "id": "v18160",
       "titles": {
         "en": "Collar x Malice",
@@ -6204,7 +6256,7 @@
       }
     },
     {
-      "rank": 134,
+      "rank": 135,
       "id": "v7853",
       "titles": {
         "en": "Monster Girl Quest - Part 2",
@@ -6232,7 +6284,7 @@
         "and",
         "swi"
       ],
-      "overallScore": 79.60996444655132,
+      "overallScore": 79.6088720379147,
       "sources": {
         "vndb": {
           "score": 80,
@@ -6241,65 +6293,13 @@
         },
         "bangumi": {
           "score": 75,
-          "votes": 399,
+          "votes": 400,
           "href": "https://bgm.tv/subject/88894"
         },
         "egs": {
           "score": 81.12,
           "votes": 208,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16018"
-        }
-      }
-    },
-    {
-      "rank": 135,
-      "id": "v70",
-      "titles": {
-        "en": "narcissu -SIDE 2nd-",
-        "zh": "水仙2",
-        "ja": "narcissu -SIDE 2nd-"
-      },
-      "descriptions": {
-        "en": "Narcissu: Side 2nd's plot revolves around Setsumi, the heroine from the original visual novel, and the people and circumstances that formed her into the character presented in the first game. She will share the limelight with new characters, including Himeko, Yuka and Chihiro. [From Wikipedia]",
-        "zh": "病院で日々を送っていたセツミ。 「7階」に入ることになった姫子。 1999年 夏、入院してから3年目になるセツミは、7階の患者の明るいお姉さん（姫子）と出会う。セツミは姫子と年の離れた友達となり、7階へ通うようになる。 そんな、セツミと姫子の夏が始まるのだった。 2ndはnarcissuの6年前、ヒロイン「セツミ」と彼女を取り囲む人たちとの過去を描いたアナザーストーリーとなる。"
-      },
-      "year": 2007,
-      "released": "2007-05-15",
-      "image": "https://t.vndb.org/cv/94/76394.jpg",
-      "lengthMinutes": 275,
-      "genres": [
-        "片岡とも",
-        "水仙",
-        "催泪"
-      ],
-      "platforms": [
-        "win",
-        "lin",
-        "mac",
-        "ios",
-        "and",
-        "nds",
-        "psp",
-        "vnd",
-        "web",
-        "mob"
-      ],
-      "overallScore": 79.59060452929066,
-      "sources": {
-        "vndb": {
-          "score": 75.5,
-          "votes": 2919,
-          "href": "https://vndb.org/v70"
-        },
-        "bangumi": {
-          "score": 82,
-          "votes": 3693,
-          "href": "https://bgm.tv/subject/1168"
-        },
-        "egs": {
-          "score": 81.76,
-          "votes": 935,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7334"
         }
       }
     },
@@ -6331,11 +6331,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.56204290867666,
+      "overallScore": 79.56206451612903,
       "sources": {
         "vndb": {
           "score": 79.6,
-          "votes": 5216,
+          "votes": 5219,
           "href": "https://vndb.org/v18872"
         },
         "bangumi": {
@@ -6364,7 +6364,7 @@
       },
       "year": 2014,
       "released": "2014-02-28",
-      "image": "https://t.vndb.org/cv/68/138468.jpg",
+      "image": "https://t.vndb.org/cv/93/149993.jpg",
       "lengthMinutes": 3261,
       "genres": [
         "LIGHT",
@@ -6467,7 +6467,7 @@
         "win",
         "lin"
       ],
-      "overallScore": 79.46949220311876,
+      "overallScore": 79.46810551558754,
       "sources": {
         "vndb": {
           "score": 82.8,
@@ -6476,7 +6476,7 @@
         },
         "bangumi": {
           "score": 76,
-          "votes": 1136,
+          "votes": 1137,
           "href": "https://bgm.tv/subject/417463"
         },
         "egs": {
@@ -6521,16 +6521,16 @@
         "web",
         "mob"
       ],
-      "overallScore": 79.44232244493936,
+      "overallScore": 79.44206717387272,
       "sources": {
         "vndb": {
           "score": 75.1,
-          "votes": 7270,
+          "votes": 7272,
           "href": "https://vndb.org/v10"
         },
         "bangumi": {
           "score": 84,
-          "votes": 6764,
+          "votes": 6765,
           "href": "https://bgm.tv/subject/1167"
         },
         "egs": {
@@ -6615,7 +6615,7 @@
         "ps4",
         "psv"
       ],
-      "overallScore": 79.38530115867087,
+      "overallScore": 79.38432892973387,
       "sources": {
         "vndb": {
           "score": 79.5,
@@ -6624,7 +6624,7 @@
         },
         "bangumi": {
           "score": 76,
-          "votes": 5422,
+          "votes": 5425,
           "href": "https://bgm.tv/subject/44123"
         },
         "egs": {
@@ -6659,11 +6659,11 @@
         "ios",
         "and"
       ],
-      "overallScore": 79.22557651991615,
+      "overallScore": 79.22569832402235,
       "sources": {
         "vndb": {
           "score": 79.4,
-          "votes": 1327,
+          "votes": 1328,
           "href": "https://vndb.org/v17915"
         },
         "bangumi": {
@@ -6725,51 +6725,6 @@
     },
     {
       "rank": 145,
-      "id": "v776",
-      "titles": {
-        "en": "Rui wa Tomo o Yobu",
-        "zh": "智以泪聚",
-        "ja": "るいは智を呼ぶ"
-      },
-      "descriptions": {
-        "en": "Wakutsu Tomo was brought up by his mother as a girl due to a small mark he has on his body. After his mother's death, he discovers via her will that she emphasizes Tomo continue to live as a female, and following this, Tomo starts to go through more troubles in his life. Tomo soon discovers that he is linked with five girls who are around his age as a second year high school student. These girls happen to have the same mark he has, and also have been going through hardships in their lives. Tomo and these five girls decide to form a pact to stay together and support each other to solve each of their problems and to bring peace to their lives. The title Rui wa Tomo o Yobu is also a Japanese proverb equivalent to the English proverb \"birds of a feather flock together\" when written with the kanji and kana 類は友を呼ぶ. [From Wikipedia]",
-        "zh": "“早上好，和久津小姐。我可以吻您吗？” “不行。” 这是三天前。平稳的清晨，与同学之间无伤大雅的日常。 “要上咯！听好，给我打起精神来！” “比起理想主义，我更信奉现实主义！” 这是三天后。从燃烧大厦的屋顶纵身跃下，身后是都市传说中黑色骑手的穷追不舍。 命运的降临，从来不容分说。它总是如此任性，对我们的处境不屑一顾。 皆元泪，无家可归。 花城花鸡，为夺回失去之物而来。 鸣泷心和，在寻找消失的未婚夫。 茅场茜子，正承受着父亲烂摊子的无妄之灾。 白鞘伊代，孑然一身。 以及—— 伪装优等生的和久津智，已是濒临绝境。 智的身上有一枚印记。那是一枚如同宿命、又如同烙印般的小小印记。 想必，它从很久以前，就预示着这多舛的命运。 自从收到亡母的来信，麻烦便如影随形，仿佛让她步入了雷区。 也像是宿命的安排，泪眼婆娑的智，遇见了其他的少女们。而在她们身上，都有着与智相同形状的印记。 为了对抗这荒诞不经、被诅咒的青春，六名既非同心、亦非一体的少女，结成了同盟。 “简而言之，这是同盟。是无法撕毁的契约，无法背叛的誓言，也是束缚彼此的制约。我们将交换口头的约定，拉钩，签署姓名，在血书上按下指印，用血墨在黑色羊皮纸上写下盟约。” “独自无法战斗，便联手。一根箭矢易折，五六根捆在一起便坚不可摧。这是利害一致，是互相利用。对彼此的缺点视而不见，借用对方的长处。为他人的失败善后，也分享自己赢得的战果。” “不是为了谁，而是为了自己。纯粹，为了自己。” “我们将成为一个‘狼群’。而狼群，正是为了互相守护而存在。” 这群棱角分明的少女们，梦想着终将到来的安稳岁月，正以全部身心在绝境中疾驰。不知不何时，她们之间结下了牢固的羁绊。 但是。 和久津智的心中，隐藏着一个连同伴都无法言说的秘密。 她，其实是个“男孩”—— 「おはようございます、和久津さま。キスしてよろしいですか？」 「だめ」 これが三日前。 平穏無事な朝、同級生とのたわいもない日常。 「いくわよ、いいわね、気合いを入れて！」 「物事は精神論より現実主義で！」 その三日後。 燃えるビルの屋上からダイブして、都市伝説の黒いライダーに追いかけられた。 運命はいつだって問答無用にやってくる。自分たちをお構いなしに自分勝手に巡っていく。 皆元るいは、家なし子だった。 花城花鶏は、奪われたものを取り返すためにやってきた。 鳴滝こよりは、消えた婚約者を探していた。 茅場茜子は、父の不始末のとばっちりを受けていた。 白鞘伊代は、ひとりぼっちだった。 そして。 猫かぶりの優等生、和久津智は断末魔だった。 智には痣がある。宿命のような運命のような、烙印めいた小さな痣だ。 その痣は、きっと昔から、ろくでもない先行きを予告していたのだろう。 死んだ母から手紙が届いて以来、地雷原に迷い込んだように引きも切らずトラブルが押しかける。 宿命のように運命のように、涙目の智が出会った少女たちの身体には、智と同じ形の痣があった。 言語道断な呪われた青春と対峙するために、一心でもなく同体でもない、六人の少女が同盟を結ぶ。 「つまり、これは同盟だ。破られない契約、裏切られない誓約、あるいは互いを縛る制約でもある。 僕たちは口約束をかわす、指切りをする、サインを交換し、血判状に徴を押して、黒い羊皮紙に血のインクでしたためる」 「一人で戦えないから力を合わせる。一本の矢が折れるなら五本六本と束ねてしまえばいい。 利害の一致だ。利用の関係だ。気に入らないところに目をつぶり、相手の秀でている部分の力を借りる。 誰かの失敗をフォローして、自分の勝ち得たものを分け与える」 「誰かのためじゃなく自分のために、自身のために」 「僕たちはひとつの〝群れ〟になる。群れはお互いを守るためのものなんだ」 いつか来る平穏無事な日々を夢見て、全身全霊で疾走するでこぼこだらけの少女たちは、"
-      },
-      "year": 2008,
-      "released": "2008-06-26",
-      "image": "https://t.vndb.org/cv/96/88196.jpg",
-      "lengthMinutes": 2359,
-      "genres": [
-        "伪娘",
-        "暁WORKS",
-        "女装"
-      ],
-      "platforms": [
-        "win",
-        "ps3",
-        "psv"
-      ],
-      "overallScore": 79.16186644545832,
-      "sources": {
-        "vndb": {
-          "score": 81.5,
-          "votes": 390,
-          "href": "https://vndb.org/v776"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 540,
-          "href": "https://bgm.tv/subject/10767"
-        },
-        "egs": {
-          "score": 79.86,
-          "votes": 1791,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10329"
-        }
-      }
-    },
-    {
-      "rank": 146,
       "id": "v4936",
       "titles": {
         "en": "Sona-Nyl of the Violet Shadows ~What Beautiful Memories~",
@@ -6794,11 +6749,11 @@
         "psp",
         "xb3"
       ],
-      "overallScore": 79.15068428184281,
+      "overallScore": 79.18138794854434,
       "sources": {
         "vndb": {
-          "score": 81.3,
-          "votes": 431,
+          "score": 81.4,
+          "votes": 432,
           "href": "https://vndb.org/v4936"
         },
         "bangumi": {
@@ -6810,6 +6765,51 @@
           "score": 79.33,
           "votes": 378,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14286"
+        }
+      }
+    },
+    {
+      "rank": 146,
+      "id": "v776",
+      "titles": {
+        "en": "Rui wa Tomo o Yobu",
+        "zh": "智以泪聚",
+        "ja": "るいは智を呼ぶ"
+      },
+      "descriptions": {
+        "en": "Wakutsu Tomo was brought up by his mother as a girl due to a small mark he has on his body. After his mother's death, he discovers via her will that she emphasizes Tomo continue to live as a female, and following this, Tomo starts to go through more troubles in his life. Tomo soon discovers that he is linked with five girls who are around his age as a second year high school student. These girls happen to have the same mark he has, and also have been going through hardships in their lives. Tomo and these five girls decide to form a pact to stay together and support each other to solve each of their problems and to bring peace to their lives. The title Rui wa Tomo o Yobu is also a Japanese proverb equivalent to the English proverb \"birds of a feather flock together\" when written with the kanji and kana 類は友を呼ぶ. [From Wikipedia]",
+        "zh": "“早上好，和久津小姐。我可以吻您吗？” “不行。” 这是三天前。平稳的清晨，与同学之间无伤大雅的日常。 “要上咯！听好，给我打起精神来！” “比起理想主义，我更信奉现实主义！” 这是三天后。从燃烧大厦的屋顶纵身跃下，身后是都市传说中黑色骑手的穷追不舍。 命运的降临，从来不容分说。它总是如此任性，对我们的处境不屑一顾。 皆元泪，无家可归。 花城花鸡，为夺回失去之物而来。 鸣泷心和，在寻找消失的未婚夫。 茅场茜子，正承受着父亲烂摊子的无妄之灾。 白鞘伊代，孑然一身。 以及—— 伪装优等生的和久津智，已是濒临绝境。 智的身上有一枚印记。那是一枚如同宿命、又如同烙印般的小小印记。 想必，它从很久以前，就预示着这多舛的命运。 自从收到亡母的来信，麻烦便如影随形，仿佛让她步入了雷区。 也像是宿命的安排，泪眼婆娑的智，遇见了其他的少女们。而在她们身上，都有着与智相同形状的印记。 为了对抗这荒诞不经、被诅咒的青春，六名既非同心、亦非一体的少女，结成了同盟。 “简而言之，这是同盟。是无法撕毁的契约，无法背叛的誓言，也是束缚彼此的制约。我们将交换口头的约定，拉钩，签署姓名，在血书上按下指印，用血墨在黑色羊皮纸上写下盟约。” “独自无法战斗，便联手。一根箭矢易折，五六根捆在一起便坚不可摧。这是利害一致，是互相利用。对彼此的缺点视而不见，借用对方的长处。为他人的失败善后，也分享自己赢得的战果。” “不是为了谁，而是为了自己。纯粹，为了自己。” “我们将成为一个‘狼群’。而狼群，正是为了互相守护而存在。” 这群棱角分明的少女们，梦想着终将到来的安稳岁月，正以全部身心在绝境中疾驰。不知不何时，她们之间结下了牢固的羁绊。 但是。 和久津智的心中，隐藏着一个连同伴都无法言说的秘密。 她，其实是个“男孩”—— 「おはようございます、和久津さま。キスしてよろしいですか？」 「だめ」 これが三日前。 平穏無事な朝、同級生とのたわいもない日常。 「いくわよ、いいわね、気合いを入れて！」 「物事は精神論より現実主義で！」 その三日後。 燃えるビルの屋上からダイブして、都市伝説の黒いライダーに追いかけられた。 運命はいつだって問答無用にやってくる。自分たちをお構いなしに自分勝手に巡っていく。 皆元るいは、家なし子だった。 花城花鶏は、奪われたものを取り返すためにやってきた。 鳴滝こよりは、消えた婚約者を探していた。 茅場茜子は、父の不始末のとばっちりを受けていた。 白鞘伊代は、ひとりぼっちだった。 そして。 猫かぶりの優等生、和久津智は断末魔だった。 智には痣がある。宿命のような運命のような、烙印めいた小さな痣だ。 その痣は、きっと昔から、ろくでもない先行きを予告していたのだろう。 死んだ母から手紙が届いて以来、地雷原に迷い込んだように引きも切らずトラブルが押しかける。 宿命のように運命のように、涙目の智が出会った少女たちの身体には、智と同じ形の痣があった。 言語道断な呪われた青春と対峙するために、一心でもなく同体でもない、六人の少女が同盟を結ぶ。 「つまり、これは同盟だ。破られない契約、裏切られない誓約、あるいは互いを縛る制約でもある。 僕たちは口約束をかわす、指切りをする、サインを交換し、血判状に徴を押して、黒い羊皮紙に血のインクでしたためる」 「一人で戦えないから力を合わせる。一本の矢が折れるなら五本六本と束ねてしまえばいい。 利害の一致だ。利用の関係だ。気に入らないところに目をつぶり、相手の秀でている部分の力を借りる。 誰かの失敗をフォローして、自分の勝ち得たものを分け与える」 「誰かのためじゃなく自分のために、自身のために」 「僕たちはひとつの〝群れ〟になる。群れはお互いを守るためのものなんだ」 いつか来る平穏無事な日々を夢見て、全身全霊で疾走するでこぼこだらけの少女たちは、"
+      },
+      "year": 2008,
+      "released": "2008-06-26",
+      "image": "https://t.vndb.org/cv/96/88196.jpg",
+      "lengthMinutes": 2359,
+      "genres": [
+        "伪娘",
+        "暁WORKS",
+        "女装"
+      ],
+      "platforms": [
+        "win",
+        "ps3",
+        "psv"
+      ],
+      "overallScore": 79.16043953006219,
+      "sources": {
+        "vndb": {
+          "score": 81.5,
+          "votes": 390,
+          "href": "https://vndb.org/v776"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 541,
+          "href": "https://bgm.tv/subject/10767"
+        },
+        "egs": {
+          "score": 79.86,
+          "votes": 1791,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=10329"
         }
       }
     },
@@ -6837,11 +6837,11 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 79.07328384279477,
+      "overallScore": 79.07313471955268,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 2224,
+          "votes": 2223,
           "href": "https://vndb.org/v20599"
         },
         "bangumi": {
@@ -6884,16 +6884,16 @@
         "psv",
         "swi"
       ],
-      "overallScore": 79.04883927914675,
+      "overallScore": 79.04853077432163,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 1925,
+          "votes": 1926,
           "href": "https://vndb.org/v29443"
         },
         "bangumi": {
           "score": 75,
-          "votes": 3302,
+          "votes": 3303,
           "href": "https://bgm.tv/subject/317675"
         },
         "egs": {
@@ -6931,11 +6931,11 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 79.01449143352852,
+      "overallScore": 78.99789976133653,
       "sources": {
         "vndb": {
-          "score": 78.6,
-          "votes": 775,
+          "score": 78.5,
+          "votes": 773,
           "href": "https://vndb.org/v10557"
         },
         "bangumi": {
@@ -6977,11 +6977,11 @@
         "dvd",
         "psv"
       ],
-      "overallScore": 78.96922668769942,
+      "overallScore": 78.96940316163028,
       "sources": {
         "vndb": {
           "score": 80.2,
-          "votes": 8146,
+          "votes": 8148,
           "href": "https://vndb.org/v810"
         },
         "bangumi": {
@@ -7030,11 +7030,11 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 78.94379788639365,
+      "overallScore": 78.94343027098479,
       "sources": {
         "vndb": {
           "score": 79.5,
-          "votes": 1408,
+          "votes": 1407,
           "href": "https://vndb.org/v1715"
         },
         "bangumi": {
@@ -7078,7 +7078,7 @@
         "psv",
         "swi"
       ],
-      "overallScore": 78.7904462911665,
+      "overallScore": 78.7899548625359,
       "sources": {
         "vndb": {
           "score": 80,
@@ -7087,7 +7087,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 3273,
+          "votes": 3274,
           "href": "https://bgm.tv/subject/19002"
         },
         "egs": {
@@ -7127,11 +7127,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 78.78085959885387,
+      "overallScore": 78.78173228346456,
       "sources": {
         "vndb": {
           "score": 80,
-          "votes": 486,
+          "votes": 487,
           "href": "https://vndb.org/v5127"
         },
         "bangumi": {
@@ -7178,11 +7178,11 @@
         "swi",
         "web"
       ],
-      "overallScore": 78.68142520398912,
+      "overallScore": 78.68145591091543,
       "sources": {
         "vndb": {
           "score": 78.8,
-          "votes": 18914,
+          "votes": 18919,
           "href": "https://vndb.org/v945"
         },
         "bangumi": {
@@ -7222,7 +7222,7 @@
         "win",
         "ps2"
       ],
-      "overallScore": 78.61792097404089,
+      "overallScore": 78.61901492537314,
       "sources": {
         "vndb": {
           "score": 76.1,
@@ -7231,7 +7231,7 @@
         },
         "bangumi": {
           "score": 81,
-          "votes": 1076,
+          "votes": 1077,
           "href": "https://bgm.tv/subject/1079"
         },
         "egs": {
@@ -7267,16 +7267,16 @@
         "ps2",
         "vnd"
       ],
-      "overallScore": 78.59720199244246,
+      "overallScore": 78.59797561813187,
       "sources": {
         "vndb": {
           "score": 80.7,
-          "votes": 2936,
+          "votes": 2937,
           "href": "https://vndb.org/v88"
         },
         "bangumi": {
           "score": 81,
-          "votes": 507,
+          "votes": 508,
           "href": "https://bgm.tv/subject/4219"
         },
         "egs": {
@@ -7399,7 +7399,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 78.46822260569456,
+      "overallScore": 78.46702604795584,
       "sources": {
         "vndb": {
           "score": 79.2,
@@ -7408,7 +7408,7 @@
         },
         "bangumi": {
           "score": 75,
-          "votes": 1057,
+          "votes": 1058,
           "href": "https://bgm.tv/subject/115976"
         },
         "egs": {
@@ -7433,7 +7433,7 @@
       "year": 2012,
       "released": "2012-12-20",
       "image": "https://t.vndb.org/cv/75/76275.jpg",
-      "lengthMinutes": 243,
+      "lengthMinutes": 246,
       "genres": [
         "leaf",
         "丸戸史明",
@@ -7444,16 +7444,16 @@
         "ps3",
         "psv"
       ],
-      "overallScore": 78.3366843220339,
+      "overallScore": 78.37347810734464,
       "sources": {
         "vndb": {
-          "score": 80.8,
-          "votes": 1101,
+          "score": 80.9,
+          "votes": 1100,
           "href": "https://vndb.org/v16493"
         },
         "bangumi": {
           "score": 75,
-          "votes": 1542,
+          "votes": 1543,
           "href": "https://bgm.tv/subject/122158"
         },
         "egs": {
@@ -7465,54 +7465,94 @@
     },
     {
       "rank": 161,
-      "id": "v8508",
+      "id": "v14759",
       "titles": {
-        "en": "Kindred Spirits on the Roof",
-        "zh": "屋上的百合灵",
-        "ja": "屋上の百合霊さん"
+        "en": "Ayakashi Gohan",
+        "zh": "妖怪米饭",
+        "ja": "あやかしごはん"
       },
       "descriptions": {
-        "en": "Kokonotsuboshi Girls' Academy of Commerce, a school built on the site of an old castle, nicknamed \"Shirojo.\" One day, the timid Toomi Yuna, who had been living a quiet life at this school, suddenly met two ghosts on the roof during lunch: Enoki Sachi, who died in an accident before the war, and Nagatani Megumi, who died of illness 30 years ago. The two \"kindred spirits\" died with unrequited feelings in their hearts, met, and fell in love. They ardently wish to experience their \"first time\" together before their eternal rest. ...But they don't know how. The two who are bound to the site of the school enlist Yuna to help them create more \"yuri\" couples at the school so that they can glean some sexual insight from observing them, and to assist the girls struggling with their hidden feelings. [From MangaGamer]",
-        "zh": "―― 让我们把这里变成百合乌托邦吧 ―― 在城堡遗址上建立的、被亲切地称为“白城”的商科九星女子学园。 由于某些事情的契机，过着安静校园生活的无常少女·远见结奈，在午休时分于屋顶上遇到了两位幽灵。 一位是战前因事故死亡的榎木幸，另一位是三十年前因病去世的永谷惠。 两位怀有百合之情死去，并在幽灵的状态下相遇并成为恋人的百合幽灵。 她们切实的愿望是，“没有遗憾的美好初体验”。 ……然而，她们不知道该如何实现这一愿望。 因为是地缚灵，无法离开学园的两位百合幽灵，她们向结奈提出了一个请求—— 帮助她们在学园内增加更多的百合情侣，以此获得性知识和解答她们隐藏的恋爱情感……。"
+        "en": "Once upon a time, a long time ago… It is not. In the corner of a certain village where ayakashi and humans coexist, there is a shop that serves meals for ayakashi. The name of this eatery is “Ponpokorin”. In that store, both ayakashi and humans visit it seeking to have a delicious meal. The shop owner is a youko (a mythological fox spirit) taking on a human form. “Everybody can be happy if they can have a delicious meal.” That was the youko’s creed. The youko and its soon-to-be 7-year-old son continue to cook delicious meals to this very day. One day, as the hot summer ended and the harvest of autumn approached, a lone girl enters the youko’s store. From that moment onwards, the story begins. The beginning of a heart-warming story involving ayakashi, humans and delicious meals, starts here. [Translation of the official website's story summary.]",
+        "zh": "むかし、むかし……ではないけれど、 あやかしと人間が共存するとある村の片隅で、 あやかしにごはんを出すお店があったとさ。 お店の名前は、ごはん処“ぽんぽこりん”。 そのお店には、あやかしや人間がおいしいごはんをもとめてやってくる。 そのお店を営むのは、人間に化けた妖狐さん。 “おいしいごはんを食べればみんな幸せ”が信条の妖狐さんは7歳になる息子と一緒に、今日も今日とて、おいしいごはんを作り続けている。 暑い夏が終り、実りの秋を迎えようとしていたある日、 妖狐さんのお店に1人の女の子がやってくる。 そこからこの物語は始まる。 あやかしと人間とおいしいごはんが登場する、 心がほっこりするお話のはじまり、はじまり。"
       },
-      "year": 2012,
-      "released": "2012-03-30",
-      "image": "https://t.vndb.org/cv/34/79034.jpg",
-      "lengthMinutes": 1748,
+      "year": 2014,
+      "released": "2014-08-29",
+      "image": "https://t.vndb.org/cv/40/109140.jpg",
+      "lengthMinutes": 2222,
       "genres": [
-        "百合",
-        "Liar-soft",
-        "Liarsoft"
+        "乙女向",
+        "honeybee",
+        "乙女ゲーム"
       ],
       "platforms": [
         "win",
-        "lin",
-        "mac",
-        "and",
-        "swi",
-        "web"
+        "psv",
+        "swi"
       ],
-      "overallScore": 78.27135284810127,
+      "overallScore": 78.3132974316487,
       "sources": {
         "vndb": {
-          "score": 79.3,
-          "votes": 1579,
-          "href": "https://vndb.org/v8508"
+          "score": 80.6,
+          "votes": 465,
+          "href": "https://vndb.org/v14759"
         },
         "bangumi": {
-          "score": 74,
-          "votes": 445,
-          "href": "https://bgm.tv/subject/27499"
+          "score": 72,
+          "votes": 122,
+          "href": "https://bgm.tv/subject/102176"
         },
         "egs": {
-          "score": 78.82,
-          "votes": 336,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16334"
+          "score": 60.55,
+          "votes": 11,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=21201"
         }
       }
     },
     {
       "rank": 162,
+      "id": "v38511",
+      "titles": {
+        "en": "Motto! Haramase! Honoo no Oppai Isekai Oppai Maid Gakuen!",
+        "zh": "吹弹！丰盈！波涛汹涌！异世界女仆学园！",
+        "ja": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！"
+      },
+      "descriptions": {
+        "en": "The protagonist loves boobs and maids above all else. He visits a maid café everyday where his childhood friend, Mei, works and dreams about one day becoming a real master while playing a maid themed social game. Suddenly one day, the screen on his phone starts shining. Before they knew it, he, Mei and Mei's mother, Maasa, were transported to another world. They arrived at a bathhouse of a maid academy, where various races learn to become good maids! They encounter nine maids that shake their nice, plump breasts. Soon after, the chairwoman of the maid academy told him that the nine maids he had met at the bathhouse had been cursed by a certain curse and could not serve their masters. They are known as the \"Damned Maids\". However, the curse of this world does not apply to the protagonist, a visitor from another world, and it turns out that the cursed maids are people who can serve him. The protagonist is begged by the chairwoman to become the master of those girls. To become the master of maids at the maid academy in Fifrecia, the country of maids....this request did not need much thinking to answer. \"I'LL DO IT!!\" Thus, the protagonist finally became the master he has longed to be. For the cursed maids, as well, the appearance of a master to serve was a long-cherished accomplishment. The maids compete with each other to serve the protagonist with their erotic services. The mothers of the maids also provide support for their daughters, seducing the protagonist with the services of their voluptuous bodies. In addition, when the protagonist arrived in another world, he had acq",
+        "zh": "おっぱいとメイドが何より好きな主人公。 いつか本当のご主人様になる日を夢見て、幼馴染みの萌依がバイトしているメイド喫茶で 日課のメイドソシャゲの『ご主人様と一緒にナマ着替えご奉仕ガチャ』をプレイしていた。 すると突然スマホの画面が眩いほどに輝き出し、驚く主人公と萌依。 「おお！？ ついにガチャで神引きしたあ！」 しかしそれは神引きではなく、なんと萌依と母親の真亜紗と共に異世界に転移してしまったのだった。 そこは様々な種族が良きメイドになる為に学ぶメイド学園の大浴場！ たわわに実ったおっぱいを揺らすメイド達に歓迎され…る事はなく、不審者として連行される主人公。 そしてメイド学園の理事長から、浴場で出会った9人のメイド達がとある呪いによってご主人様に仕える事の出来ない、 『呪われしメイドたち』であることを知る。 しかし異世界からの訪問者である主人公にこの世界の呪いは通用せず、 呪われしメイドたちが唯一仕える事の出来るご主人様である事が判明する。 どうかあの子達のご主人様になって欲しい、と理事長に懇願される主人公。 このメイドの国・フィフレシアのメイド学園で、自分だけのメイドたちのご主人様になる……答えは考えるまでもなかった。 「やりましょう！！」 かくして、ついに念願のご主人様となった主人公。 呪われしメイドたちにとっても、仕えるべきご主人様が現れたことは悲願の達成だった。 競い合うようにエロいご奉仕で主人公に尽くしていくメイドたち。 更にはメイドたちの母親も娘の援護射撃とばかりに、豊満な身体を張ったご奉仕で主人公を誘惑していく。 そのうえ主人公は異世界に来た際、イレギュラーなスキルである『ドスケベご奉仕スキル』を会得していた。 このスキルによりメイドたちの真心と下心にブーストを掛け、親子ともどもドスケベご奉仕で主人公に尽くさせていく。 そうして目指すはこのフィフレシアで最も栄誉ある大会、『MAID－1グランプリ』の優勝。 呪われしメイドと忌みられていた彼女達が、異世界から現れたご主人様を得て、 後にグランプリで大波乱を巻き起こすとは誰が予想しただろうか。 萌依も加えた10人のメイドたち（＋その母親たち）を率いた主人公の性戦が、いま幕を開ける！ 「俺のおっぱいメイドたちを、最高の真心と下心を持ったドスケベメイドに育て上げるぞっ！」"
+      },
+      "year": 2022,
+      "released": "2022-12-23",
+      "image": "https://t.vndb.org/cv/77/79677.jpg",
+      "lengthMinutes": 1688,
+      "genres": [
+        "拔作",
+        "炎孕",
+        "动态CG"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 78.2708063021316,
+      "sources": {
+        "vndb": {
+          "score": 83.3,
+          "votes": 406,
+          "href": "https://vndb.org/v38511"
+        },
+        "bangumi": {
+          "score": 73,
+          "votes": 478,
+          "href": "https://bgm.tv/subject/403275"
+        },
+        "egs": {
+          "score": 80.72,
+          "votes": 130,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=33322"
+        }
+      }
+    },
+    {
+      "rank": 163,
       "id": "v17843",
       "titles": {
         "en": "Amakano ~Second Season~",
@@ -7559,90 +7599,50 @@
       }
     },
     {
-      "rank": 163,
-      "id": "v38511",
-      "titles": {
-        "en": "Motto! Haramase! Honoo no Oppai Isekai Oppai Maid Gakuen!",
-        "zh": "吹弹！丰盈！波涛汹涌！异世界女仆学园！",
-        "ja": "もっと！孕ませ！炎のおっぱい異世界おっぱいメイド学園！"
-      },
-      "descriptions": {
-        "en": "The protagonist loves boobs and maids above all else. He visits a maid café everyday where his childhood friend, Mei, works and dreams about one day becoming a real master while playing a maid themed social game. Suddenly one day, the screen on his phone starts shining. Before they knew it, he, Mei and Mei's mother, Maasa, were transported to another world. They arrived at a bathhouse of a maid academy, where various races learn to become good maids! They encounter nine maids that shake their nice, plump breasts. Soon after, the chairwoman of the maid academy told him that the nine maids he had met at the bathhouse had been cursed by a certain curse and could not serve their masters. They are known as the \"Damned Maids\". However, the curse of this world does not apply to the protagonist, a visitor from another world, and it turns out that the cursed maids are people who can serve him. The protagonist is begged by the chairwoman to become the master of those girls. To become the master of maids at the maid academy in Fifrecia, the country of maids....this request did not need much thinking to answer. \"I'LL DO IT!!\" Thus, the protagonist finally became the master he has longed to be. For the cursed maids, as well, the appearance of a master to serve was a long-cherished accomplishment. The maids compete with each other to serve the protagonist with their erotic services. The mothers of the maids also provide support for their daughters, seducing the protagonist with the services of their voluptuous bodies. In addition, when the protagonist arrived in another world, he had acq",
-        "zh": "おっぱいとメイドが何より好きな主人公。 いつか本当のご主人様になる日を夢見て、幼馴染みの萌依がバイトしているメイド喫茶で 日課のメイドソシャゲの『ご主人様と一緒にナマ着替えご奉仕ガチャ』をプレイしていた。 すると突然スマホの画面が眩いほどに輝き出し、驚く主人公と萌依。 「おお！？ ついにガチャで神引きしたあ！」 しかしそれは神引きではなく、なんと萌依と母親の真亜紗と共に異世界に転移してしまったのだった。 そこは様々な種族が良きメイドになる為に学ぶメイド学園の大浴場！ たわわに実ったおっぱいを揺らすメイド達に歓迎され…る事はなく、不審者として連行される主人公。 そしてメイド学園の理事長から、浴場で出会った9人のメイド達がとある呪いによってご主人様に仕える事の出来ない、 『呪われしメイドたち』であることを知る。 しかし異世界からの訪問者である主人公にこの世界の呪いは通用せず、 呪われしメイドたちが唯一仕える事の出来るご主人様である事が判明する。 どうかあの子達のご主人様になって欲しい、と理事長に懇願される主人公。 このメイドの国・フィフレシアのメイド学園で、自分だけのメイドたちのご主人様になる……答えは考えるまでもなかった。 「やりましょう！！」 かくして、ついに念願のご主人様となった主人公。 呪われしメイドたちにとっても、仕えるべきご主人様が現れたことは悲願の達成だった。 競い合うようにエロいご奉仕で主人公に尽くしていくメイドたち。 更にはメイドたちの母親も娘の援護射撃とばかりに、豊満な身体を張ったご奉仕で主人公を誘惑していく。 そのうえ主人公は異世界に来た際、イレギュラーなスキルである『ドスケベご奉仕スキル』を会得していた。 このスキルによりメイドたちの真心と下心にブーストを掛け、親子ともどもドスケベご奉仕で主人公に尽くさせていく。 そうして目指すはこのフィフレシアで最も栄誉ある大会、『MAID－1グランプリ』の優勝。 呪われしメイドと忌みられていた彼女達が、異世界から現れたご主人様を得て、 後にグランプリで大波乱を巻き起こすとは誰が予想しただろうか。 萌依も加えた10人のメイドたち（＋その母親たち）を率いた主人公の性戦が、いま幕を開ける！ 「俺のおっぱいメイドたちを、最高の真心と下心を持ったドスケベメイドに育て上げるぞっ！」"
-      },
-      "year": 2022,
-      "released": "2022-12-23",
-      "image": "https://t.vndb.org/cv/77/79677.jpg",
-      "lengthMinutes": 1688,
-      "genres": [
-        "拔作",
-        "炎孕",
-        "动态CG"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 78.23777777777777,
-      "sources": {
-        "vndb": {
-          "score": 83.2,
-          "votes": 407,
-          "href": "https://vndb.org/v38511"
-        },
-        "bangumi": {
-          "score": 73,
-          "votes": 478,
-          "href": "https://bgm.tv/subject/403275"
-        },
-        "egs": {
-          "score": 80.72,
-          "votes": 130,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=33322"
-        }
-      }
-    },
-    {
       "rank": 164,
-      "id": "v14759",
+      "id": "v8508",
       "titles": {
-        "en": "Ayakashi Gohan",
-        "zh": "妖怪米饭",
-        "ja": "あやかしごはん"
+        "en": "Kindred Spirits on the Roof",
+        "zh": "屋上的百合灵",
+        "ja": "屋上の百合霊さん"
       },
       "descriptions": {
-        "en": "Once upon a time, a long time ago… It is not. In the corner of a certain village where ayakashi and humans coexist, there is a shop that serves meals for ayakashi. The name of this eatery is “Ponpokorin”. In that store, both ayakashi and humans visit it seeking to have a delicious meal. The shop owner is a youko (a mythological fox spirit) taking on a human form. “Everybody can be happy if they can have a delicious meal.” That was the youko’s creed. The youko and its soon-to-be 7-year-old son continue to cook delicious meals to this very day. One day, as the hot summer ended and the harvest of autumn approached, a lone girl enters the youko’s store. From that moment onwards, the story begins. The beginning of a heart-warming story involving ayakashi, humans and delicious meals, starts here. [Translation of the official website's story summary.]",
-        "zh": "むかし、むかし……ではないけれど、 あやかしと人間が共存するとある村の片隅で、 あやかしにごはんを出すお店があったとさ。 お店の名前は、ごはん処“ぽんぽこりん”。 そのお店には、あやかしや人間がおいしいごはんをもとめてやってくる。 そのお店を営むのは、人間に化けた妖狐さん。 “おいしいごはんを食べればみんな幸せ”が信条の妖狐さんは7歳になる息子と一緒に、今日も今日とて、おいしいごはんを作り続けている。 暑い夏が終り、実りの秋を迎えようとしていたある日、 妖狐さんのお店に1人の女の子がやってくる。 そこからこの物語は始まる。 あやかしと人間とおいしいごはんが登場する、 心がほっこりするお話のはじまり、はじまり。"
+        "en": "Kokonotsuboshi Girls' Academy of Commerce, a school built on the site of an old castle, nicknamed \"Shirojo.\" One day, the timid Toomi Yuna, who had been living a quiet life at this school, suddenly met two ghosts on the roof during lunch: Enoki Sachi, who died in an accident before the war, and Nagatani Megumi, who died of illness 30 years ago. The two \"kindred spirits\" died with unrequited feelings in their hearts, met, and fell in love. They ardently wish to experience their \"first time\" together before their eternal rest. ...But they don't know how. The two who are bound to the site of the school enlist Yuna to help them create more \"yuri\" couples at the school so that they can glean some sexual insight from observing them, and to assist the girls struggling with their hidden feelings. [From MangaGamer]",
+        "zh": "―― 让我们把这里变成百合乌托邦吧 ―― 在城堡遗址上建立的、被亲切地称为“白城”的商科九星女子学园。 由于某些事情的契机，过着安静校园生活的无常少女·远见结奈，在午休时分于屋顶上遇到了两位幽灵。 一位是战前因事故死亡的榎木幸，另一位是三十年前因病去世的永谷惠。 两位怀有百合之情死去，并在幽灵的状态下相遇并成为恋人的百合幽灵。 她们切实的愿望是，“没有遗憾的美好初体验”。 ……然而，她们不知道该如何实现这一愿望。 因为是地缚灵，无法离开学园的两位百合幽灵，她们向结奈提出了一个请求—— 帮助她们在学园内增加更多的百合情侣，以此获得性知识和解答她们隐藏的恋爱情感……。"
       },
-      "year": 2014,
-      "released": "2014-08-29",
-      "image": "https://t.vndb.org/cv/40/109140.jpg",
-      "lengthMinutes": 2222,
+      "year": 2012,
+      "released": "2012-03-30",
+      "image": "https://t.vndb.org/cv/34/79034.jpg",
+      "lengthMinutes": 1748,
       "genres": [
-        "乙女向",
-        "honeybee",
-        "乙女ゲーム"
+        "百合",
+        "Liar-soft",
+        "Liarsoft"
       ],
       "platforms": [
         "win",
-        "psv",
-        "swi"
+        "lin",
+        "mac",
+        "and",
+        "swi",
+        "web"
       ],
-      "overallScore": 78.16290322580645,
+      "overallScore": 78.2088924050633,
       "sources": {
         "vndb": {
-          "score": 80.4,
-          "votes": 466,
-          "href": "https://vndb.org/v14759"
+          "score": 79.2,
+          "votes": 1579,
+          "href": "https://vndb.org/v8508"
         },
         "bangumi": {
-          "score": 72,
-          "votes": 122,
-          "href": "https://bgm.tv/subject/102176"
+          "score": 74,
+          "votes": 445,
+          "href": "https://bgm.tv/subject/27499"
         },
         "egs": {
-          "score": 60.55,
-          "votes": 11,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=21201"
+          "score": 78.82,
+          "votes": 336,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16334"
         }
       }
     },
@@ -7672,11 +7672,11 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 78.12965371770083,
+      "overallScore": 78.13007029876977,
       "sources": {
         "vndb": {
           "score": 80.5,
-          "votes": 1992,
+          "votes": 1993,
           "href": "https://vndb.org/v24717"
         },
         "bangumi": {
@@ -7716,7 +7716,7 @@
         "win",
         "dvd"
       ],
-      "overallScore": 78.10870022883294,
+      "overallScore": 78.10219935985369,
       "sources": {
         "vndb": {
           "score": 84.3,
@@ -7725,7 +7725,7 @@
         },
         "bangumi": {
           "score": 71,
-          "votes": 414,
+          "votes": 415,
           "href": "https://bgm.tv/subject/310158"
         },
         "egs": {
@@ -7803,11 +7803,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 77.95081818181819,
+      "overallScore": 77.95388342165026,
       "sources": {
         "vndb": {
           "score": 82,
-          "votes": 714,
+          "votes": 715,
           "href": "https://vndb.org/v4463"
         },
         "bangumi": {
@@ -7837,7 +7837,7 @@
       "year": 2025,
       "released": "2025-11-11",
       "image": "https://t.vndb.org/cv/81/119181.jpg",
-      "lengthMinutes": 388,
+      "lengthMinutes": 387,
       "genres": [
         "电波",
         "苏联",
@@ -7854,16 +7854,16 @@
         "swi",
         "web"
       ],
-      "overallScore": 77.86972759979442,
+      "overallScore": 77.87240731248932,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 1436,
+          "votes": 1442,
           "href": "https://vndb.org/v58641"
         },
         "bangumi": {
           "score": 76,
-          "votes": 1445,
+          "votes": 1447,
           "href": "https://bgm.tv/subject/604105"
         },
         "egs": {
@@ -7918,49 +7918,6 @@
     },
     {
       "rank": 171,
-      "id": "v27519",
-      "titles": {
-        "en": "Dohna Dohna ~ Let's Do Bad Things Together",
-        "zh": "多娜多娜 一起干坏事吧",
-        "ja": "ドーナドーナ いっしょにわるいことをしよう"
-      },
-      "descriptions": {
-        "en": "Asougi City, on the Seto Inland Sea, is dominated by the corporation whose name it now shares. The Asougi Group ordains every aspect of the citizens’ lives, but as those everyday lives are peaceful, few people object or question it at all. Only one thing disturbs the city’s harmonic order: the activities of the “Anti-Aso” hunting clans, who snatch people off the streets by force and then hustle their bodies on those same streets to customers. The Anti-Aso struggle, the suits plot their removal, and all the while the impending Founder’s Birthday Ceremony accelerates tensions everywhere. And the balance in the city begins to shift, grinding people to dust in its motion… [From Shiravune]",
-        "zh": "瀬戸内海に面した企業城下町『亜総義市』—— ここに住む市民らは一企業にすべてを制御される生活を送っているが、不満も疑問も抱く事はなく、与えられる平和を享受していた。 しかしこの高潔な街にも『抗亜』——そう呼ばれる不穏分子は存在し、武器を手にヒトやモノを奪う『ヒトカリ』、身体で資金を稼がせる『ハルウリ』など、秩序を否定する行為を繰り返していた。 勢いを増す抗亜、存在抹消を図る企業、 やがて来る『生誕祭』。 全てを喰らいながら、街は大きく動き始める——"
-      },
-      "year": 2020,
-      "released": "2020-11-27",
-      "image": "https://t.vndb.org/cv/82/95782.jpg",
-      "lengthMinutes": 2700,
-      "genres": [
-        "alicesoft",
-        "魚介",
-        "赛博朋克"
-      ],
-      "platforms": [
-        "win"
-      ],
-      "overallScore": 77.76881604160964,
-      "sources": {
-        "vndb": {
-          "score": 79.3,
-          "votes": 2645,
-          "href": "https://vndb.org/v27519"
-        },
-        "bangumi": {
-          "score": 74,
-          "votes": 3308,
-          "href": "https://bgm.tv/subject/297734"
-        },
-        "egs": {
-          "score": 83.99,
-          "votes": 902,
-          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29109"
-        }
-      }
-    },
-    {
-      "rank": 172,
       "id": "v7738",
       "titles": {
         "en": "YOU and ME and HER: A Love Story",
@@ -7987,22 +7944,65 @@
         "and",
         "swi"
       ],
-      "overallScore": 77.76502021751256,
+      "overallScore": 77.76455762392806,
       "sources": {
         "vndb": {
           "score": 79.2,
-          "votes": 8720,
+          "votes": 8718,
           "href": "https://vndb.org/v7738"
         },
         "bangumi": {
           "score": 74,
-          "votes": 3929,
+          "votes": 3930,
           "href": "https://bgm.tv/subject/59842"
         },
         "egs": {
           "score": 79.11,
           "votes": 1130,
           "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=15929"
+        }
+      }
+    },
+    {
+      "rank": 172,
+      "id": "v27519",
+      "titles": {
+        "en": "Dohna Dohna ~ Let's Do Bad Things Together",
+        "zh": "多娜多娜 一起干坏事吧",
+        "ja": "ドーナドーナ いっしょにわるいことをしよう"
+      },
+      "descriptions": {
+        "en": "Asougi City, on the Seto Inland Sea, is dominated by the corporation whose name it now shares. The Asougi Group ordains every aspect of the citizens’ lives, but as those everyday lives are peaceful, few people object or question it at all. Only one thing disturbs the city’s harmonic order: the activities of the “Anti-Aso” hunting clans, who snatch people off the streets by force and then hustle their bodies on those same streets to customers. The Anti-Aso struggle, the suits plot their removal, and all the while the impending Founder’s Birthday Ceremony accelerates tensions everywhere. And the balance in the city begins to shift, grinding people to dust in its motion… [From Shiravune]",
+        "zh": "瀬戸内海に面した企業城下町『亜総義市』—— ここに住む市民らは一企業にすべてを制御される生活を送っているが、不満も疑問も抱く事はなく、与えられる平和を享受していた。 しかしこの高潔な街にも『抗亜』——そう呼ばれる不穏分子は存在し、武器を手にヒトやモノを奪う『ヒトカリ』、身体で資金を稼がせる『ハルウリ』など、秩序を否定する行為を繰り返していた。 勢いを増す抗亜、存在抹消を図る企業、 やがて来る『生誕祭』。 全てを喰らいながら、街は大きく動き始める——"
+      },
+      "year": 2020,
+      "released": "2020-11-27",
+      "image": "https://t.vndb.org/cv/82/95782.jpg",
+      "lengthMinutes": 2700,
+      "genres": [
+        "alicesoft",
+        "魚介",
+        "赛博朋克"
+      ],
+      "platforms": [
+        "win"
+      ],
+      "overallScore": 77.72695538778311,
+      "sources": {
+        "vndb": {
+          "score": 79.2,
+          "votes": 2622,
+          "href": "https://vndb.org/v27519"
+        },
+        "bangumi": {
+          "score": 74,
+          "votes": 3310,
+          "href": "https://bgm.tv/subject/297734"
+        },
+        "egs": {
+          "score": 83.99,
+          "votes": 902,
+          "href": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29109"
         }
       }
     },
@@ -8023,8 +8023,8 @@
       "image": "https://t.vndb.org/cv/71/76571.jpg",
       "lengthMinutes": 1067,
       "genres": [
-        "拔作",
         "像素",
+        "拔作",
         "黄油"
       ],
       "platforms": [
@@ -8120,7 +8120,7 @@
         "win",
         "psv"
       ],
-      "overallScore": 77.66301471703838,
+      "overallScore": 77.66245904126214,
       "sources": {
         "vndb": {
           "score": 80.8,
@@ -8129,7 +8129,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 2566,
+          "votes": 2567,
           "href": "https://bgm.tv/subject/14435"
         },
         "egs": {
@@ -8164,11 +8164,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 77.62889026658402,
+      "overallScore": 77.63356037151704,
       "sources": {
         "vndb": {
           "score": 81.4,
-          "votes": 628,
+          "votes": 629,
           "href": "https://vndb.org/v32555"
         },
         "bangumi": {
@@ -8299,7 +8299,7 @@
         "psv",
         "swi"
       ],
-      "overallScore": 77.30795453030201,
+      "overallScore": 77.3070725854829,
       "sources": {
         "vndb": {
           "score": 79.1,
@@ -8308,7 +8308,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 2537,
+          "votes": 2539,
           "href": "https://bgm.tv/subject/24796"
         },
         "egs": {
@@ -8342,16 +8342,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 77.18410185822435,
+      "overallScore": 77.18325885183911,
       "sources": {
         "vndb": {
           "score": 79.1,
-          "votes": 679,
+          "votes": 680,
           "href": "https://vndb.org/v57252"
         },
         "bangumi": {
           "score": 75,
-          "votes": 1585,
+          "votes": 1587,
           "href": "https://bgm.tv/subject/566420"
         },
         "egs": {
@@ -8429,10 +8429,10 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 76.92205533596838,
+      "overallScore": 76.94399209486166,
       "sources": {
         "vndb": {
-          "score": 79.2,
+          "score": 79.3,
           "votes": 333,
           "href": "https://vndb.org/v13999"
         },
@@ -8475,11 +8475,11 @@
         "dvd",
         "swi"
       ],
-      "overallScore": 76.68302173582612,
+      "overallScore": 76.6846072025528,
       "sources": {
         "vndb": {
           "score": 81.9,
-          "votes": 725,
+          "votes": 726,
           "href": "https://vndb.org/v26307"
         },
         "bangumi": {
@@ -8610,7 +8610,7 @@
         "ps4",
         "swi"
       ],
-      "overallScore": 76.45685914818951,
+      "overallScore": 76.45529252351346,
       "sources": {
         "vndb": {
           "score": 80.2,
@@ -8619,7 +8619,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 1610,
+          "votes": 1612,
           "href": "https://bgm.tv/subject/360498"
         },
         "egs": {
@@ -8697,16 +8697,16 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 76.27812883435583,
+      "overallScore": 76.27046012269939,
       "sources": {
         "vndb": {
           "score": 81,
-          "votes": 554,
+          "votes": 553,
           "href": "https://vndb.org/v29909"
         },
         "bangumi": {
           "score": 71,
-          "votes": 549,
+          "votes": 550,
           "href": "https://bgm.tv/subject/322142"
         },
         "egs": {
@@ -8784,16 +8784,16 @@
         "win",
         "web"
       ],
-      "overallScore": 76.16153194006309,
+      "overallScore": 76.11409144893112,
       "sources": {
         "vndb": {
-          "score": 79.5,
-          "votes": 1695,
+          "score": 79.4,
+          "votes": 1674,
           "href": "https://vndb.org/v6985"
         },
         "bangumi": {
           "score": 74,
-          "votes": 1784,
+          "votes": 1785,
           "href": "https://bgm.tv/subject/19750"
         },
         "egs": {
@@ -8832,16 +8832,16 @@
         "swi",
         "n3d"
       ],
-      "overallScore": 76.09713464696225,
+      "overallScore": 76.09754716981134,
       "sources": {
         "vndb": {
           "score": 78.9,
-          "votes": 2126,
+          "votes": 2128,
           "href": "https://vndb.org/v15125"
         },
         "bangumi": {
           "score": 72,
-          "votes": 1471,
+          "votes": 1472,
           "href": "https://bgm.tv/subject/102690"
         },
         "egs": {
@@ -9011,16 +9011,16 @@
         "psp",
         "ps3"
       ],
-      "overallScore": 75.91417309154089,
+      "overallScore": 75.91204473884244,
       "sources": {
         "vndb": {
           "score": 79.8,
-          "votes": 735,
+          "votes": 734,
           "href": "https://vndb.org/v3271"
         },
         "bangumi": {
           "score": 70,
-          "votes": 844,
+          "votes": 845,
           "href": "https://bgm.tv/subject/11116"
         },
         "egs": {
@@ -9055,16 +9055,16 @@
         "win",
         "web"
       ],
-      "overallScore": 75.76808572512327,
+      "overallScore": 75.74841273853153,
       "sources": {
         "vndb": {
-          "score": 81,
-          "votes": 762,
+          "score": 80.9,
+          "votes": 763,
           "href": "https://vndb.org/v56650"
         },
         "bangumi": {
           "score": 69,
-          "votes": 1949,
+          "votes": 1950,
           "href": "https://bgm.tv/subject/561526"
         },
         "egs": {
@@ -9100,16 +9100,16 @@
         "mac",
         "swi"
       ],
-      "overallScore": 75.56737605633803,
+      "overallScore": 75.5802802422194,
       "sources": {
         "vndb": {
-          "score": 83.4,
-          "votes": 1412,
+          "score": 83.5,
+          "votes": 1408,
           "href": "https://vndb.org/v50283"
         },
         "bangumi": {
           "score": 72,
-          "votes": 4905,
+          "votes": 4910,
           "href": "https://bgm.tv/subject/488392"
         },
         "egs": {
@@ -9188,7 +9188,7 @@
         "win",
         "swi"
       ],
-      "overallScore": 75.53809559372667,
+      "overallScore": 75.53776746666666,
       "sources": {
         "vndb": {
           "score": 80.2,
@@ -9197,7 +9197,7 @@
         },
         "bangumi": {
           "score": 74,
-          "votes": 3679,
+          "votes": 3680,
           "href": "https://bgm.tv/subject/304421"
         },
         "egs": {
@@ -9231,7 +9231,7 @@
       "platforms": [
         "win"
       ],
-      "overallScore": 75.49722772277228,
+      "overallScore": 75.50796694214877,
       "sources": {
         "vndb": {
           "score": 79.3,
@@ -9240,7 +9240,7 @@
         },
         "bangumi": {
           "score": 69,
-          "votes": 204,
+          "votes": 203,
           "href": "https://bgm.tv/subject/289565"
         },
         "egs": {
@@ -9407,7 +9407,7 @@
         "win",
         "web"
       ],
-      "overallScore": 74.72124454602118,
+      "overallScore": 74.71969885773623,
       "sources": {
         "vndb": {
           "score": 80.1,
@@ -9416,7 +9416,7 @@
         },
         "bangumi": {
           "score": 71,
-          "votes": 1507,
+          "votes": 1508,
           "href": "https://bgm.tv/subject/331474"
         },
         "egs": {
@@ -9451,11 +9451,11 @@
         "win",
         "swi"
       ],
-      "overallScore": 74.18367607884923,
+      "overallScore": 74.18645367412141,
       "sources": {
         "vndb": {
           "score": 79.4,
-          "votes": 1223,
+          "votes": 1224,
           "href": "https://vndb.org/v54897"
         },
         "bangumi": {
@@ -9498,11 +9498,11 @@
         "psv",
         "swi"
       ],
-      "overallScore": 73.88769325912183,
+      "overallScore": 73.89140914709517,
       "sources": {
         "vndb": {
           "score": 79.9,
-          "votes": 689,
+          "votes": 690,
           "href": "https://vndb.org/v19545"
         },
         "bangumi": {
@@ -9561,7 +9561,7 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T18:59:40.328Z",
+  "updatedAt": "2026-12-29T16:31:34.682Z",
   "source": "github-actions-static",
   "catalogSize": 207,
   "calculation": {
